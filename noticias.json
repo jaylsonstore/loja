@@ -1,27 +1,171 @@
 {
- "atualizado": "2026-11-29T07:11:49.542289+00:00",
+ "atualizado": "2026-11-29T16:29:01.116543+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "Decisão do STF pode reduzir penas de 455 condenados por atos golpistas",
-   "resumo": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do…",
-   "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
-   "data": "2026-11-29T03:00:00+00:00",
+   "titulo": "Veja os resultados dos sorteios das outras loterias",
+   "resumo": "",
+   "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "data": "2026-11-29T15:30:07+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Alvi­verde tem Sosa como herói improvável, derrota o Estudiantes e conquista mais um título da Libertadores",
+   "titulo": "Trabuco: 'Reduzir o Custo Brasil é um trabalho que exige paciência, diálogo e perseverança'",
    "resumo": "",
-   "link": "https://www.estadao.com.br/esportes/futebol/palmeiras-tem-sosa-com-heroi-improvavel-derrota-o-estudiantes-e-conquista-o-tetra-da-libertadores/",
+   "link": "https://www.estadao.com.br/economia/luiz-carlos-trabuco-cappi/reduzir-o-custo-brasil-e-um-trabalho-que-exige-paciencia-dialogo-e-perseveranca/",
+   "data": "2026-11-29T15:33:13+00:00",
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Trabuco abre dois cenários na política econômica do Lula 4",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/11/fundamentos-ou-expectativas.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Starlink Mini no Brasil: veja como instalar e preços da antena portátil",
+   "resumo": "A Starlink Mini é a antena portátil de internet via satélite da Starlink, divisão da SpaceX, de Elon Musk. Do tamanho de um notebook, o equipamento pesa 1,1 kg, tem…",
+   "link": "https://www.techtudo.com.br/guia/2026/11/starlink-mini-no-brasil-veja-como-instalar-e-precos-da-antena-portatil-edmobile.ghtml",
+   "data": "2026-11-29T05:00:01+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Samsung prepara estreia de seu primeiro robô humanoide em janeiro",
+   "resumo": "Com foco na precisão das mãos para linhas de produção, a Samsung entra na disputa de robôs humanoides contra concorrentes como Tesla e Unitree O post Samsung prepara…",
+   "link": "https://olhardigital.com.br/2026/11/29/robotica/samsung-prepara-estreia-de-seu-primeiro-robo-humanoide-em-janeiro/",
+   "data": "2026-11-29T13:13:12+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Barcelona vai vencendo o La Coruña; siga",
+   "resumo": "Campeonato Espanhol 2026/27 no globoesporte.com - acompanhe tudo sobre Deportivo La Coruña x Barcelona: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/29-11-2026/Deportivolacoruna-barcelona.ghtml",
+   "data": "2026-11-29T16:14:15+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Em defesa do Consumidor e da Família",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Conceição Evaristo completa 80 anos com homenagens",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcjB3X1ZTZWVhdFhfa3lwMVpqcVJlaGNTYWtqdTlaTXluQUc4YmsteExfb3NDU01ZM25hdnJDdG1La0VHSjcxUk1kandoQlltSlhlOC1GdTZvUXhRUUhCVzZNWmpvRUV3d0d1TXhGS1FwV0c0WlcxRkw0YzVuRFNLN0dOSEo1Zw?oc=5",
+   "data": "2026-11-29T14:36:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Com 3 ministérios definidos, Lula mira vaga STF e negociação de pastas com o Centrão",
+   "resumo": "Escolha de Trabuco aliviou mercado, enquanto ida de Camilo Santana para a Casa Civil consolidou perda de espaço de Haddad; presidente agora precisa destravar indicação…",
+   "link": "https://jovempan.com.br/politica/com-3-ministerios-definidos-lula-mira-vaga-stf-e-negociacao-de-pastas-com-o-centrao/",
+   "data": "2026-11-29T15:57:18+00:00",
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "13º salário começa a ser pago até segunda; quanto você pode receber?",
+   "resumo": "",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/13o-salario-prazo-calculadora-valores.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "‘Cisne negro’, dólar em queda: o que o mercado diz, em palavras e números, sobre Trabuco na Fazenda",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/economia/cisne-negro-dolar-em-queda-o-que-o-mercado-diz-em-palavras-e-numeros-sobre-trabuco-na-fazenda/",
+   "data": "2026-11-29T08:30:00+00:00",
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Há parafuso solto em festejar Alckmin na Segurança Pública",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/11/ha-algum-parafuso-solto-na-comemoracao-de-alckmin-no-ministerio-da-seguranca-publica.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Black Friday 2026: promoções e cupons que ainda valem a pena; acompanhe AO VIVO 🔴",
+   "resumo": "",
+   "link": "https://www.techtudo.com.br/ao-vivo/black-friday-ao-vivo-veja-melhores-promocoes-e-cupons-de-ofertas-exclusivos-bf2026-edqualcomprar.ghtml",
+   "data": "2026-11-29T16:05:42+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Árvores em Marte? Entenda o fenômeno criado por gelo seco",
+   "resumo": "Entenda como a sublimação do dióxido de carbono movimenta a areia, modifica as dunas marcianas e cria marcas que desaparecem no verão. O post Árvores em Marte? Entenda o…",
+   "link": "https://olhardigital.com.br/2026/11/29/ciencia-e-espaco/arvores-em-marte-entenda-o-fenomeno-criado-por-gelo-seco/",
+   "data": "2026-11-29T13:51:14+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Leila faz história, rebate críticos e brinca sobre dançar funk",
+   "resumo": "Leila revela fórmula do sucesso do Palmeiras \"Lá não existe politicagem\" Leila Pereira praticamente não dormiu. Da festa do título em Montevidéu ao voo direto de volta…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/29/leila-exalta-legado-no-palmeiras-rebate-criticos-e-brinca-sobre-funk-nao-senti-molejo.ghtml",
+   "data": "2026-11-29T14:36:04+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Pix terá novas regras de segurança e melhorias em 2027",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/geral/180620/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Rotativo do cartão poderá reduzir limite em 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTgwcEVfbk92OHQ1U2tma1E1MndIbGlONEcxdVNyM0h2cEdMOVU0eEFXWnRmNVpid3JnMUI3aFdyWkdRZjdzYnJJSkc0akhkbnJlbnRRbzVoUTA0U2lUNWllWTdnSUppNWpBUmZJLS1QWnEta1NtOUN3N2ZuQWdRdG9pQlc?oc=5",
+   "data": "2026-11-29T14:36:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Criança desaparece após ser arrastada por enxurrada em SP",
+   "resumo": "",
+   "link": "https://jovempan.com.br/brasil/crianca-desaparece-apos-ser-arrastada-por-enxurrada-em-sp/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Decisão do STF pode reduzir penas de 455 condenados por atos golpistas",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Embolar Caixa com BRB é o anti-pragmatismo, Trabuco que se cuide!",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/eliane-cantanhede/embolar-cef-com-brb-e-o-anti-pragmatismo-trabuco-que-se-cuide/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Congresso pode dar um golpe a jato nas políticas públicas",
+   "titulo": "Leitores se queixam da cobertura de SP pela Folha",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/11/congresso-pode-dar-um-golpe-a-jato-no-governo-das-politicas-publicas.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/alexandra-moraes-ombudsman/2026/11/sao-paulo-e-o-jornal-que-virou-suco.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -43,57 +187,57 @@
   },
   {
    "fonte": "ge",
-   "titulo": "Palmeiras vence o Estudiantes e é tetracampeão da Libertadores",
-   "resumo": "Sosa é o herói ao marcar o gol que deu o título ao Verdão em Montevidéu",
-   "link": "https://ge.globo.com/sp/futebol/libertadores/jogo/28-11-2026/palmeiras-estudiantes-lp.ghtml",
-   "data": "2026-11-29T02:06:56+00:00",
+   "titulo": "Palmeiras é destaque em jornal do Uruguai",
+   "resumo": "Elenco do Palmeiras chega ao Brasil e sobe no trio elétrico para comemorar com a torcida no+ Ele tinha um plano de o + O Palmeiras foi capa do jornal El País, do…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/29/palmeiras-e-destaque-em-jornal-do-uruguai-apos-tetra-da-libertadores-um-grande-do-continente.ghtml",
+   "data": "2026-11-29T14:44:15+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Em defesa do Consumidor e da Família",
+   "titulo": "Polícia Civil apreende granadas, recupera veículo roubado e prende três traficantes na Baixada",
    "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/180628/policia-civil-apreende-granadas-recupera-veiculo-roubado-e-prende-tres-traficantes-na-baixada",
    "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Maricá recebe encontro internacional de caiaque com cerca de 600 participantes",
+   "titulo": "TSE cria grupo para combater crime nas eleições",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTi1rOWdLdm9PYlV6OFNTNG9ZN05reWtCZjdNMkl3eTU0ankwYjFvSGxFZ3dxTy00eUEtSFJVMXdLQkdkYUxCXzA0dDdLYlVfRnE2SUdjQTNnblZkN1JOTmJ3UGk3eENvV1VyQ2wtSm5GTjlyUHlEV1hkLXF5RFZfM1VUOGVoZU50YVFLdkVB?oc=5",
-   "data": "2026-11-29T03:35:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOEtibTlzOEhkbG9TX195bzU5ekM3LXBJemJoaUp6ZHR3V09zZElVYmhOZkVmM0xWNHNXNWhUNmxWMEhqcmNDcFlJSkN1eGhuUWY3S3dUYW9EQTN3M2NjT2dwekFFQnRaZjJ5OXFDNlgtMmUxdGVCSFFGRWd3bmlLbG1tRQ?oc=5",
+   "data": "2026-11-29T14:36:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Campeão! Palmeiras vence o Estudiantes e leva a Libertadores",
+   "titulo": "Espanha vai às urnas com direita fortalecida e Sánchez pressionado por crises e escândalos",
    "resumo": "",
-   "link": "https://jovempan.com.br/esportes/futebol/campeao-palmeiras-vence-o-estudiantes-e-leva-a-libertadores-28-11-2026/",
+   "link": "https://jovempan.com.br/mundo/espanha-vai-as-urnas-com-direita-fortalecida-e-sanchez-pressionado-por-crises-e-escandalos/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Reforma do Judiciário: o que pode mudar e o que trava avanço",
-   "resumo": "A Justiça, escultura localizada em frente ao palácio do Supremo Tribunal Federal (STF) Gustavo Moreno/STF Uma nova reforma do Judiciário deve entrar na agenda do novo…",
-   "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
-   "data": "2026-11-29T03:00:00+00:00",
+   "titulo": "ANDRÉIA SADI: Edinho Silva diz que anistia é inegociável para o PT",
+   "resumo": "O presidente nacional do PT, Edinho Silva. Divulgação Um dia depois de o presidente do PL, Valdemar Costa Neto, confirmar que vai se reunir com o presidente Lula na…",
+   "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml",
+   "data": "2026-11-29T13:33:28+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Título da Libertadores garante o Palmeiras no Mundial de Clubes da Fifa de 2029",
+   "titulo": "Empresa de TI com capital de R$ 10 mil virou pirâmide bilionária com braço em Brasília Foto: Adobe Stock",
    "resumo": "",
-   "link": "https://www.estadao.com.br/esportes/futebol/titulo-da-libertadores-garante-o-palmeiras-no-mundial-de-clubes-da-fifa-de-2029/",
-   "data": null,
+   "link": "https://www.estadao.com.br/economia/fictor-como-empresa-de-ti-com-capital-de-r-10-mil-virou-piramide-bilionaria-com-braco-em-brasilia/",
+   "data": "2026-11-29T08:30:00+00:00",
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Lula não sinalizará tão cedo a quem deixará seu lugar",
+   "titulo": "Faltam boas vozes no Brasil para festa da posse de Lula?",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/11/lula-nao-sinalizara-tao-cedo-a-quem-deixara-seu-lugar.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/becky-korich/2026/11/o-roger-waters-nao-janja.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -108,136 +252,64 @@
   {
    "fonte": "Olhar Digital",
    "titulo": "NASA vai testar sistema que promete revolucionar cultivo de plantas no espaço",
-   "resumo": "De acordo com a NASA, os dados coletados na missão vão ajudar a desenvolver estratégias para futuros habitats na Lua e missões a Marte O post NASA vai testar sistema que…",
+   "resumo": "",
    "link": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/nasa-vai-testar-sistema-que-promete-revolucionar-cultivo-de-plantas-no-espaco/",
-   "data": "2026-11-28T19:30:00+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Palmeiras iguala o Fla como brasileiro com mais títulos",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/28/libertadores-palmeiras-iguala-o-flamengo-como-brasileiro-com-mais-titulos-veja-lista-de-campeoes.ghtml",
-   "data": null,
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Receita Federal apreende encomendas com drogas avaliadas em R$ 800 mil nos Correios",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/180618/receita-federal-apreende-encomendas-com-drogas-avaliadas-em-r-800-mil-nos-correios",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Rio recebe semana internacional sobre IA na educação",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUGNIcF81WnNGZUpabEpfVjdJbW51M1gtTDhiQWR2QUFNM0NTVTNBRmQ1bEFUYzA2UmJpQ0FRT3hZejduekpaNUNWa3JWdjBudXJ0RnhlbTNlb2kxQnB3ZVFkTzIzN29IUTI3Yk52b3VoLU5xRmNXSFVJTndSaXpFZlExRnlhWmZEVjZOQzJOWENxSVU?oc=5",
-   "data": "2026-11-29T02:15:18+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Wanderley Nogueira: uma conquista com braços longos",
-   "resumo": "",
-   "link": "https://jovempan.com.br/colunistas/wanderley-nogueira/palmeiras-e-tetracampeao-da-libertadores-uma-conquista-com-bracos-longos/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Mandatos, foro e ética: Congresso acumula 150 propostas para mudar Judiciário",
-   "resumo": "Cúpula do Senado Federal e prédio do Congresso Nacional durante o amanhecer. Pedro França/Agência Senado O Congresso Nacional tem em tramitação pelo menos 150 propostas…",
-   "link": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
-   "data": "2026-11-29T03:00:00+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Quanto o Palmeiras fatura com o título da Libertadores 2026? Confira a premiação",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/esportes/futebol/quanto-o-palmeiras-fatura-com-o-titulo-da-libertadores-2026-veja-premiacao/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Futebol brasileiro precisa de uma grande transformação",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/tostao/2026/11/futebol-brasileiro-precisa-de-um-choque-uma-grande-transformacao.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Starlink Mini no Brasil: veja como instalar e preços da antena portátil",
-   "resumo": "A Starlink Mini é a antena portátil de internet via satélite da Starlink, divisão da SpaceX, de Elon Musk. Do tamanho de um notebook, o equipamento pesa 1,1 kg, tem…",
-   "link": "https://www.techtudo.com.br/guia/2026/11/starlink-mini-no-brasil-veja-como-instalar-e-precos-da-antena-portatil-edmobile.ghtml",
-   "data": "2026-11-29T05:00:01+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Deepfakes sexuais com IA atingem escolas e têm meninas como principais vítimas",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/deepfakes-sexuais-com-ia-atingem-escolas-e-tem-meninas-como-principais-vitimas/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Palmeiras celebra e provoca o Flamengo: \"Desfrutando\"",
-   "resumo": "Palmeiras 1 x 0 Estudiantes | Melhores Momentos | Final | Libertadores O Palmeiras usou as redes sociais depois de conquistar a Libertadores com vitória por 1 a 0 sobre…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/28/palmeiras-celebra-tetra-da-libertadores-e-provoca-o-flamengo-desfrutando.ghtml",
-   "data": "2026-11-28T22:27:18+00:00",
+   "titulo": "Abel Ferreira ganha espaço na imprensa portuguesa",
+   "resumo": "Abel Ferreira fala após título da Libertadores: \"Viemos buscar o que era nosso\" A conquista de mais um título pelo Palmeiras voltou a colocar Abel Ferreira em evidência…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/11/29/mais-um-titulo-pelo-palmeiras-faz-abel-ferreira-ganhar-destaque-na-imprensa-portuguesa.ghtml",
+   "data": "2026-11-29T13:48:49+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
-   "resumo": "O presidente Luiz Inácio Lula da Silva pediu desculpas à família do ex-presidente Fernando Henrique Cardoso um dia depois de comentar o estado de saúde dele.FHC tem 95…",
-   "link": "https://www.osaogoncalo.com.br/geral/180669/lula-pede-desculpas-por-fala-sobre-saude-de-fernando-henrique-cardoso",
-   "data": "2026-11-28T18:00:40-03:00",
+   "titulo": "Expectativa de vida no Brasil sobe para 76,9 anos, diz IBGE",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/180627/expectativa-de-vida-no-brasil-sobe-para-769-anos-diz-ibge",
+   "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Fórum discute futuro da agricultura no Leste Fluminense",
+   "titulo": "Fiocruz alerta para alta de casos graves de covid-19",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTS1ORzUyLTBKbE1WemNkdkZGOUtCSE9sWHlQTW14WThCZU9McFJ2Z2pIeWl5SXBURzc5cVJRTEJhMC1EanlGZ1J3VFBoR3JqS0tXM090Z3lBS1A3MWFoTTFTNlV5OXFnR2szME54OFZ2bEY0N192M05Ea1paV2NYVmVaNDJQU3hRdHlvRmEyRGc2cTBjMWZR?oc=5",
-   "data": "2026-11-29T00:48:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWFNmYUtmcmNINy05N0pMbnc3NXRVSHVSVkJCcjJfQ2F1bDhzZW9TdmRxb2RoWjF4S0FmYnhiS2ZQdDkta1JHeTc4X0lyQ2xVWlVGU0NobVcyLUFjZ2E2dFBIZklNYlcxWjlJa2c3NWFOWDY3WGlmTFRaaFRYV1lESVBqZXBpU2c?oc=5",
+   "data": "2026-11-29T14:25:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Título dos sonhos de Leila Pereira, 1ª mulher a presidir um campeão da Libertadores",
-   "resumo": "A dirigente acumula nove títulos com o futebol masculino profissional em cinco anos no comando do clube",
-   "link": "https://jovempan.com.br/esportes/futebol/palmeiras/titulo-dos-sonhos-de-leila-pereira-1a-mulher-a-presidir-um-campeao-da-libertadores/",
-   "data": "2026-11-29T00:04:58+00:00",
+   "titulo": "Presidente do PT diz que anistia é 'inegociável' após Valdemar revelar reunião com Lula",
+   "resumo": "Edinho afirmou querer viabilizar o projeto de País liderado por Lula com apoio parlamentar",
+   "link": "https://jovempan.com.br/politica/presidente-do-pt-diz-que-anistia-e-inegociavel-apos-valdemar-revelar-reuniao-com-lula/",
+   "data": "2026-11-29T14:29:48+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Dos juros à Previdência: os desafios de Trabuco na Fazenda após euforia do mercado",
+   "titulo": "O que pode mudar e o que trava avanço da reforma do Judiciário",
    "resumo": "",
-   "link": "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Tetra do Palmeiras faz Brasil passar Argentina e ser maior campeão da Libertadores pela primeira vez",
+   "titulo": "Polícia Federal prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
    "resumo": "",
-   "link": "https://www.estadao.com.br/esportes/futebol/tetra-do-palmeiras-faz-brasil-passar-argentina-e-ser-maior-campeao-da-libertadores-pela-primeira-vez/",
+   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/policia-federal-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Lanço-me, nesta crônica, como o pioneiro de um movimento",
+   "titulo": "Sem sexo, vai ser essa geração que vai acabar com o mundo",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/antonioprata/2026/11/dono-de-casa.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/ricardo-araujo-pereira/2026/11/sem-sexo-vai-ser-essa-nova-geracao-que-vai-enfim-acabar-com-o-mundo.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -251,66 +323,66 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Plano da SpaceX de lançar um milhão de satélites de IA preocupa cientistas",
+   "titulo": "Deepfakes sexuais com IA atingem escolas e têm meninas como principais vítimas",
    "resumo": "",
-   "link": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/plano-da-spacex-de-lancar-um-milhao-de-satelites-de-ia-preocupa-cientistas/",
+   "link": "https://olhardigital.com.br/2026/11/28/inteligencia-artificial/deepfakes-sexuais-com-ia-atingem-escolas-e-tem-meninas-como-principais-vitimas/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Herói do tetra, Sosa foi surpresa de Abel na escalação",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/28/heroi-do-tetra-do-palmeiras-na-libertadores-sosa-foi-surpresa-de-abel-na-escalacao.ghtml",
-   "data": null,
+   "titulo": "Ana Maria Braga celebra título com relato emocionante",
+   "resumo": "Ana Maria Braga narra emoção com título da Libertadores do Palmeiras Ana Maria Braga narrou a partir do seu olhar palmeirense a emoção do título conquistado pelo clube…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/11/29/ana-maria-braga-celebra-titulo-do-palmeiras-com-relato-emocionante-alegria-no-coracao.ghtml",
+   "data": "2026-11-29T15:22:11+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "São Gonçalo realiza Dia D de Combate à Dengue no Zé Garoto",
-   "resumo": "A manhã deste sábado (28) foi de conscientização e orientações sobre como combater à dengue para quem passou pela Praça Estephânia de Carvalho, a Praça do Zé Garoto. Os…",
-   "link": "https://www.osaogoncalo.com.br/sao-goncalo/180668/sao-goncalo-realiza-dia-d-de-combate-a-dengue-no-ze-garoto",
-   "data": "2026-11-28T17:12:45-03:00",
+   "titulo": "Último dia dos minidesfiles das escolas de samba acontece neste domingo (29) no Rio",
+   "resumo": "A programação do Dia Nacional do Samba chega ao fim neste domingo (29), na Cidade do Samba, na Gamboa, Zona Portuária do Rio. Portela, Viradouro, Grande Rio e Mangueira…",
+   "link": "https://www.osaogoncalo.com.br/geral/180678/ultimo-dia-dos-minidesfiles-das-escolas-de-samba-acontece-neste-domingo-29-no-rio",
+   "data": "2026-11-29T13:05:01-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "VLT funciona até 1h para minidesfiles na Cidade do Samba",
+   "titulo": "Festival Rádio Nacional encerra votação neste domingo",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEFlTTZtV1Y4VU5XNVhsMXNuUFNubW5VY20zcDZOVVY3SkJQcTdLeDJXX1haelRhYXpobHlKMFVXNXBlbFZ1NV9Wei1nUHh4T3RVWHI5NnhISU8zUWY1bWF5WWhVUGdEV05NaUpVdzhEZGsxWWtIT0tZdWJhdWNfM0F4WmFybXlwU2pPaWQyUV9DMFVX?oc=5",
-   "data": "2026-11-29T00:01:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGpFa2VzV0pwM2w1VFFiT0hPbC1WRnVlNk9HZ1oxVzBZb3Z5cnprdnFvbmVZY3IzbXpqZWlPblJzQWdVSUNmM29sLWVhZEc5ZkxIVWx4V2E4SUpQYUpzY2R4Xy1SaUNrX2NWTk5mUnJyUkJqRTVaR1E3bks1N2lTSmd4NUpYVE1XOGVjUnNjTzNhSzVvcWc?oc=5",
+   "data": "2026-11-29T14:25:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Libertadores dá ao Palmeiras passaporte ao Mundial de Clubes da Fifa de 2029",
-   "resumo": "Flamengo, Paris Saint-Germain e mais cinco times já estão classificados para o torneio",
-   "link": "https://jovempan.com.br/esportes/futebol/palmeiras/libertadores-da-ao-palmeiras-passaporte-ao-mundial-de-clubes-da-fifa-de-2029/",
-   "data": "2026-11-29T00:13:04+00:00",
+   "titulo": "Equador vai às urnas em eleição decisiva para governo Noboa e afetada pelas chuvas",
+   "resumo": "Chuvas intensas que obrigou o Conselho Nacional Eleitoral (CNE) a transferir dezenas de locais de votação afetados pelos temporais",
+   "link": "https://jovempan.com.br/mundo/equador-vai-as-urnas-em-eleicao-decisiva-para-governo-noboa-e-afetada-pelas-chuvas/",
+   "data": "2026-11-29T16:05:41+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Lula diz ter conhecido Trabuco em ocasião em que pediu crédito ao PT",
-   "resumo": "Lula comenta a escolha de Luiz Carlos Trabuco para o Ministério da Fazenda O presidente Luiz Inácio Lula da Silva (PT) explicou neste sábado (28) por que escolheu Luiz…",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/lula-diz-que-escolheu-trabuco-para-a-fazenda-por-relacao-de-confianca-e-experiencia-no-mercado-financeiro.ghtml",
-   "data": "2026-11-29T00:19:50+00:00",
+   "titulo": "Congresso acumula 150 propostas para mudar Judiciário",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Veja a lista atualizada de campeões da Libertadores após o tetra do Palmeiras",
+   "titulo": "Tragédia com a Chapecoense: ‘Sinto sua presença guiando meus passos’; veja relato do filho de Caio Jr.",
    "resumo": "",
-   "link": "https://www.estadao.com.br/esportes/futebol/veja-a-lista-atualizada-de-campeoes-da-libertadores-apos-o-tetra-do-palmeiras/",
+   "link": "https://www.estadao.com.br/esportes/futebol/sinto-sua-presenca-guiando-meus-passos-o-emocionante-relato-do-filho-de-caio-jr-no-estadao/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Livro tenta explicar por que Wikipédia difere das redes",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/11/o-ultimo-lugar-bom-da-internet.shtml",
-   "data": null,
+   "titulo": "Fachin diz que não cabe a ele indicar nome para o STF e que Senado deve analisar escolha de Lula",
+   "resumo": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , afirmou em nota neste domingo (29) considerar inadequado ele indicar nomes ao presidente Lula (PT) para a…",
+   "link": "https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-nao-cabe-a-ele-indicar-nome-para-o-stf-e-que-senado-deve-analisar-escolha-de-lula.shtml",
+   "data": "2026-11-29T12:27:00-03:00",
    "cor": "#00618a"
   },
   {
@@ -323,113 +395,41 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Poeira lunar e papelão reciclado podem ajudar NASA a construir base na Lua",
-   "resumo": "Pesquisadores desenvolveram um material isolante feito com regolito simulado e fibras de papelão reciclado. A tecnologia poderá ajudar a proteger futuros habitantes…",
-   "link": "https://olhardigital.com.br/2026/11/28/ciencia-e-espaco/poeira-lunar-e-papelao-reciclado-podem-ajudar-nasa-a-construir-base-na-lua/",
-   "data": "2026-11-28T20:43:21+00:00",
+   "titulo": "Resultado da Mega-Sena de hoje: veja números e ganhadores do concurso 3092 (domingo, 29/11)",
+   "resumo": "O sorteio do concurso 3092 da Mega-Sena acontece na manhã deste domingo (29), às 11h. O prêmio desta loteria está estimado em R$ 75 milhões. Os números sorteados da…",
+   "link": "https://olhardigital.com.br/2026/11/29/internet-e-redes-sociais/resultado-da-mega-sena-de-hoje-veja-numeros-e-ganhadores-do-concurso-3092-domingo-29-11/",
+   "data": "2026-11-29T13:29:00+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Fortaleza vence o Criciúma e volta à Série A com Vojvoda",
-   "resumo": "Mailton e Lucas Gazal marcam e dão acesso ao Fortaleza. Vojvoda voltou sem receber salário e comemora mais um grande feito na história do clube",
-   "link": "https://ge.globo.com/ce/futebol/brasileirao-serie-b/jogo/28-11-2026/fortaleza-criciuma.ghtml",
-   "data": "2026-11-29T02:24:27+00:00",
+   "titulo": "Entenda cenário que pode salvar o Botafogo do rebaixamento hoje",
+   "resumo": "",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/11/28/entenda-o-cenario-que-pode-salvar-o-botafogo-do-rebaixamento-neste-domingo.ghtml",
+   "data": null,
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Niterói terá mudanças no trânsito de Icaraí durante a Parada LGBTQIAPN+",
-   "resumo": "Motoristas que pretendem circular pelo bairro de Icaraí, na Zona Sul de Niterói, devem ficar atentos às alterações no trânsito durante a realização da 20ª Parada…",
-   "link": "https://www.osaogoncalo.com.br/niteroi/180667/niteroi-tera-mudancas-no-transito-de-icarai-durante-a-parada-lgbtqiapn",
-   "data": "2026-11-28T16:26:37-03:00",
+   "titulo": "Cadela sofre abuso sexual e homem é preso em Queimados",
+   "resumo": "Uma cadela da raça American Bully foi vítima de abuso sexual em Queimados, na Baixada Fluminense. O homem suspeito de cometer as agressões era companheiro da tutora do…",
+   "link": "https://www.osaogoncalo.com.br/geral/180677/cadela-sofre-abuso-sexual-e-homem-e-preso-em-queimados",
+   "data": "2026-11-29T12:53:16-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "PF recebe acesso a rede de câmeras inteligentes no Rio",
+   "titulo": "Ciclovia Tim Maia reabre após fim da ressaca",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmJNNDV0dVNCbjVmQl9ROVJva21OdXhCdlYtOHRLS1dxMFdCY0hWdmtzRVJoUk42X2FhWHVNb2UwRlgwMVBobDc1NERGMzVUVmdrX1lIeXdPOFU3Vzc5VS16bnpGNlh1NG5vQTl0VnpkbF9aV1c1SDJrNkNETC0yV1d6emJaN1RaY2dTc1cwV2Y?oc=5",
-   "data": "2026-11-29T00:01:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb0tTR25oTDVlemhTblJWVkZEaVZselJBRXdwLTVkeHdPenhjRWZXLWJFeEpIcGd6ZXFMNE1zOGhPeklKMHoyc2Q0cjJnZE1tejNNRHpYLWtVelZ2U1Z6ZzF5aWZZbUZ6R1hBX05MSHVlUTVOc1Y0R0xRRlM0SkV6T1hoTk9OM2Vac0xN?oc=5",
+   "data": "2026-11-29T14:24:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Após definir Fazenda e Casa Civil, Lula acerta ida de Alckmin para Segurança Pública",
+   "titulo": "Bolsonaro deu aval para reunião com Lula, diz Valdemar Costa Neto",
    "resumo": "",
-   "link": "https://jovempan.com.br/politica/apos-definir-fazenda-e-casa-civil-lula-acerta-ida-de-alckmin-para-seguranca-publica/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "SADI: Valdemar da Costa Neto, presidente do PL, diz que vai se reunir com Lula",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Photo by Dante FERNANDEZ / AFP",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/esportes/futebol/abel-ferreira-a-obsessao-pelos-tres-zagueiros-e-o-seu-12-titulo-no-palmeiras/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Palmeiras bate Estudiantes e conquista a América pela 4ª vez",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/esporte/2026/11/palmeiras-se-impoe-sobre-o-estudiantes-e-leva-o-tetra-da-copa-libertadores.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Novo app da Caixa é confiável? Entenda valores esquecidos e como funciona",
-   "resumo": "O Novo App Caixa virou assunto no X (antigo Twitter) depois que usuários começaram a compartilhar descobertas de quantias que nem lembravam que tinham. Em alguns…",
-   "link": "https://www.techtudo.com.br/guia/2026/11/novo-app-da-caixa-e-confiavel-entenda-valores-esquecidos-e-como-funciona-edapps.ghtml",
-   "data": "2026-11-29T04:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Musk revela interesse do Google por mais capacidade computacional da SpaceX",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/11/28/pro/musk-revela-interesse-do-google-por-mais-capacidade-computacional-da-spacex/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Sergio Janikian é eleito o novo presidente",
-   "resumo": "Corinthians elege novo presidente neste sábado; veja os desafios da nova gestão Voz do Setorista: Sergio Janikian é eleito novo presidente do Corinthians Sergio Janikian…",
-   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/11/28/sergio-janikian-e-eleito-novo-presidente-do-corinthians.ghtml",
-   "data": "2026-11-29T01:49:30+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Niterói recebe primeira Botafogo Store fora da cidade do Rio",
-   "resumo": "A torcida do Botafogo em Niterói passa a contar com uma nova opção para comprar produtos oficiais do clube. A primeira unidade da Botafogo Store fora da cidade do Rio de…",
-   "link": "https://www.osaogoncalo.com.br/botafogo/180666/niteroi-recebe-primeira-botafogo-store-fora-da-cidade-do-rio",
-   "data": "2026-11-28T16:24:03-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Rioprevidência: prova de vida de novembro termina dia 30",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOalNUSndVMnVwam1sLTFuVm05eDBQcElSY09BQXdzbjV1YzlyeXZpNHUyZ0prYjRGYUVvcklYczFyakg1N3g5dEZadHF1RDQxbFV4Q0phaXFrODlDS2pDT0k4M19tSW05a0FCbmNsbUZkd2xyWnpHOHE4ODdiVVBIVXNiUlp4UQ?oc=5",
-   "data": "2026-11-29T00:01:00+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "PF prende Augusto Lima, ex-CEO do Banco Master, em Brasília",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/pf-prende-augusto-lima-ex-ceo-do-banco-master-em-brasilia/",
+   "link": "https://jovempan.com.br/politica/bolsonaro-deu-aval-para-reuniao-com-lula-diz-valdemar-costa-neto/",
    "data": null,
    "cor": "#d71920"
   }
