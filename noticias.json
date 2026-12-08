@@ -1,52 +1,52 @@
 {
- "atualizado": "2026-12-07T10:29:29.984763+00:00",
+ "atualizado": "2026-12-08T00:00:01.022706+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "Governador de Alagoas renuncia 1 mês antes do fim do mandato",
+   "titulo": "Trabuco defende ajuste e diz que 'tempos difíceis requerem medidas complexas'",
    "resumo": "",
-   "link": "https://g1.globo.com/al/alagoas/noticia/2026/12/06/governador-de-alagoas-renuncia.ghtml",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Exportações devem amortecer freada no PIB em 2027, enquanto demanda interna perde força",
+   "titulo": "Teto de 1,8% para aumento de gastos, taxação a bancos e ao agro: o que está no pacote fiscal",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/exportacoes-amortecer-freada-pib-2027/",
-   "data": "2026-12-07T08:30:00+00:00",
+   "link": "https://www.estadao.com.br/economia/governo-apresenta-2-etapa-de-ajuste-com-pec-com-impacto-de-ate-r-78-bi-em-2027-veja-medidas/",
+   "data": "2026-12-07T18:39:49+00:00",
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Lições de Warren Buffett vão da bolha da internet à Coca-Cola",
+   "titulo": "Entulho sagrado, PL da Bíblia escancara falta de seriedade",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/o-melhor-conselho-de-warren-buffett.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/entulho-sagrado.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "5 notebooks que lembram o MacBook Air, mas rodam Windows",
-   "resumo": "",
-   "link": "https://www.techtudo.com.br/listas/2026/12/notebooks-que-lembram-o-macbook-air-mas-rodam-windows-edqualcomprarie.ghtml",
-   "data": null,
+   "titulo": "6 melhores câmeras digitais boas e baratas para você comprar",
+   "resumo": "É verdade que os smartphones fazem boas fotos, mas nada se compara a uma câmera digital focada em fotografias e vídeos. Além de agradar os amantes de fotografia, esse…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/melhores-cameras-digitais-boas-e-baratas-edqualcomprarie.ghtml",
+   "data": "2026-12-07T17:14:34+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Justiça dos EUA diz não ter provas de crimes de Jensen Huang e Nvidia",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/06/pro/justica-dos-eua-diz-nao-ter-provas-de-crimes-de-jensen-huang-e-nvidia/",
-   "data": null,
+   "titulo": "O Universo em escala monumental: NASA apresenta o poder do telescópio Roman",
+   "resumo": "A NASA divulgou as primeiras imagens do Telescópio Espacial Roman, que mostram galáxias, nebulosas e estrelas com detalhes impressionantes O post O Universo em escala…",
+   "link": "https://olhardigital.com.br/2026/12/07/ciencia-e-espaco/telescopio-roman-revela-primeiras-imagens-e-prepara-novo-mapa-do-universo/",
+   "data": "2026-12-07T21:41:21+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Abel declara que o maior desafio é pensar na despedida",
-   "resumo": "Confira a íntegra da coletiva de Abel Ferreira após título do Palmeiras da Copa do Brasil Formular estratégias táticas, liderar um elenco, blindar o grupo da pressão…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/abel-declara-amor-pelo-palmeiras-e-diz-o-maior-desafio-e-pensar-quando-vai-ser-a-despedida.ghtml",
-   "data": "2026-12-06T22:57:25+00:00",
+   "titulo": "CBF muda comando, mas Ancelotti segue como técnico",
+   "resumo": "CBF decide mudar comando da seleção masculina, mas Carlo Ancelotti fica A Seleção masculina principal estará sob nova direção a partir de 2027. A CBF decidiu desfazer o…",
+   "link": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/12/07/rodrigo-caetano-juan-e-cicero-souza-estao-de-saida-da-cbf.ghtml",
+   "data": "2026-12-07T18:43:29+00:00",
    "cor": "#06aa48"
   },
   {
@@ -59,113 +59,257 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Lyra de Macaé prepara concerto para 29 de dezembro",
+   "titulo": "Serrano vence Niteroiense e é bicampeão da Série B1 do Carioca",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNanBSNjRxVGpBMjhOcXQwbkVrYXBmNElhWlFXdzcyQXpxRzJvRVl6d0NacEdCaGdYd2Z1Z2F1RkNmcTNOWnRlbFNFUF9FWjFCa3RSemZJZ295X25EbDZMdkxHajg1U21DN3otMkctX2MtMVJiSFliOEJNY3Vqc2dLOUFn?oc=5",
-   "data": "2026-12-06T20:02:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdUo4RktqcHdEeDIxSEhlWmF2Y2llT2NJYVQzOVdpVnN6eV9DR1Fzci1lYWhJZjNxX0NqVFhZOXp2VTNxTnVtNnlESlVtV3dTWV9TaGhQbWk3V192V3NlMS1hZ0JEZ1ByWmJfUUItX3I0QVZjU0hFSHF0Tmd0LXZGWEx5YVY4UQ?oc=5",
+   "data": "2026-12-07T19:55:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Paes, Tebet, Soraya e mais: Lula tenta acomodar aliados leais na montagem do novo governo",
-   "resumo": "Além de conciliar interesses do PT, do Centrão e do mercado, presidente busca espaço para lideranças que o apoiaram na campanha pela reeleição; Haddad ficará de fora",
-   "link": "https://jovempan.com.br/politica/paes-tebet-soraya-e-mais-lula-tenta-acomodar-aliados-leais-na-montagem-do-novo-governo/",
-   "data": "2026-12-07T10:00:00+00:00",
+   "titulo": "Governo prevê corte de emendas, contenção de gastos e aumento de impostos; entenda o novo pacote",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/governo-propoe-corte-de-30-nas-emendas-e-preve-economia-de-r-784-bi-em-2027/",
+   "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "'Se Lula organizar encontro, nós vamos', diz Zelensky sobre reunião com Putin",
+   "titulo": "Governo prevê decreto para taxar títulos de crédito imobiliário e do agro, hoje isentos de IR",
    "resumo": "",
-   "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/os-ucranianos-querem-acabar-com-a-guerra-diz-zelensky-sobre-possivel-encontro-com-putin-organizado-por-lula.ghtml",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "PIB global em 2026: OCDE eleva previsão para 3,2%, apesar de guerra e inflação alta; saiba por quê",
+   "titulo": "Durigan prepara decreto para estabelecer cobrança de IOF para títulos incentivados, como LCI e LCA",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/pib-global-em-2026-ocde-eleva-previsao-para-32-apesar-de-guerra-e-inflacao-alta-saiba-por-que/",
-   "data": null,
+   "link": "https://www.estadao.com.br/economia/durigan-confirma-cobranca-de-iof-para-todos-os-titulos-incentivados-como-lci-e-lca/",
+   "data": "2026-12-07T20:42:31+00:00",
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Qualquer atrito pode se tornar guerra, o pior nível de violência",
+   "titulo": "Evangélico pode jogar game com sacrifício e strip-tease?",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/luizfelipeponde/2026/12/qualquer-atrito-sempre-pode-se-tornar-uma-guerra-o-pior-nivel-de-violencia.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/juliano-spyer/2026/12/evangelico-pode-jogar-game-com-sacrificio-humano-e-strip-tease.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Correios iniciam campanha social de Natal com adoção de cartinhas; veja datas",
-   "resumo": "",
-   "link": "https://www.techtudo.com.br/guia/2026/12/papai-noel-dos-correios-2026-como-adotar-cartinhas-e-ate-quando-doar-edsoftwares.ghtml",
-   "data": null,
+   "titulo": "Por R$ 252, mouse Razer DeathAdder V3 está com menor preço histórico",
+   "resumo": "Nesta segunda- feira (7), o mouse gamer DeathAdder V3, da Razer, encontra-se à venda com 65% de desconto na Amazon. Por lá, o modelo está saindo de R$ 739 por R$ 252 — e…",
+   "link": "https://www.techtudo.com.br/noticias/2026/12/por-252-mouse-razer-deathadder-v3-esta-com-menor-preco-historico-edqualcomprarie.ghtml",
+   "data": "2026-12-07T14:31:17+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Meta remove 1,5 milhão de contas de adolescentes na Austrália após proibição",
+   "titulo": "EUA abrem investigação sobre Alice Huang após caso com CEO da Nvidia",
    "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/06/internet-e-redes-sociais/meta-remove-1-5-milhao-de-contas-de-adolescentes-na-australia-apos-proibicao/",
+   "link": "https://olhardigital.com.br/2026/12/07/pro/eua-abrem-investigacao-sobre-alice-huang-apos-caso-com-ceo-da-nvidia/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Ronaldo no \"showbol\"? Vídeo resgata gol raro do Fenômeno pelo PSV",
-   "resumo": "Ronaldo declara torcida pela Ferrari direto do GP de Abu Dhabi Um vídeo raro de Ronaldo Fenômeno voltou a circular nas redes sociais e resgatou um gol do brasileiro pelo…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/07/ronaldo-no-showbol-video-resgata-gol-raro-do-fenomeno-pelo-psv-veja.ghtml",
-   "data": "2026-12-07T07:07:50+00:00",
+   "titulo": "Confira os potes do sorteio da Copa do Mundo Feminina",
+   "resumo": "",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/07/ranking-da-fifa-veja-como-ficaram-os-potes-do-sorteio-da-copa-feminina-2027.ghtml",
+   "data": null,
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "STF forma maioria a favor da Lei da Dosimetria",
-   "resumo": "O Supremo Tribunal Federal (STF) formou maioria, neste domingo (6), a favor da Lei da Dosimetria. A norma deve beneficiar os condenados pela trama golpista ligada aos…",
-   "link": "https://www.osaogoncalo.com.br/geral/180848/stf-forma-maioria-a-favor-da-lei-da-dosimetria",
-   "data": "2026-12-06T17:34:06-03:00",
+   "titulo": "Peñarol volta a ter interesse em De la Cruz e meia deve deixar o clube",
+   "resumo": "Com as disputas presidenciais em fase final, o Peñarol, do Uruguai, já começa a planejar a próxima temporada e pode voltar suas atenções para a contratação do meia Nico…",
+   "link": "https://www.osaogoncalo.com.br/flamengo/180869/penarol-volta-a-ter-interesse-em-de-la-cruz-e-meia-deve-deixar-o-clube",
+   "data": "2026-12-07T20:12:51-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Itaipuaçu recebe caravana com consultas e testes gratuitos",
+   "titulo": "Fluminense encara Internacional na semifinal da Copinha Feminina",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGJqLW1OVWpzckdEV0NlaVRlS3Z1VTFuUjFhMTNaODRIR0k2TUFRYVlxa20zZ251b0lEVzItcXV0T2lLVDZMX2tqU1V5czJJZ1RYSXBQQU0yYXFDZXZNemcxM3I4MHRzdVhKcUlna1oyX1puenZCQW1ybnRmSW9YWnRkQ01ZaF8tSFE?oc=5",
-   "data": "2026-12-06T20:02:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHVKTG9DTXVUbHQwZnp5N1h4ZDg5OEJSTTEwZGk4d3B4MGVQSFZVbmJxeWdSUWtHU0pDQkRDSVhVYmxtRWY5SWM0WXNqOGUydjVOVVI3RFcwQkdIdUVKQnd1TUJHV18yaS12NWp6MGJCa2dScGc3NmZUY01OUUlvQXdMZEpmV1hRSVJzLQ?oc=5",
+   "data": "2026-12-07T19:55:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Paulo Dantas renuncia ao cargo de governador de Alagoas um mês antes do fim do mandato",
-   "resumo": "Em ofício, emedebista comunicou sua saída do Executivo estadual a partir das 16h deste domingo (6); documento não apresenta os motivos da decisão",
-   "link": "https://jovempan.com.br/politica/paulo-dantas-renuncia-ao-cargo-de-governador-de-alagoas-um-mes-antes-do-fim-do-mandato/",
-   "data": "2026-12-07T01:08:42+00:00",
+   "titulo": "Presidente reúne equipe econômica e líderes do governo antes do anúncio",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/lula-reune-equipe-economica-e-lideres-do-governo-antes-de-anuncio-de-pacote-fiscal/",
+   "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Brasileiro recrutado pelo Exército da Rússia está preso na Ucrânia, diz esposa",
-   "resumo": "Família de brasileiro diz que ele foi atraído para trabalhar como motorista e acabou obrig O brasileiro Marcelo Alexandre da Silva Pereira, de 30 anos, recrutado pelo…",
-   "link": "https://g1.globo.com/rr/roraima/noticia/2026/12/07/brasileiro-recrutado-pelo-exercito-da-russia-esta-preso-na-ucrania-a-ultima-noticia-que-tive-diz-esposa.ghtml",
-   "data": "2026-12-07T06:05:22+00:00",
+   "titulo": "Proposta inclui programa permanente para combater fraudes previdenciárias; entenda",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Sem apoio do Congresso e STF, reforma do Judiciário fica parada até ao menos fevereiro",
+   "titulo": "Gustavo Franco: 'Pacote fiscal de hoje não tem a cara do que espero que será a gestão de Trabuco'",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/sem-apoio-do-congresso-e-stf-reforma-do-judiciario-fica-parada-ate-ao-menos-fevereiro/",
+   "link": "https://www.estadao.com.br/economia/gustavo-franco-pacote-fiscal-de-hoje-nao-tem-a-cara-do-que-espero-que-sera-a-gestao-de-trabuco/",
+   "data": "2026-12-07T22:25:37+00:00",
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Prefeito do Rio decreta a morte da Lapa pela enésima vez",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2026/12/prefeito-do-rio-decreta-a-enesima-morte-da-lapa.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Ataque hacker à LG pode afetar o Brasil? Veja os possíveis impactos",
+   "resumo": "Um ataque hacker contra a LG Energy Solution, fabricante sul-coreana de baterias para carros elétricos e sistemas de armazenamento de energia, provocou a paralisação…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/ataque-hacker-a-lg-pode-afetar-o-brasil-veja-os-possiveis-impactos-edsoftwares.ghtml",
+   "data": "2026-12-07T19:00:14+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Tesla e SpaceX desistem de fusão bilionária após impasse sobre valores",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/07/pro/tesla-e-spacex-desistem-de-fusao-bilionaria-apos-impasse-sobre-valores/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Abel lamenta queda de clube na última rodada: \"Bom na 1ª divisão\"",
+   "resumo": "Lino: “O rebaixamento do Inter era o mais anunciado de todos” Campeão da Copa do Brasil pelo Palmeiras, Abel Ferreira lamentou o rebaixamento do Inter e defendeu mais…",
+   "link": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/12/07/tecnico-do-palmeiras-abel-ferreira-lamenta-rebaixamento-do-inter-e-bom-na-primeira-divisao.ghtml",
+   "data": "2026-12-07T19:00:09+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Anvisa afasta diretor após denúncias de favorecimento a empresas",
+   "resumo": "A Agência Nacional de Vigilância Sanitária (Anvisa) afastou o diretor Daniel Meirelles Fernandes Pereira da Gerência-Geral de Inspeção e Fiscalização Sanitária. Ele é…",
+   "link": "https://www.osaogoncalo.com.br/geral/180868/anvisa-afasta-diretor-apos-denuncias-de-favorecimento-a-empresas",
+   "data": "2026-12-07T19:22:32-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Flamengo é bicampeão do polo aquático feminino",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ0dVZF9ta253bWNFUjhhcGZITGZzRVFRVzRGRlJHUGdWSXBhNWd3Y3M0NU4zbFlmbjRuaWFYNTlFcUhTZ2pLY3FMd19GNXh3Ri1iaWdEemlkWW9uSGtaR1Jhbk5QWW1VYTR6b0kxS1hMVFJvYmdZNExSNUFrX3FRUUw0aXF2aW1JdGVhaXV6dGFIZw?oc=5",
+   "data": "2026-12-07T19:55:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Pacote fiscal de Lula mira emendas e prevê gatilhos de gastos atrelados à dívida pública",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/pacote-fiscal-de-lula-mira-emendas-e-preve-gatilhos-de-gastos-atrelados-a-divida-publica/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Bolsa inverte tendência e cai após anúncio de pacote; dólar fecha em queda menor do que a esperada",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/07/dolar-ibovespa.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Como o mercado avalia novo pacote fiscal do governo e por que as medidas fizeram o Ibovespa cair",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/como-o-mercado-avalia-novo-pacote-fiscal-do-governo-e-por-que-as-medidas-fizeram-o-ibovespa-cair/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Desaceleração é fruto de baixa produtividade e plena carga",
+   "titulo": "As redes sociais e a aflição com a vida que nós não vivemos",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-reversao-ciclica-chegou.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/vera-iaconelli/2026/12/a-vida-que-nao-vivemos.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "GTA 6: como roubar caixa eletrônico? Confira macetes e dicas",
+   "resumo": "Roubar caixas eletrônicos (ATMs) em GTA 6 é uma das formas de conseguir dinheiro para Jason e Lucia, já que cada máquina pode render até milhares de dólares. Para…",
+   "link": "https://www.techtudo.com.br/guia/2026/12/gta-6-roubar-caixa-eletronico-edjogos.ghtml",
+   "data": "2026-12-07T17:35:49+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Pix bate recorde diário com 330,5 milhões de operações, diz BC",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/07/pro/pix-bate-recorde-diario-com-3305-milhoes-de-operacoes-diz-bc/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Ranking de premiações: Palmeiras soma mais que o dobro do Fla",
+   "resumo": "",
+   "link": "https://ge.globo.com/gato-mestre/noticia/2026/12/07/ranking-de-premiacoes-palmeiras-supera-r-350-milhoes-e-soma-mais-que-o-dobro-do-valor-do-flamengo.ghtml",
+   "data": null,
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Fifa define ranking e potes do sorteio para a Copa do Mundo Feminina 2027",
+   "resumo": "A Fifa divulgou, nesta segunda-feira (07), seu último ranking atualizado com as seleções femininas no ano de 2026. A lista é importante pois determina a posição dos…",
+   "link": "https://www.osaogoncalo.com.br/copa-do-mundo/180867/fifa-define-ranking-e-potes-do-sorteio-para-a-copa-do-mundo-feminina-2027",
+   "data": "2026-12-07T19:12:16-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Vasco se reapresenta em 28 de dezembro para 2027",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEd1X1d3NktNZmg0TjQ1ampnRS1pbDR1ZWNhV2toNEozYThmdjhXRGxUNS1rY1lDUk1qX3V5a1QzMEVHa1BlcmIwelUybjM0RXA3T002RVlqeHJsMndMVVJwUkp2TXg2SEFGZURzX0VNeUJxU2RKUWl2LTEzQXo0cUc2Q1gwVFU?oc=5",
+   "data": "2026-12-07T19:41:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Lula quer aprovar pacote de ajuste fiscal antes da votação do Orçamento de 2027",
+   "resumo": "",
+   "link": "https://jovempan.com.br/economia/governo-lula-quer-aprovar-pacote-de-ajuste-fiscal-antes-da-votacao-do-orcamento-de-2027/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "NAKAGAWA: mercado reage com decepção a medidas vagas",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/video/fernando-nakagawa-e-gerson-camarotti-analisam-pacote-fiscal-anunciado-pelo-governo-15315452.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Tereza Cristina, ex-ministra da Agricultura, senadora e candidata ao comando do Senado Foto: Wilton Junior/Estadão",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/eliane-cantanhede/tereza-cristina-entra-no-radar-de-lula-para-presidir-o-senado/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Série sobre Sócrates retrata a derrota que funda uma geração",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/no-corre/2026/12/a-dor-mais-doida.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -179,258 +323,114 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Chefe da CIA cita lei chinesa ao comentar suspeitas no caso Nvidia",
+   "titulo": "Dois novos medicamentos com semaglutida recebem registro da Anvisa",
    "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/06/pro/chefe-da-cia-cita-lei-chinesa-ao-comentar-suspeitas-no-caso-nvidia/",
+   "link": "https://olhardigital.com.br/2026/12/07/medicina-e-saude/dois-novos-medicamentos-com-semaglutida-recebem-registro-da-anvisa/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Douglas Santos completa 100 jogos como capitão do Zenit",
-   "resumo": "Estável na Seleção, Douglas Santos fala de sondagens do Flamengo O lateral-esquerdo Douglas Santos alcançou mais uma marca expressiva com a camisa do Zenit. No último…",
-   "link": "https://ge.globo.com/pb/futebol/noticia/2026/12/07/douglas-santos-completa-100-jogos-como-capitao-do-zenit-e-celebra-marca-historica.ghtml",
-   "data": "2026-12-07T07:00:00+00:00",
+   "titulo": "Ex-diretor afirma que funcionários do Botafogo foram obrigados a assinar carta de apoio a Textor",
+   "resumo": "Após o rebaixamento, Tite não é mais o técnico do Botafogo Ex-diretor geral de operações da SAF Botafogo, o português Alexandre Costa afirmou que funcionários do clube…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/07/ex-diretor-afirma-que-funcionarios-do-botafogo-foram-obrigados-a-assinar-carta-de-apoio-a-textor.ghtml",
+   "data": "2026-12-07T23:17:01+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Personal trainer e lutador de jiu-jitsu é assassinado a tiros em Niterói",
-   "resumo": "A morte do personal trainer e lutador de jiu-jitsu Diego Henrique Fontes de Souza Silva, assassinado com um tiro na cabeça neste sábado (5), no bairro Engenho do Mato…",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/180847/personal-trainer-e-lutador-de-jiu-jitsu-e-assassinado-a-tiros-em-niteroi",
-   "data": "2026-12-06T16:03:01-03:00",
+   "titulo": "Alerta de tempestade mobiliza Defesa Civil em São Gonçalo",
+   "resumo": "O Centro de Monitoramento da Defesa Civil de São Gonçalo emitiu um alerta, na tarde desta segunda-feira (7), devido ao acumulado de chuvas previsto para o município.A…",
+   "link": "https://www.osaogoncalo.com.br/sao-goncalo/180866/alerta-de-tempestade-mobiliza-defesa-civil-em-sao-goncalo",
+   "data": "2026-12-07T18:20:13-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Macaé prevê levar educação musical a mais de 10 mil alunos",
+   "titulo": "Botafogo inicia reestruturação após cair para Série B",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT3BqcFlKbFpveERQak9RLUtNYXJOWER3bkItczFweFI0Z1pKckk2UFlTTk0tMVBnN1hYc0ZYdzROMVdOUlhsNVNRQWhUWTNzc3daVklBbnN4LVB3RVFITTFfaVFRSmZBbjVCOVJrY0Y3S3puUFZTRDc1R2NqcXZMbG5qZW9HWGd4?oc=5",
-   "data": "2026-12-06T20:02:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jbkZpcXowWDlZbHVFM3c5RmdMS050bnU2RGdEMVhQT3VBbzJWNVVFLVJTUUNzUnNOU3c1cW1IUEJEQmh6am9CX0hHS1FsdjRNVFlWUWRHNXowUkpYLXBUcU1IY0NpT2RBWVlPZjRUX044OWJNMzhxQg?oc=5",
+   "data": "2026-12-07T19:40:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Validada pelo STF, dosimetria desagrada bolsonaristas e petistas",
-   "resumo": "Enquanto base do governo Lula chama decisão de retrocesso, apoiadores do ex-presidente querem anistia para os condenados pelo 8 de Janeiro",
-   "link": "https://jovempan.com.br/politica/validada-pelo-stf-dosimetria-desagrada-bolsonaristas-e-petistas/",
-   "data": "2026-12-06T23:18:26+00:00",
+   "titulo": "Dólar fecha em R$ 5,69 após anúncio de novas medidas fiscais",
+   "resumo": "Leitura dos agentes, em um primeiro momento, é que o pacote vai na direção correta, mas ainda não abarca diversos pontos estruturais",
+   "link": "https://jovempan.com.br/economia/dolar-fecha-em-r-569-e-ibovespa-cai-apos-anuncio-de-novas-medidas-fiscais/",
+   "data": "2026-12-07T21:55:00+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Quem envia os alertas da Defesa Civil para os celulares? E quando?",
+   "titulo": "Anvisa afasta diretor de fiscalização após denúncias de favorecimentos",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/07/quem-envia-os-alertas-da-defesa-civil-para-os-celulares-e-como-eles-sao-definidos-grande-sp-ja-teve-189-disparos-desde-dezembro-de-2024.ghtml",
-   "data": "2026-12-07T09:12:02+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Atuação do TCP no Rio se estende por áreas como os complexos de Israel e da Maré Foto: Reprodução",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/parar-a-brasil-na-bala-como-tcp-virou-3-faccao-nacional-com-uso-de-drones-com-granada-e-fuzis/",
-   "data": "2026-12-07T08:30:00+00:00",
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Perspectiva identitária tem avançado contra a academia",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/lygia-maria/2026/12/ciencia-nao-e-religiao.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "10 jogos que concorrem ao The Game Awards para você testar ainda em 2026",
-   "resumo": "Faltam poucos dias para sabermos qual dos lançamentos deste ano vai ser coroado como o melhor do ano no The Game Awards 2026, que acontece no dia 10 de dezembro. No…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/10-jogos-que-concorrem-ao-the-game-awards-para-voce-testar-ainda-em-2026-edqualcomprarjg.ghtml",
-   "data": "2026-12-07T08:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Tumbas reais maias intactas revelam conexões com antiga cidade do México",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/06/ciencia-e-espaco/tumbas-reais-maias-intactas-revelam-conexoes-com-antiga-cidade-do-mexico/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Fim de ciclo? Veja quem termina o ano em baixa no Santos e pode sair",
-   "resumo": "Voz do Setorista: Santos prevê assédio a Bontempo, mas quer mantê-lo no elenco de 2027 O Santos fechou 2026 classificado à Conmebol Libertadores e com muitos jogadores…",
-   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/07/fim-de-ciclo-veja-quem-termina-o-ano-em-baixa-no-santos-e-pode-sair.ghtml",
-   "data": "2026-12-07T07:00:02+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "STJD recomenda arquivar pedido do Botafogo para investigar jogo entre Grêmio e Mirassol",
-   "resumo": "O Superior Tribunal de Justiça Desportiva (STJD) recomendou o arquivamento do pedido do Botafogo para investigar a partida entre Grêmio e Mirassol, pela última rodada do…",
-   "link": "https://www.osaogoncalo.com.br/esportes/180846/stjd-recomenda-arquivar-pedido-do-botafogo-para-investigar-jogo-entre-gremio-e-mirassol",
-   "data": "2026-12-06T13:08:15-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Obra do Parque Aeroporto chega a 17% de execução em Macaé",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWDUxcmZlMlpWejVQRF9zeVZzczZGY0oyR3NHMkg1bkgyeENrWUlMSDRaOU41Y0pmSnp6eHJmNXRhNUhCLUU2bUJxZk56V2JtY1lJaHlPcWVhOUdCdWl0Rk5IUTRUX0dnN3BpZ1ZZcGppaUk5TmRPbzkxeGYxbXI5ZEZ1cmEzM0dRTXc?oc=5",
-   "data": "2026-12-06T20:02:00+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Flávio Bolsonaro fala em 'traíras' e critica direita que nega o bolsonarismo",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/flavio-bolsonaro-fala-em-trairas-e-critica-direita-que-nega-vinculo-com-bolsonarismo/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Defesa Civil emite alerta severo para ventos fortes na Grande SP",
-   "resumo": "Defesa Civil emite alerta severo para fortes rajadas de vento na Região Metropolitana de SP A Defesa Civil emitiu na manhã desta segunda-feira (7) um alerta severo para…",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/07/defesa-civil-emite-alerta-severo-para-ventos-fortes-na-grande-sp-rajadas-podem-superar-50-kmh.ghtml",
-   "data": "2026-12-07T09:23:31+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "PCC e CV já estão em mais da metade das cidades da Amazônia: mapa expõe avanço do crime",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/pcc-e-cv-ja-estao-em-mais-da-metade-das-cidades-da-amazonia-mapa-expoe-avanco-do-crime/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Reclamações devido a barulho em SP bateram recorde em 2025",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/caos-planejado/2026/12/uma-solucao-para-o-barulho-na-cidade.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Review Motorola Razr Fold: marca acerta, mas ainda falta polimento",
-   "resumo": "O Motorola Razr Fold marca a estreia da fabricante no segmento de celulares dobráveis em formato “livro”, ampliando uma linha que até então apostava exclusivamente nos…",
-   "link": "https://www.techtudo.com.br/review/2026/12/review-motorola-razr-fold-marca-acerta-mas-ainda-falta-polimento-edmobile.ghtml",
-   "data": "2026-12-07T07:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "NASA revela primeiras imagens de novo telescópio espacial nesta segunda-feira (7)",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/06/ciencia-e-espaco/nasa-revela-primeiras-imagens-de-novo-telescopio-espacial-nesta-segunda-feira-7/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Primeiro da barca? Botafogo não vai comprar direitos de Medina, que deixará o clube",
-   "resumo": "Após o rebaixamento, Tite não é mais o técnico do Botafogo O Botafogo definiu que não vai comprar 50% dos direitos econômicos do meia Medina. O argentino será o primeiro…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/07/primeiro-da-barca-botafogo-nao-vai-comprar-direitos-de-medina-que-deixara-o-clube.ghtml",
-   "data": "2026-12-07T04:00:00+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria",
-   "resumo": "O ministro do Supremo Tribunal Federal (STF) Kassio Nunes Marques votou, neste sábado (5), votou a favor da Lei da Dosimetria.Seguindo o relator, ministro Alexandre de…",
-   "link": "https://www.osaogoncalo.com.br/geral/180845/seguindo-relator-nunes-marques-vota-a-favor-da-lei-da-dosimetria",
-   "data": "2026-12-06T11:49:17-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Niterói abre visitas gratuitas à Igreja de São Francisco Xavier",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcFh6OG1qYnFOQ1ZLZFZHTXdmWU15REJteE5Tek1xTUhUTVgxSFdWMnJ3NVFzTEdvSG1MalNjWUMzLWRRcTRONXhtQjExT1Baa1lXc2RoakxlS2taaWlSSWpTS0FBd2h0RlhNZTVVMlhzc1RvbEI4VTRxWm9HVGZiYmRTSEEwZXBqeGw0cmdR?oc=5",
-   "data": "2026-12-06T20:02:00+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Em crise, Correios negociam compra de 63 mil computadores por R$ 538 milhões",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/em-crise-correios-negociam-compra-de-63-mil-computadores-por-r-538-milhoes/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Perdeu o Fantástico? Assista às reportagens",
-   "resumo": "",
-   "link": "https://g1.globo.com/fantastico/playlist/videos-veja-todas-as-reportagens-do-fantastico.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Saiba como vai funcionar força-tarefa para combater crime organizado na América do Sul",
+   "titulo": "Nikolas Ferreira e irmãos Bolsonaro travam nova briga na direita; entenda",
    "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/pf-anuncia-forca-tarefa-combater-crime-organizado-america-do-sul-saiba-como-vai-funcionar-npr/",
+   "link": "https://www.estadao.com.br/politica/nikolas-ferreira-e-irmaos-bolsonaro-travam-nova-briga-na-direita-entenda-nprp/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Construtoras freiam lançamentos de imóveis para 2027 com juros altos, câmbio e falta de mão de obra",
-   "resumo": "Entidades e empresários projetam uma desaceleração da construção civil e um freio nos lançamentos imobiliários em 2027, pressionados pelo crédito caro e pela…",
-   "link": "https://c-level.folha.uol.com.br/negocios/2026/12/construtoras-freiam-lancamentos-de-imoveis-para-2027-com-juros-altos-cambio-e-falta-de-mao-de-obra.shtml",
-   "data": "2026-12-06T23:00:00-03:00",
+   "titulo": "Novo pacote de ajuste do governo Lula projeta aumento de tributo e trava mais dura para crescimento dos gastos",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-apresenta-pacote-para-economizar-ate-r-78-bi-em-2027-e-preve-alta-de-arrecadacao-de-r-22-bi.shtml",
+   "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Achadinhos TechTudo de Natal no 12.12: 7 opções para aproveitar as ofertas",
-   "resumo": "Nem todo presente precisa ser complicado para fazer sucesso. Às vezes, um acessório que facilita a rotina, um dispositivo para aproveitar melhor o tempo livre ou um…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/achadinhos-techtudo-de-natal-no-1212-opcoes-para-aproveitar-as-ofertas-edqualcomprarie.ghtml",
-   "data": "2026-12-07T06:00:00+00:00",
+   "titulo": "Prenda-Me se For Capaz é baseado em fatos reais? Veja a inspiração do filme",
+   "resumo": "O filme Prenda-Me Se For Capaz é baseado em uma história real. Na obra, um jovem se passa por piloto de avião, médico e advogado enquanto engana bancos e despista o FB…",
+   "link": "https://www.techtudo.com.br/guia/2026/12/prenda-me-se-for-capaz-e-baseado-em-fatos-reais-veja-a-inspiracao-do-filme-streaming.ghtml",
+   "data": "2026-12-07T20:30:01+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Resumo do OD: Telescópio Roman abre os olhos; robôs vão tomar Dubai; alerta na internet!",
-   "resumo": "IAs ainda não lançadas encontraram pontos fracos nas travas atuais da web; empresas anteciparam troca de suas proteções digitais O post Resumo do OD: Telescópio Roman…",
-   "link": "https://olhardigital.com.br/2026/12/07/pro/resumo-do-od-telescopio-roman-abre-os-olhos-robos-vao-tomar-dubai-alerta-na-internet/",
-   "data": "2026-12-07T09:40:00+00:00",
+   "titulo": "Seu Pix e WhatsApp estão seguros? Entenda a criptografia pós-quântica",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/07/seguranca/saiba-se-a-criptografia-pos-quantica-afeta-seu-whatsapp-e-pix/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Benfica procura Lescano, mas Vasco fecha porta para saída do meia",
-   "resumo": "Almirante: \"Lescano vem para disputar entre os melhores do Brasileiro em 2027\" Alan Lescano só está no Vasco há três meses, mas se valorizou o suficiente a ponto de…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/07/benfica-procura-lescano-mas-vasco-fecha-porta-para-saida-do-meia.ghtml",
-   "data": "2026-12-07T05:00:00+00:00",
+   "titulo": "Bota anuncia a saída de Tite do comando da equipe",
+   "resumo": "Anatomia da queda: o caminho do Botafogo até o 4° rebaixamento O Botafogo anunciou, nesta segunda-feira, a demissão de Tite. O comunicado oficial foi divulgado dias após…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/07/botafogo-anuncia-a-demissao-de-tite.ghtml",
+   "data": "2026-12-07T19:46:42+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Natal Estrelado inaugura iluminação do Campo de São Bento, em Niterói",
-   "resumo": "Nem a chuva tirou o brilho da noite de Natal no Campo de São Bento, em Icaraí, neste sábado (05). Moradores e visitantes foram ao parque para a inauguração da decoração…",
-   "link": "https://www.osaogoncalo.com.br/cadernos-especiais/180844/natal-estrelado-inaugura-iluminacao-do-campo-de-sao-bento-em-niteroi",
-   "data": "2026-12-06T11:47:40-03:00",
+   "titulo": "Polícia prende homem acusado de assassinar lutador de jiu-jitsu em Niterói",
+   "resumo": "Foi preso na tarde desta segunda-feira (7) o homem acusado de matar o lutador de jiu-jitsu Diego Henrique Fontes de Souza Silva, em Niterói, na Região Metropolitana do…",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/180865/policia-prende-homem-acusado-de-assassinar-lutador-de-jiu-jitsu-em-niteroi",
+   "data": "2026-12-07T18:13:56-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Loja no Centro de Maricá reúne produtos da agricultura familiar",
+   "titulo": "Palmeiras é penta da Copa do Brasil e enfrentará Fla",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMkY3cGh2VS1Gdzk2WHZQRmpoc1pMWXYyX2otbHNFb3JWdkNvck9TQUZNbk5aSmpIQk1xMHVWN196UTdiTVU5a0pQeEhPcXcxRmJSQzBud1VTdW0wMHROb3BveHNxa0VzQ0VaS240ZlNJdFBMcHVqT3VTTUI0TVd5c3dYendRdw?oc=5",
-   "data": "2026-12-06T20:02:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeXBSS2JHYnlONDVsNTM4UG1BdGw2WnZrNC1USElFazFkSDlCZXV5SU9kLXl6QUJtMWNEcUNtNmNZX1VTRnBJYlpXMnViRHk3eXQ4cC1WdDQ1clJMSzRLYXdDWWRkekhYOWs5N1NseUZ0U2UxT3g0WGYwTjJPdHdYUlFVQQ?oc=5",
+   "data": "2026-12-07T19:40:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Após derrota pontual, Netanyahu acusa Eisenkot de se aliar a 'inimigos de Israel'",
-   "resumo": "Primeiro-ministro criticou apoio de partidos árabes à formação de um governo minoritário; Parlamento terá até sete dias para votar a nova administração",
-   "link": "https://jovempan.com.br/mundo/apos-derrota-pontual-netanyahu-acusa-eisenkot-de-se-aliar-a-inimigos-de-israel/",
-   "data": "2026-12-07T10:04:15+00:00",
+   "titulo": "Ibovespa fecha em queda de 0,83%, aos 168.867 pontos",
+   "resumo": "O Ibovespa fechou em queda de 0,83%, aos 168.867 pontos.",
+   "link": "https://jovempan.com.br/economia/ibovespa-fecha-07-12-2026/",
+   "data": "2026-12-07T21:32:01+00:00",
    "cor": "#d71920"
   }
  ]
