@@ -1,27 +1,171 @@
 {
- "atualizado": "2026-12-15T05:37:25.326571+00:00",
+ "atualizado": "2026-12-16T02:12:53.553402+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "Corpo de Raoni é velado em MT e será levado a aldeia kayapó para ritual",
+   "titulo": "Escala 5x2 começa amanhã: veja perguntas e respostas sobre novas regras",
    "resumo": "",
-   "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/corpo-de-cacique-raoni-sera-velado-em-mt-e-levado-para-aldeia-onde-havera-ritual-tradicional-kayapo.ghtml",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Morre cacique Raoni Metuktire, aos 94 anos, uma das principais lideranças indígenas do Brasil",
+   "titulo": "Congresso pode votar 'pautas-bomba' sobre as contas públicas e preço de energia elétrica após ajuste fiscal",
    "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/morre-cacique-raoni-metuktire-uma-das-principais-liderancas-indigenas-do-brasil-npr/",
-   "data": "2026-12-14T18:11:07+00:00",
+   "link": "https://www.estadao.com.br/economia/congresso-pode-votar-pautas-bomba-sobre-as-contas-publicas-e-conta-de-luz-apos-ajuste-fiscal/",
+   "data": "2026-12-16T00:36:45+00:00",
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Lula propõe cortes, mas Senado e Judiciário não estão dispostos",
+   "titulo": "Marina Silva e a vaga no STF revelam que mérito tem gênero",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/cecilia-machado/2026/12/ajuste-fiscal-nao-admite-excecoes.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/joanna-moura/2026/12/essa-vaga-e-de-homem.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Lookbook no Instagram: o que é e como fazer a nova trend",
+   "resumo": "O lookbook no Instagram é uma tendência que vem ganhando espaço nas redes sociais e permite transformar fotos em produções de moda com a ajuda de efeitos da plataforma…",
+   "link": "https://www.techtudo.com.br/dicas-e-tutoriais/2026/12/lookbook-no-instagram-o-que-e-e-como-fazer-a-nova-trend-de-fotos-com-ia-edapps.ghtml",
+   "data": "2026-12-15T17:19:43+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "G20 usa termo “Superinteligência” em declaração final; Brasil não assina documento",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/g20-usa-termo-superinteligencia-em-declaracao-final-brasil-nao-assina-documento/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Carissa Moore leva e melhor sobre a brasileira Luana Silva e vai para a final; siga a etapa de Pipeline",
+   "resumo": "",
+   "link": "https://ge.globo.com/surfe/wsl/ao-vivo/wsl-pipeline-2026-siga-os-brasileiros-na-disputa-do-titulo.ghtml",
+   "data": "2026-12-15T22:58:56+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Em defesa do Consumidor e da Família",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Campos abre nesta sexta agenda do CadÚnico para janeiro",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT2RLZ0ZSWXJDdlBuYWhXajU5WGQ3Q0tjM19BQ3RGd0hJdHdQSjFEa09Cdk5YLWNWXzdjaVRQQlNodEt6X1psdkgxaEJGaVZzelV4cWJCOXNxdmNMVC1VcFIxejB6Tl9LbVBVOF9RN09QODlETTdvc1FkSXRWdnoydGM4MXhrMmtweUlR?oc=5",
+   "data": "2026-12-15T23:22:58+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "'Não dá para assinar se não concorda', diz Lula sobre rejeição do Brasil à declaração do G20",
+   "resumo": "Declaração foi dada durante entrevista coletiva após o fim da reunião que aconteceu nesta terça-feira (15), em Miami, na Flórida",
+   "link": "https://jovempan.com.br/politica/nao-da-para-assinar-se-nao-concorda-diz-lula-sobre-rejeicao-do-brasil-a-da-declaracao-do-g20/",
+   "data": "2026-12-16T00:19:40+00:00",
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Quase metade dos acordos coletivos ainda não foi adaptada à nova escala",
+   "resumo": "",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/faltando-menos-de-um-dia-para-mudanca-na-escala-6x1-quase-metade-dos-acordos-coletivos-ainda-nao-foi-adaptada.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Pé-de-Meia, Farmácia Popular, PAC e mais: onde o governo propôs reduzir verbas",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/economia/pe-de-meia-farmacia-popular-saude-indigena-e-pac-onde-o-governo-propos-reduzir-orcamento-em-2027/",
+   "data": "2026-12-15T17:39:50+00:00",
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Elite progressista do país pode constranger Lula, não o Senado",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/wilson-gomes/2026/12/e-a-elite-progressista-do-pais-que-pode-constranger-lula-mas-nao-o-senado.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "IA do Google faz tarefas sozinha; veja quando chega ao Brasil",
+   "resumo": "O Google lançou nesta segunda-feira (14) o Gemini Agent, novo modelo autônomo de IA projetado para executar tarefas sozinho em segundo plano. A tecnologia consegue…",
+   "link": "https://www.techtudo.com.br/noticias/2026/12/gemini-agent-ia-do-google-faz-tarefas-sozinha-veja-quando-chega-ao-brasil-edsoftwares.ghtml",
+   "data": "2026-12-15T14:38:23+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "OpenAI afirma ter resolvido problema matemático que vale mais de R$ 5 milhões",
+   "resumo": "Empresa publicou um artigo de 45 páginas com a demonstração atribuída a um modelo interno de IA, ainda não divulgado O post OpenAI afirma ter resolvido problema…",
+   "link": "https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/openai-afirma-ter-resolvido-problema-matematico-que-vale-mais-de-r-5-milhoes/",
+   "data": "2026-12-15T23:48:00+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Luana Silva perde chance de título mundial, mas avança",
+   "resumo": "Luana Silva tira 3.83 e se classifica na etapa de Pipeline O sonho do inédito título mundial feminino para o Brasil precisou ser adiado. Atual sétima colocada do…",
+   "link": "https://ge.globo.com/surfe/wsl/noticia/2026/12/15/luana-silva-perde-chance-de-titulo-mundial-mas-avanca-as-quartas-em-pipeline-nos-eua.ghtml",
+   "data": "2026-12-15T22:37:57+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Alcântara ganha nova referência em educação com escola intercultural e formação integral",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/publieditorial/180936/alcantara-ganha-nova-referencia-em-educacao-com-escola-intercultural-e-formacao-integral",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Escola do Recreio soma 815 prêmios em olimpíadas do conhecimento",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjVvZU54ZXE3S01ndmZiTWo3Mm1Pb0VOa2s3WnctbDNicTFQWWgzWVJVMjBaOERiNVpoelNadUt4VVh6dkxwYUJmM3dYOTl6MDVUTDBUWEhYYi1nV0VQdVNhbW1RUVFUc2dQblhFUmdDNllkdFo1TURVSi1CWUVFY2czNEM3S04ydnVjU1UwUHk1QQ?oc=5",
+   "data": "2026-12-15T22:07:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Governo faz crítica a omissão sobre clima e transição energética na declaração da cúpula",
+   "resumo": "O país não apareceu na lista de endossos da versão do documento que circulou ao fim da cúpula",
+   "link": "https://jovempan.com.br/politica/brasil-rejeita-declaracao-do-g20-e-critica-omissao-sobre-clima-e-transicao-energetica/",
+   "data": "2026-12-15T22:39:00+00:00",
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Brasil não assina declaração do G20 divulgada pelos EUA e critica Trump por omitir 'temas relevantes'",
+   "resumo": "",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Fábio Alves: Trabuco assume Fazenda com confiança do mercado abalada e risco fiscal elevado",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/economia/fabio-alves/o-reverso-da-fortuna-trabuco-assume-fazenda-com-confianca-do-mercado-abalada-e-risco-fiscal-elevado/",
+   "data": "2026-12-15T23:00:00+00:00",
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Dizer que controle de acesso às praias do Rio segrega é falácia",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/rio-entre-o-caos-e-a-segregacao.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -35,401 +179,257 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "NASA divulga imagens de telescópio com 10 bilhões de pixels; veja como explorar",
-   "resumo": "Fotos do Nancy Grace Roman revelam detalhes impressionantes de nebulosas, galáxias e estrelas O post NASA divulga imagens de telescópio com 10 bilhões de pixels; veja…",
-   "link": "https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/nasa-divulga-imagens-de-telescopio-com-10-bilhoes-de-pixels-veja-como-explorar/",
-   "data": "2026-12-15T01:56:53+00:00",
+   "titulo": "Gol confirma vazamento de dados de passageiros e alerta para golpes",
+   "resumo": "Incidente ocorreu em 10 de dezembro e expôs informações como CPF, telefone e dados de reservas; companhia afirma que senhas e dados financeiros não foram comprometidos O…",
+   "link": "https://olhardigital.com.br/2026/12/15/seguranca/gol-confirma-vazamento-de-dados-de-passageiros-e-alerta-para-golpes/",
+   "data": "2026-12-15T21:31:39+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Jogadores usam máscara de comentarista após gol: \"Pior que meu divórcio\"",
-   "resumo": "Torcedores do United tentam impedir saída do ônibus do time para jogo da Premier League Uma comemoração inusitada chamou a atenção na Premier League nesta segunda-feira…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/15/jogadores-usam-rosto-de-comentarista-em-comemoracao-e-reacao-viraliza-pior-que-meu-divorcio.ghtml",
-   "data": "2026-12-15T05:04:08+00:00",
+   "titulo": "Italo celebra 1 ano do filho em Pipeline durante folga na WSL",
+   "resumo": "Italo Ferreira aproveitou o dia sem competição masculina em Pipeline (Havaí) para comemorar o aniversário de 1 ano do filho Martin. Acompanhado do primogênito e da…",
+   "link": "https://ge.globo.com/surfe/wsl/noticia/2026/12/15/italo-ferreira-celebra-aniversario-de-1-ano-do-filho-em-pipeline-durante-folga-na-wsl.ghtml",
+   "data": "2026-12-15T21:41:23+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Em defesa do Consumidor e da Família",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
-   "data": null,
+   "titulo": "Crítica OSG - sem spoiller | Avengers: Doomsday aposta alto em novo capítulo dos Vingadores",
+   "resumo": "Fazer com que um filme atravesse gerações com personagens importantes para a história do cinema é um desafio para qualquer produção. Depois de construir um universo…",
+   "link": "https://www.osaogoncalo.com.br/cultura-e-lazer/181077/critica-osg---sem-spoiller--avengers-doomsday-aposta-alto-em-novo-capitulo-dos-vingadores",
+   "data": "2026-12-15T21:11:29-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "O Fluminense_Edição de Terça-feira 15 de dezembro de 2026.pdf",
+   "titulo": "Farmácia Popular terá remédios manipulados de graça para crianças",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ1JKMEVuTFhzZ19QSTRXdTd0QkxjaFlyVVdxaFYySTQ3Z19xOEN3WTN3T3VXQnZSb1U5SVdfeGU4cTJ1c29mNkJoRTEzb3VkWGxRVkNISXphWjFfOExPQjJ1aXByVWdpaEZ2bTVKb0ZITHJHNW9TbUpsdWQ1eHpNT3FMUkZtWG9zZlVJZkdkdXczLVI1VEEydHlaTkVYRjlWOXQ3bmxZOXhkb1k?oc=5",
-   "data": "2026-12-15T03:19:05+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmxfX1owOGhnXzIycHZzR25JZUxJUi1vY3FKR2U5YlhIeVhqaWlfSVBVXzFLdmJFeDFPTHJEdklyb2tWby1YVzhSX3RXQjFRT21laFhMYklIOWhXMU9ReTJHbW81bloxRzlWcFJsYVA4VG1YUjRDM3hvdmljdjJEbkxtTXVNOFZad1JRYnVTcVIzTnFVcE9QQQ?oc=5",
+   "data": "2026-12-15T22:03:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Morre cacique Raoni, aos 94 anos, uma das principais lideranças indígenas do Brasil",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/cacique-raoni-lider-indigena-morte/",
-   "data": null,
+   "titulo": "Lula sobre ignorar Trump no G20: 'Não vi quando ele chegou'",
+   "resumo": "Questionado sobre o porque não compareceu no jantar para os líderes de Estados, Lula disse que não foi porque tinha que preparar o discurso",
+   "link": "https://jovempan.com.br/politica/lula-sobre-ignorar-trump-no-g20-nao-vi-quando-ele-chegou/",
+   "data": "2026-12-16T00:03:26+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Choro, cantos e ornamentos: como os Kayapó se despedem dos mortos",
-   "resumo": "Cacique Raoni, uma das maiores lideranças indígenas do mundo, morre em Mato Grosso O povo indígena Mẽbêngôkre, também conhecido como Kayapó, que tinha como líder o…",
-   "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/corpo-ornamentado-choro-e-lamentos-como-e-o-ritual-funebre-dos-kayapo-povo-do-cacique-raoni.ghtml",
-   "data": "2026-12-15T00:13:25+00:00",
+   "titulo": "Lula diz que Trump deu 'guarida a milicianos que perderam as eleições'",
+   "resumo": "Lula faz balanço do G20 GloboNews O presidente Luiz Inácio Lula da Silva (PT) disse nesta terça-feira (15), em entrevista coletiva à imprensa no G20 , que o presidente…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml",
+   "data": "2026-12-16T00:14:28+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "O que é o grande disco de madeira que Raoni usava no lábio? Entenda significado",
+   "titulo": "Câmara aprova MP do Desenrola 3, que prorroga Gás do Povo até 2031; texto vai ao Senado",
    "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/o-que-e-o-grande-disco-de-madeira-que-raoni-usava-no-labio-entenda-significado-npr/",
-   "data": "2026-12-14T20:24:26+00:00",
+   "link": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/",
+   "data": "2026-12-15T19:02:27+00:00",
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "A direita não se ajuda e, desde o revés de Flávio, está sem chão",
+   "titulo": "Odiar os mercados é antiético e não oferece nenhuma felicidade",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/joel-pinheiro-da-fonseca/2026/12/a-direita-precisa-descartar-seus-idolos.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/deirdre-nansen-mccloskey/2026/12/odiar-os-mercados-e-antietico-e-infeliz.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "7 erros ao usar fones de ouvido que podem colocar sua saúde em risco",
-   "resumo": "Ouvir sons altos, dormir com fones de ouvido e usar o acessório por muitas horas seguidas são algumas atitudes que podem prejudicar a audição e levar à perda auditiva…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/7-erros-ao-usar-fones-de-ouvido-que-podem-colocar-sua-saude-em-risco-edinfoeletro.ghtml",
-   "data": "2026-12-15T05:00:01+00:00",
+   "titulo": "Quando Vingadores: Doutor Destino chega ao streaming? Veja o que achamos do filme",
+   "resumo": "Vingadores: Doutor Destino chega aos cinemas brasileiros no dia 16 de dezembro e reúne os heróis mais de sete anos depois de Ultimato. Dirigido pelos irmãos Anthony e…",
+   "link": "https://www.techtudo.com.br/guia/2026/12/quando-vingadores-doutor-destino-chega-ao-streaming-streaming.ghtml",
+   "data": "2026-12-15T23:00:00+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "OpenAI lança Skydive, ferramenta que controla o computador por comandos de voz e texto",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/openai-lanca-skydive-ferramenta-que-controla-o-computador-por-comandos-de-voz-e-texto/",
-   "data": null,
+   "titulo": "Lula critica G20 por ignorar mudanças climáticas: “Contramão da realidade”",
+   "resumo": "Segundo presidente brasileiro, esta é a primeira vez em 18 anos que o encontro dos líderes das maiores economias do mundo deixa o tema de fora O post Lula critica G20…",
+   "link": "https://olhardigital.com.br/2026/12/15/ciencia-e-espaco/lula-critica-g20-por-ignorar-mudancas-climaticas-contramao-da-realidade/",
+   "data": "2026-12-15T21:16:47+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Vozinha abre o jogo sobre fama após a Copa: “Quiseram se aproveitar de mim”",
-   "resumo": "Vozinha: \"Pressão é estar doente ou não ter o que comer\" O goleiro Vozinha, de Cabo Verde, revelou que pessoas e empresas tentaram se aproveitar de sua popularidade após…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/15/vozinha-abre-o-jogo-sobre-fama-apos-a-copa-quiseram-se-aproveitar-de-mim.ghtml",
-   "data": "2026-12-15T05:31:40+00:00",
+   "titulo": "Santos prioriza renovação com Neymar e mais três; veja situações",
+   "resumo": "Ana Canhedo analisa as movimentações do Santos na janela de transferências O Santos intensificou as conversas para as renovações de quatro jogadores importantes de seu…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/15/santos-prioriza-renovar-com-neymar-arthur-cebolinha-e-coutinho-veja-as-negociacoes.ghtml",
+   "data": "2026-12-15T21:53:13+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Suspeito de matar prefeito de Rio Bonito é preso no Rio",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/180983/suspeito-de-matar-prefeito-de-rio-bonito-e-preso-no-rio",
-   "data": null,
+   "titulo": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16)",
+   "resumo": "O Supremo Tribunal Federal (STF) formou maioria nesta terça-feira (15) para manter o início da transição da escala 6x1 para o modelo 5x2 nesta quarta-feira (16). O…",
+   "link": "https://www.osaogoncalo.com.br/geral/181076/stf-forma-maioria-para-manter-inicio-da-escala-5x2-nesta-quarta-feira-16",
+   "data": "2026-12-15T20:59:30-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Balé do Ar tem última sessão do Natal em Maricá",
+   "titulo": "Joaquín Papa e Eduardo Barroca acertam preparação do Flamengo para 2027",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lUEJaTFVUQTRQWUo0X2lfWEZ1eWU2ZXlMUXI4aWtfZVZCcTFsdXNUMFVNenpWMUNXcWNXbExURzBPa1E3S1RTbE9QRWdHTkNibnZDNDhTd3RCZWphZl8xWWJWWUxkVUlTM0VrMGNUX0kyOVViLW5hd19PRGU?oc=5",
-   "data": "2026-12-14T19:59:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUEVxdzMwMG1oQVg5Z2FaMGhWZ2tGcTFzNzFQQlJfTkZCQi0xSlpvOGpPVDExTzdNLXdFVXVmQ2lkQlB3SVFnMkNRVTB3OURGdmdRUV9UUTFubmFGVXVJTjc2TW5haG5TUTBmcnNReVJYaVo1dldrMmdlWTl6ZkZaLXduYWc4NjFHZUFMWmhsWmVrUUV1UEdhcVpPWUtUcFA2?oc=5",
+   "data": "2026-12-15T22:03:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Amizade com Sting e relação com Lula: quem foi cacique Raoni",
+   "titulo": "O que muda com a implantação da escala 5×2?",
    "resumo": "",
-   "link": "https://jovempan.com.br/politica/amizade-com-sting-e-relacao-com-lula-quem-foi-cacique-raoni-lider-indigena-que-morreu-aos-94-anos/",
+   "link": "https://jovempan.com.br/politica/o-que-muda-com-a-implantacao-da-escala-5x2/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Lula lamenta morte decreta luto oficial de três dias: 'Foi um gigante'",
-   "resumo": "",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/lula-decreta-luto-oficial-de-3-dias-pela-morte-do-cacique-raoni.ghtml",
-   "data": "2026-12-15T02:14:58+00:00",
+   "titulo": "'Não uso black tie', brincou Lula ao justificar ausência em jantar de Trump",
+   "resumo": "O presidente brasileiro Luiz Inácio Lula da Silva discursa em coletiva de imprensa após a Cúpula de Líderes do G20 em Doral, no hotel Ritz-Carlton Coconut Grove em…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/15/nao-uso-black-tie-brincou-lula-ao-justificar-ausencia-em-jantar-oferecido-por-trump.ghtml",
+   "data": "2026-12-16T01:07:47+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Lula assinou demarcação de terra indígena onde Raoni cresceu semanas antes da morte do cacique",
+   "titulo": "Vera: Por que Lula quer chefes da centro-direita no governo? O alvo é Tarcísio, maior rival do PT em 2030",
    "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/lula-assinou-demarcacao-de-terra-indigena-onde-raoni-cresceu-semanas-antes-da-morte-do-cacique-npr/",
-   "data": "2026-12-14T19:55:31+00:00",
+   "link": "https://www.estadao.com.br/politica/vera-rosa/lula-tenta-atrair-cupula-de-centro-direita-em-estrategia-para-desidratar-apoio-a-tarcisio/",
+   "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Para transar é necessário que habitemos nosso próprio corpo",
+   "titulo": "Milagrito é a minha palavra do ano após ir à Cidade do México",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/vera-iaconelli/2026/12/para-transar-e-necessario-ter-corpo.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/socorro-acioli/2026/12/a-minha-palavra-do-ano.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Melhor air fryer para dar de Natal: 5 opções — da barata à top",
-   "resumo": "A air fryer pode ser um ótimo mimo de Natal tanto para quem está montando a primeira cozinha quanto para quem adora preparar receitas para a família. Com a popularização…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/melhor-air-fryer-para-dar-de-natal-edqualcomprarlb.ghtml",
-   "data": "2026-12-15T05:00:01+00:00",
+   "titulo": "10 filmes de romance muito bons que ganharam destaque em 2026",
+   "resumo": "Os filmes de romance em destaque em 2026 são obras que agradam diversos públicos: vão desde roteiros clichês a adaptações de clássicos, até originais que surpreendem em…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-de-romance-muito-bons-que-ganharam-destaque-em-2026-streaming.ghtml",
+   "data": "2026-12-15T20:30:00+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Como Trump usou autoridades de segurança para ajudar chefe da Nvidia",
-   "resumo": "Articulação envolveu autoridades de segurança nacional, que transmitiram ao advogado do conselho da Nvidia garantias de que o executivo não representava uma ameaça à…",
-   "link": "https://olhardigital.com.br/2026/12/14/pro/como-trump-usou-autoridades-de-seguranca-para-ajudar-chefe-da-nvidia/",
-   "data": "2026-12-15T00:59:47+00:00",
+   "titulo": "Empresa russa usa chatbots e aplicativos espiões para recrutar jovens para guerra",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/15/pro/empresa-russa-usa-chatbots-e-aplicativos-espioes-para-recrutar-jovens-para-guerra/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Goleira desabafa após defender pênalti da namorada",
-   "resumo": "Palmeiras 1 (2) x (2) 0 São Paulo - Gol do Palmeiras! Pênalti convertido por Natascha Natascha Honegger chamou a atenção desde a noite de domingo por uma cena inusitada…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/14/goleira-do-palmeiras-desabafa-apos-defender-penalti-da-namorada-nao-diminui-o-profissionalismo.ghtml",
-   "data": "2026-12-14T23:02:47+00:00",
+   "titulo": "Cuca toma decisão inédita em mais de dez anos",
+   "resumo": "",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/15/cuca-contraria-fama-renova-com-o-santos-e-toma-decisao-inedita-em-mais-de-dez-anos-veja-raio-x.ghtml",
+   "data": null,
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Douglas Ruas anuncia mais cinco novos secretários para o governo do Rio de Janeiro",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/politica/180947/douglas-ruas-anuncia-mais-cinco-novos-secretarios-para-o-governo-do-rio-de-janeiro",
-   "data": null,
+   "titulo": "\"Estamos vencendo essa batalha\", diz Rodrigo Neves sobre disputa \"menino a menino\" com o crime em Niterói",
+   "resumo": "Niterói fechou novembro de 2026 sem nenhuma vítima de letalidade violenta. Esse indicador reúne homicídios, feminicídios, latrocínios, lesões corporais seguidas de morte…",
+   "link": "https://www.osaogoncalo.com.br/geral/181075/estamos-vencendo-essa-batalha-diz-rodrigo-neves-sobre-disputa-menino-a-menino-com-o-crime-em-niteroi",
+   "data": "2026-12-15T20:17:46-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Lucas Pinheiro vence duas provas na França",
+   "titulo": "Exposição gratuita reúne 80 obras de Picasso no Centro do Rio",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FRFozWG9BRVBVOEZOd3FCSW9QUlh5VVQza1pwMDFfaEstclVreGVMTE5YYzZQODFVTlRHRnRBT0tiX19RM2xKTm5BODZWMWktLUZzeldFT2J3aEl0a1l4dWFxLXVfZjBqOUpuVnNGUExCREF1VTBNMWxB?oc=5",
-   "data": "2026-12-14T19:37:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFRIMEVzMnFnV3pBcFc4VDlxU2w2RXV0cjFFdUhzcmVQTldrTVMzYm93U3F3RUFCbzdYaXZGbW5vNG42c3VCT3p1QmxaMjdvMDNUQ2doeDZFWWlQdXJRdUEzcGRsSE5XY0RwMzBwZ0JIT21iTGd2TzZ3QkdybnZSc2drT2ZkWnlFNmJfUUJMRWlaUm8?oc=5",
+   "data": "2026-12-15T22:03:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Governo lamenta morte de Raoni: 'Mundo perde grande liderança na defesa da Amazônia e indígenas'",
+   "titulo": "STF forma maioria pela implantação da 5×2 na quarta-feira",
    "resumo": "",
-   "link": "https://jovempan.com.br/brasil/governo-lamenta-morte-de-raoni-mundo-perde-grande-lideranca-na-defesa-da-amazonia-e-indigenas/",
+   "link": "https://jovempan.com.br/politica/stf-forma-maioria-pela-implantacao-da-5x2-na-quarta-feira/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "'Jamais será esquecido': Sting homenageia Raoni, com quem rodou o mundo",
-   "resumo": "Em 1989, Sting e Raoni viajaram pelo mundo e foram recebidos por João Paulo 2º no Vaticano API/Getty Images O cantor britânico Sting lamentou a morte do cacique Raoni…",
-   "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/sting-lamenta-morte-do-cacique-raoni-e-presta-homenagem-jamais-sera-esquecido.ghtml",
-   "data": "2026-12-15T01:43:48+00:00",
+   "titulo": "'Estamos à deriva': Lula cobra líderes por omissão sobre crise climática",
+   "resumo": "Lula faz balanço do G20 GloboNews O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta terça-feira (15), em coletiva à imprensa em Miami, nos Estados Unidos, estar…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/15/lula-diz-estar-inquieto-com-a-falta-de-decisoes-o-mundo-esta-sofrendo-as-consequencias-da-nossa-irresponsabilidade.ghtml",
+   "data": "2026-12-16T00:00:00+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Fotos históricas: o encontro do roqueiro Sting com o cacique Raoni",
+   "titulo": "o emprego abusivo e intimidatório de ações judiciais contra jornalistas, como defendido por Janones, é considerado assédio judicial pelo STF Foto: Bruno Spada / Câmara dos Deputados",
    "resumo": "",
-   "link": "https://www.estadao.com.br/acervo/fotos-historicas-o-encontro-do-roqueiro-sting-com-o-cacique-raoni/",
+   "link": "https://www.estadao.com.br/politica/janones-sugere-processar-jornalistas-pelo-pais-pratica-e-reconhecida-no-stf-como-assedio-judicial/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Não se inscreveu nas principais maratonas? Corra suas clones",
+   "titulo": "Supremo forma maioria contra adiamento da nova escala 5x2, que começa nesta quarta-feira",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/no-corre/2026/12/as-maratonas-majors-possiveis.shtml",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-cinco-votos-contra-adiamento-da-nova-escala-5x2-zanin-acompanha-relator.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "6 iPhones que fizeram sucesso em 2026 — e não foi só o 18",
-   "resumo": "Há anos, a Apple mantém uma presença expressiva no mercado brasileiro com seus iPhones. Em 2026, embora a fabricante tenha um portfólio com opções que vão das versões de…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/6-iphones-que-fizeram-sucesso-em-2026-e-nao-foi-so-o-18-edmobile.ghtml",
-   "data": "2026-12-15T05:00:00+00:00",
+   "titulo": "10 filmes de comédia excelentes que se destacaram em 2026",
+   "resumo": "Os filmes de comédia lançados em 2026 conquistaram espaço nas telonas e no streaming. Produções como O Convite e As Ovelhas Detetives foram responsáveis por emocionar e…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-de-comedia-excelentes-que-se-destacaram-em-2026-streaming.ghtml",
+   "data": "2026-12-15T20:00:00+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Perplexity dispara em valor e recebe apoio milionário da Nvidia",
-   "resumo": "Informação foi divulgada por Aravind Srinivas, cofundador e CEO da startup, em uma atualização sobre os resultados da companhia em 2026 O post Perplexity dispara em…",
-   "link": "https://olhardigital.com.br/2026/12/14/pro/perplexity-dispara-em-valor-e-recebe-apoio-milionario-da-nvidia/",
-   "data": "2026-12-15T01:39:52+00:00",
+   "titulo": "Smartwatch em promoção: escolha o seu e monitore cada passo do dia",
+   "resumo": "Monitorar a saúde, controlar notificações e manter o estilo no pulso ficou mais acessível. Reunimos três opções de smartwatch em promoção na Amazon para diferentes…",
+   "link": "https://olhardigital.com.br/2026/12/15/reviews/smartwatch-em-promocao-escolha-o-seu-e-monitore-cada-passo-do-dia/",
+   "data": "2026-12-15T22:00:06+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Herói de título do Palmeiras perdeu tudo e pede nova chance",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/14/heroi-de-titulo-do-palmeiras-diz-que-perdeu-tudo-so-queria-saber-de-viver-na-rua-e-de-bebida.ghtml",
-   "data": null,
+   "titulo": "Resumo da Central: Palmeiras quer Danilo, Santos traça prioridades e novela Yuri Alberto x Corinthians",
+   "resumo": "Voz do Setorista: Botafogo fixa preço para vender Danilo, que dá prioridade ao Palmeiras Negociações milionárias, renovações importantes e uma disputa judicial…",
+   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/15/resumo-da-central-palmeiras-quer-danilo-santos-traca-prioridades-e-novela-yuri-alberto-x-corinthians.ghtml",
+   "data": "2026-12-15T23:03:06+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Alcântara ganha nova referência em educação com escola intercultural e formação integral",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/publieditorial/180936/alcantara-ganha-nova-referencia-em-educacao-com-escola-intercultural-e-formacao-integral",
-   "data": null,
+   "titulo": "Guarda Municipal de Niterói prende suspeitos de invadir loja no Centro menos de dez minutos após o crime",
+   "resumo": "Menos de dez minutos. Foi o tempo que a Guarda Municipal de Niterói levou para localizar e prender três suspeitos de invadir e furtar um estabelecimento comercial no…",
+   "link": "https://www.osaogoncalo.com.br/niteroi/181074/guarda-municipal-de-niteroi-prende-suspeitos-de-invadir-loja-no-centro-menos-de-dez-minutos-apos-o-crime",
+   "data": "2026-12-15T19:27:22-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "São José vence e garante vaga na Copa Brasil",
+   "titulo": "Moradores da Providência e do Pinto mostram seu cotidiano em exposição no MAR",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JTUE1SmkzdVhYeDZVZVR2dXBlb2RSS1VXbGF5bzR6bHVFN0t4dGEwQ05iMUFPejN0Mzd0YnpaUmVTdGpjUDk0NWQxeWJtN3gzc2Y2MTBFRnB2bVlOc0tUQ3hyRXpQTU9SOXhJOXZpc2ZRNGtrQVdZaHVfdUU?oc=5",
-   "data": "2026-12-14T19:37:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2gxTDVPRDR6YW1EUzJvY0tIN1lWZVJhUGlCd0lheW5JeHlkSWNoTFYwM1FGRkhsX2wtY3AwTTV4ZER1Rl9EZVFiYmlwcXp6ODhXNkR3WEdLczd1LXVteWFScHBlcVI2UENEZDd6ODBEa1h1eFBENF9GcWZTeHB0UjVwd29nVXNSZVY0TlhQdkNGVGQ4NGswMW50MWxYeGpUM1ZUYlVPRDU?oc=5",
+   "data": "2026-12-15T22:03:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "'Foi uma honra tê-lo ao meu lado', diz Lula, ao decretar luto de três dias",
+   "titulo": "Toffoli diz que STF foi a primeira Suprema Corte do mundo a enfrentar as big techs",
    "resumo": "",
-   "link": "https://jovempan.com.br/politica/lula-lamenta-morte-de-cacique-raoni-foi-uma-honra-te-lo-ao-meu-lado/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Autoridades, artistas e lideranças de todo planeta prestam homenagens a Raoni",
-   "resumo": "",
-   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/autoridades-artistas-e-liderancas-de-todo-planeta-prestam-homenagens-a-raoni.ghtml",
-   "data": "2026-12-15T02:23:34+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Morte de Raoni repercute na imprensa mundial: 'líder da Amazônia' e 'ferrenho defensor indígena'",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/morte-de-raoni-repercute-na-imprensa-mundial-lider-da-amazonia-e-ferrenho-defensor-indigena-npr/",
-   "data": "2026-12-14T19:53:04+00:00",
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Por que demorou tanto para Cartola gravar seu 1º disco?",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2026/12/por-que-demorou-tanto-para-cartola-gravar-o-primeiro-disco.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Como tirar o Muse do Instagram? Veja como apagar a IA e restrições",
-   "resumo": "Muitos usuários vincularam o agente Muse AI ao Instagram para aproveitar funções automáticas na rede social, como identificar quem deixou de seguir o perfil ou enviar…",
-   "link": "https://www.techtudo.com.br/dicas-e-tutoriais/2026/12/como-tirar-o-muse-do-instagram-veja-como-apagar-a-ia-e-restricoes-edapps.ghtml",
-   "data": "2026-12-15T05:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "SpaceX prepara primeiro lançamento da Starship na Flórida e testa propulsor",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/14/ciencia-e-espaco/spacex-prepara-primeiro-lancamento-da-starship-na-florida-e-testa-propulsor/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Leila Pereira viraliza e ganha quase 1 milhão de seguidores",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/14/leila-pereira-viraliza-e-ganha-quase-1-milhao-de-seguidores-desde-titulo-do-palmeiras-na-libertadores.ghtml",
-   "data": null,
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Secretaria de Estado de Saúde realiza primeiro transporte inter-hospitalar de paciente",
-   "resumo": "A Superintendência de Operações Aéreas (SOAer), da Secretaria de Estado de Saúde do Rio de Janeiro (SES-RJ), em parceria com o SAMU-RJ, realizou neste sábado (12/12) a…",
-   "link": "https://www.osaogoncalo.com.br/geral/181050/secretaria-de-estado-de-saude-realiza-primeiro-transporte-inter-hospitalar-de-paciente",
-   "data": "2026-12-14T21:50:24-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Flu vira sobre o Zenit e volta a campo",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81TG9aWUpiR3dOczFrQVhsMXEtNjU4VjVDX2sxb0xVX1RTcVlUNlhZOTF2M1FVMGJOWXphTVgtN3JXdHhBajk1Y0phX0JaeFY0eGFxSEQ2YkhweWE3U3Q5NTRwWEdKMGVEM2hKSUllazhpWmVv?oc=5",
-   "data": "2026-12-14T19:36:00+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "No G20, Lula critica tarifaço unilateral e diz que comércio não pode ser usado como arma",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/discurso-presidente-lula-g20-estados-unidos/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "'O Brasil foi invadido': relembre falas emblemáticas do líder",
-   "resumo": "",
-   "link": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/o-brasil-foi-invadido-relembre-falas-emblematicas-do-cacique-raoni-lider-indigena-que-morreu-aos-94-anos.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Cacique Raoni, diante do Congresso Nacional Foto: Ed Ferreira/Estadão Conteúdo",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/eliane-cantanhede/em-meio-a-guerras-e-negacionismo-raoni-lutou-pelo-bem-defendendo-a-paz/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Morre Raoni, rosto dos indígenas fora do Brasil e liderança ouvida por presidentes",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/morre-cacique-raoni-rosto-dos-indigenas-brasileiros-fora-do-pais-e-lideranca-ouvida-por-presidentes.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "WhatsApp: como saber se alguém te bloqueou, silenciou ou arquivou sua conversa",
-   "resumo": "Mensagens que não chegam ao destinatário, chamadas que não são completadas e atualizações da foto de perfil que deixam de aparecer são alguns dos sinais de que você pode…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/whatsapp-como-saber-se-alguem-te-bloqueou-silenciou-ou-arquivou-sua-conversa-edapps.ghtml",
-   "data": "2026-12-15T04:30:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Meta queria gastar R$ 462 milhões em livros para treinar sua IA",
-   "resumo": "Batizada internamente de Project Vellum, a iniciativa previa uma operação de grande escala, com propostas que incluíam a compra de livrarias e bibliotecas particulares O…",
-   "link": "https://olhardigital.com.br/2026/12/14/inteligencia-artificial/meta-queria-gastar-r-462-milhoes-em-livros-para-treinar-sua-ia/",
-   "data": "2026-12-15T00:33:58+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Copa Feminina de 2027 chega a um milhão de ingressos vendidos",
-   "resumo": "Sorteio - Copa do Mundo Feminina 2027 A Copa do Mundo Feminina de 2027 caminha para se tornar a de maior público da história. Com a segunda fase de vendas nesta…",
-   "link": "https://ge.globo.com/futebol/copa-do-mundo-feminina/noticia/2026/12/14/copa-do-mundo-feminina-de-2027-chega-a-1-milhao-de-ingressos-vendidos.ghtml",
-   "data": "2026-12-14T23:30:10+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Paciente esfaqueado em supermercado de São Gonçalo recebe alta do hospital",
-   "resumo": "Recebeu alta na tarde desta segunda-feira (14), do Hospital Estadual Alberto Torres (HEAT), em São Gonçalo, o comerciante Ryan Cesar Esteves da Silva, de 31 anos. Ele…",
-   "link": "https://www.osaogoncalo.com.br/sao-goncalo/181049/paciente-esfaqueado-em-supermercado-de-sao-goncalo-recebe-alta-do-hospital",
-   "data": "2026-12-14T21:43:24-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Baskets Bonn leva título inédito em Niterói",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PaUhST2ZnMWhuOVdNVU1hdHltaE55LUdNOWVpRnlJSWd5UlJCaFoxZnVTSHZSLWJVLTAwYnIzdS1xV3cwN0VZclNqMWd5dEllU3NnVjFNSTllQ2J5SDRyajgwU1BJZ2VFWDdXRVNjcUNCZ194alMwMExQVQ?oc=5",
-   "data": "2026-12-14T19:36:00+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Moraes diz que Flávio Bolsonaro está foragido e manda PGR avaliar acordo",
-   "resumo": "",
-   "link": "https://jovempan.com.br/colunistas/bruno-pinheiro/moraes-diz-que-flavio-bolsonaro-esta-foragido-e-manda-pgr-avaliar-acordo/",
+   "link": "https://jovempan.com.br/colunistas/bruno-pinheiro/toffoli-diz-que-stf-foi-a-primeira-suprema-corte-do-mundo-a-enfrentar-as-big-techs/",
    "data": null,
    "cor": "#d71920"
   }
