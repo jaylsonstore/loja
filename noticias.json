@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-19T13:08:01.339120+00:00",
+ "atualizado": "2026-12-19T17:51:16.861698+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "Lula critica valor recorde para emendas em 2027: 'Quase um assalto'",
+   "titulo": "Cinco estados têm alerta de tempestades neste sábado; ventos podem chegar a 100 km/h",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/19/cinco-estados-tem-alerta-de-tempestades-neste-sabado-ventos-podem-chegar-a-100-kmh.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
@@ -19,153 +19,9 @@
   },
   {
    "fonte": "Folha",
-   "titulo": "Janones mostra por que não dá para a mulher ser simpática",
+   "titulo": "Interação entre agentes de IA tem treta, trapaça e conchavos",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/a-autoestima-de-janones.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Muse é seguro? Veja o que a IA da Meta acessa",
-   "resumo": "O Muse AI, agente de inteligência artificial (IA) da Meta, permite realizar compras, organizar compromissos, planejar viagens e executar outras tarefas em nome do…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/muse-e-seguro-veja-o-que-a-ia-da-meta-acessa-e-proteja-sua-privacidade-edapps.ghtml",
-   "data": "2026-12-19T03:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto",
-   "resumo": "Scale-ups são empresas de alto crescimento: aumentam a receita ou o número de funcionários em pelo menos 20% ao ano, por três anos seguidos O post Metade das empresas…",
-   "link": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/metade-das-empresas-brasileiras-de-alto-crescimento-ja-tem-ia-no-centro-do-produto/",
-   "data": "2026-12-19T10:05:00+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Hulk aceita acordo com Fluminense para diluir salários; entenda",
-   "resumo": "Presidente do Fluminense comenta situação financeira e explica atraso de salários Hulk e Fluminense fizeram acordo para diluir os salários do atacante tricolor, que tem…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/19/hulk-aceita-acordo-com-fluminense-para-diluir-salarios-entenda.ghtml",
-   "data": "2026-12-19T07:00:00+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Em defesa do Consumidor e da Família",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Saquarema faz feira de adoção de cães e gatos neste sábado na Praça dos Pescadores",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1pCbXBrOHhEMGZScGJlbkRjdE5yb3VWWEZyN3p0dXFvLTVLUDY4c28xVFRZMkhkM0dOOGRpWFpaUzhGWGpOUGxEdEUzcTRHZ2FidHprR0pwaklPZTRocVUyX3FJdWRsaVREMDI4Ym9aZUJySTZFcXVHQUd4OWllWFZUS2NoeDU1YnNpRHFZVkg0VV9TUUE?oc=5",
-   "data": "2026-12-19T10:39:00+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Bola rolando no 2º tempo: VfL Wolfsburg 1 x 1 Arminia Bielefeld",
-   "resumo": "Equipes se enfrentam pela 16ª rodada da segunda divisão do Campeonato Alemão 2026/27",
-   "link": "https://jovempan.com.br/esportes/futebol/vfl-wolfsburg-x-arminia-bielefeld-onde-assistir-19-12-2026/",
-   "data": "2026-12-19T12:00:57+00:00",
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Cinco estados têm alerta de tempestades neste sábado; ventos podem chegar a 100 km/h",
-   "resumo": "",
-   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/19/cinco-estados-tem-alerta-de-tempestades-neste-sabado-ventos-podem-chegar-a-100-kmh.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Fim da 6x1: mudança de jornada pode impactar em até 0,3 ponto no IPCA de 2027",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/economia/fim-6x1-mudanca-escala-impacto-ipca-2027-economistas/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Lula e Xi celebram parceria, mas se dividem em falas no G20",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-e-xi-celebram-parceria-em-miami-mas-se-dividem-na-declaracao-do-g20.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Bateria de iPhone não dura? Entenda mitos e verdades",
-   "resumo": "A bateria do iPhone é frequentemente alvo de reclamações entre usuários, principalmente de quem tem modelos mais antigos, como iPhone 11, iPhone 12 e iPhone 13. A…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/bateria-de-iphone-nao-dura-entenda-o-que-e-mito-e-o-que-e-verdade-edmobile.ghtml",
-   "data": "2026-12-19T05:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Skydive chega ao Windows e permite controlar o computador falando com o ChatGPT",
-   "resumo": "Ferramenta permite que a IA veja a tela, clique, digite e execute tarefas no computador; novidade também chega temporariamente a mais assinantes O post Skydive chega ao…",
-   "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
-   "data": "2026-12-19T01:58:31+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Botafogo ultrapassa R$ 200 milhões em empréstimos durante recuperação judicial, aponta relatório",
-   "resumo": "Bizarelo detalha desafios e presença de Gabriel de Alba na reestruturação do Botafogo O sétimo relatório mensal da recuperação judicial do Botafogo apontou que a SAF…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/19/botafogo-ultrapassa-r-200-milhoes-em-emprestimos-durante-recuperacao-judicial-aponta-relatorio.ghtml",
-   "data": "2026-12-19T07:00:00+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Douglas Ruas apresenta novos secretários de Estado no Rio",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/politica/181102/douglas-ruas-apresenta-novos-secretarios-de-estado-no-rio",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Concurso de Queimados divulga gabaritos definitivos e classificação preliminar",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVFRGdGp5OVhXZDZXeXZrMWZ3LTV2eHBZZ2hBWkxyVVhhdmZjY2ZaWGVjWGtMb3UxVHpDakRZNWxlc1pfMHM2UmlYSXk2Yjc0YzZoTFpMdmtiYjJtU1pFbXE1czlzb09NNG5YY1BBOU1ONy00Mkg4ZUJacjJJSi00TVR2b09zSUhaNmRFVmFCSE9jRjJRY3Y3ZXRZX1J1X0U?oc=5",
-   "data": "2026-12-19T10:39:00+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "STF abre diálogo com cúpula do TSE para solucionar impasse sobre Deltan",
-   "resumo": "",
-   "link": "https://jovempan.com.br/colunistas/bruno-pinheiro/stf-abre-dialogo-com-cupula-do-tse-para-solucionar-impasse-sobre-deltan/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Mais da metade das cidades de 3 estados do Norte tem seca recorde",
-   "resumo": "Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 O Norte do país enfrenta uma seca severa, agravada pelo El Niño. Rios secaram e viraram faixas…",
-   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/19/em-tres-estados-do-norte-mais-da-metade-das-cidades-tem-a-pior-seca-de-primavera-em-quase-30-anos-veja-a-situacao-onde-voce-mora.ghtml",
-   "data": "2026-12-19T08:00:00+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Escala 5x2 chega ao varejo às vésperas do Natal e obriga redes a automatizar lojas e reduzir horário",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/economia/escala-5x2-chega-ao-varejo-as-vesperas-do-natal-e-obriga-redes-a-automatizar-lojas-e-reduzir-horario/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Poesia não tem hora para ser necessária nem bem traduzida",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/poesia-nao-tem-hora-para-ser-necessaria.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/viniciusmota/2026/12/deu-treta-no-pais-dos-robos.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -179,66 +35,66 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Google é pressionado a permitir que usuários desliguem recursos de IA",
-   "resumo": "Fundação de defesa dos direitos digitais lançou extensão que remove resumos gerados por IA do Google e do Bing O post Google é pressionado a permitir que usuários…",
-   "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/google-e-pressionado-a-permitir-que-usuarios-desliguem-recursos-de-ia/",
-   "data": "2026-12-19T01:41:50+00:00",
+   "titulo": "Chuva de meteoros Geminídeas atinge a superfície da Lua – veja imagens",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/chuva-de-meteoros-geminideas-atinge-a-superficie-da-lua-veja-imagens/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "De olho em argentinos do Botafogo, River tenta mais um título",
-   "resumo": "O River Plate viu sua situação mudar radicalmente para a melhor nas últimas semanas. Depois de conviver com a ameaça de ficar fora da Libertadores pela segunda vez…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/19/de-olho-em-argentinos-do-botafogo-river-plate-tenta-segundo-titulo-em-sete-dias.ghtml",
-   "data": "2026-12-19T06:00:00+00:00",
+   "titulo": "Acompanhe em tempo real o duelo Liverpool x Tottenham",
+   "resumo": "Campeonato Inglês 2026/27 no globoesporte.com - acompanhe tudo sobre Liverpool x Tottenham: escalação, informações sobre o jogo, fotos e muito mais",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Liverpool-Tottenham.ghtml",
+   "data": "2026-12-19T17:48:43+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Sem receber oportunidades, Endrick deve deixar o Real Madrid",
-   "resumo": "O atacante Endrick vive um momento de indefinição no Real Madrid. Em entrevista após a partida contra o Real Ávila, pela Copa do Rei, na quinta-feira (17), o brasileiro…",
-   "link": "https://www.osaogoncalo.com.br/esportes/181160/sem-receber-oportunidades-endrick-deve-deixar-o-real-madrid",
-   "data": "2026-12-19T10:06:25-03:00",
+   "titulo": "Em defesa do Consumidor e da Família",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Salesiano Santa Rosa vence os Jogos Escolares de Niterói por sete pontos",
+   "titulo": "Lei Seca inicia Operação Verão no Rio na segunda-feira com foco no acesso às praias",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVVhXdWVpNnN5Q0ZHVHpOakJwVVkyTVJsZExmcnpVUl9wc2xabkJxdjVFRmNldXBhb0lCZ180TWNLaEFESnVyUU83WE1LOEF5ZjJyWUNuTUtRMmk5QkdlbjhfRTlYZHRuTmNuWWpRS29iTVdOWG5rX3ZBZXpCREx0ZE1WRUNZdlRNOXBNNjNnMk92T0tXa2c?oc=5",
-   "data": "2026-12-19T10:39:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmc1WE81R3JOVHlvZEFSOWxNUGJTX204bDRISWVEd2lSSXRmWHNPQjFXeVlOLWRXX3pBaEJlTUNrSHdzN0tGZzRsOTJRZzRMbWhYZG9TZ2Q2SkJZNWJYRHU5bEQ0SWJtVUQwRUx5T29Hd2FGY2RFQ2hUQzFSTzYySUw1NmZOU2s?oc=5",
+   "data": "2026-12-19T17:07:01+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Presidente do Supremo cobra que TSE conclua julgamento sobre Deltan e pede 'freio' a ministros",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/fachin-cobra-que-tse-conclua-julgamento-sobre-deltan-e-pede-freio-a-ministros-do-stf/",
-   "data": null,
+   "titulo": "Moraes reduz penas de mais 40 condenados pelo 8 de Janeiro",
+   "resumo": "Número de execuções penais revisadas com base na Lei da Dosimetria chega a 107; ministro prioriza casos de pessoas que estão presas",
+   "link": "https://jovempan.com.br/politica/moraes-reduz-penas-de-mais-40-condenados-pelo-8-de-janeiro/",
+   "data": "2026-12-19T15:01:01+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Cidade em São Paulo tem quase 50% mais mortes que nascimentos; veja ranking",
-   "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/19/sao-caetano-teve-618-mortes-a-mais-do-que-nascimentos-em-2025-e-lidera-ranking-entre-cidades-com-mais-de-100-mil-habitantes-no-pais.ghtml",
-   "data": "2026-12-19T08:00:00+00:00",
+   "titulo": "Lei da Dosimetria: Moraes reduz pena de mais 40 condenados por atos golpistas",
+   "resumo": "STF valida Lei da Dosimetria por 8 votos a 2 O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), assinou neste sábado (19) mais 40 decisões que reduzem as…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/19/lei-da-dosimetria-moraes-assina-reducao-de-pena-de-mais-40-condenados-por-atos-golpistas.ghtml",
+   "data": "2026-12-19T16:16:47+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Fim da 6x1: supermercados terão 'guerra de contratação de pessoas', diz presidente da Abras",
+   "titulo": "Fim da 6x1: mudança de jornada pode impactar em até 0,3 ponto no IPCA de 2027",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/fim-6x1-supermercados-guerra-contratacao-pessoas-abras/",
+   "link": "https://www.estadao.com.br/economia/fim-6x1-mudanca-escala-impacto-ipca-2027-economistas/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "O Natal pede marcas que escutem antes de falar",
-   "resumo": "Na minha família, todo fim de ano alguém puxa a mesma lembrança: \"Nossa, lembra como antigamente tinha muito mais crianças do que adultos nos Natais na casa da tia?\". E…",
-   "link": "https://www1.folha.uol.com.br/colunas/renata-gomide/2026/12/o-natal-pede-marcas-que-escutem-antes-de-falar.shtml",
-   "data": "2026-12-18T23:00:00-03:00",
+   "titulo": "México tem militares em guerra contra as drogas desde 2006",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/vinte-anos-depois-mexico-mantem-militares-na-guerra-contra-as-drogas.shtml",
+   "data": null,
    "cor": "#00618a"
   },
   {
@@ -251,50 +107,178 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "A culpa é da IA? Por que consoles e PCs gamers podem ficar mais caros em 2027",
+   "titulo": "Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA”",
+   "resumo": "Pesquisador que deixou o Google alerta para os perigos de agentes autônomos de IA e defende mais investimentos em segurança e fiscalização O post Pesquisador do Google…",
+   "link": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/pesquisador-do-google-deixa-empresa-e-alerta-para-risco-de-um-chernobyl-da-ia/",
+   "data": "2026-12-19T15:39:52+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Elogiado por Bap, Barroca explica missão no Fla em 2027: \"Trabalho de construção\"",
+   "resumo": "Torcida do Flamengo manda recado para o técnico Joaquín Papa O primeiro contato do técnico Joaquín Papa no Ninho do Urubu também marcou o reinício da trajetória de…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/19/elogiado-por-bap-barroca-explica-missao-no-flamengo-em-2027-trabalho-de-construcao.ghtml",
+   "data": "2026-12-19T16:31:07+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Douglas Ruas apresenta novos secretários de Estado no Rio",
    "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/18/games-e-consoles/inteligencia-artificial-precos-consoles-pc-gamer-2027/",
+   "link": "https://www.osaogoncalo.com.br/politica/181102/douglas-ruas-apresenta-novos-secretarios-de-estado-no-rio",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Receita libera na terça consulta a 141 mil restituições do Imposto de Renda",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOUVqQmdpZlFCaE80T19HQkxJMnNVQ28zUEhNa0ZCT2JVZ19Kc1ZBUDE5RUlFTVRvbzlRQm9abHFtYVZ0emRUcUxJbW5qYzhOSnM4VC1YQjJfRThCcjhvMGYtM1ZpaFZXTDd5dTRpRk9qck1VMXlfSF9SY3VFd2ZnTUFfeGlXcFZMWVVjTS11d3ptdWM?oc=5",
+   "data": "2026-12-19T15:30:03+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE",
+   "resumo": "O relator do caso, o ministro Alexandre de Moraes, votou pela condenação pelos quatro crimes e foi seguido por Flávio Dino e Cristiano Zanin",
+   "link": "https://jovempan.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+   "data": "2026-12-19T17:01:56+00:00",
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Avião de propaganda cai no mar na Zona Sul do Rio",
+   "resumo": "Avião de propaganda cai na Zona Sul Reprodução Um vídeo mostra o momento da queda de um avião de propaganda aérea neste sábado (19). O monomotor caiu no mar por volta…",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/aviao-de-propaganda-cai-no-mar.ghtml",
+   "data": "2026-12-19T17:13:31+00:00",
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Escala 5x2 chega ao varejo às vésperas do Natal e obriga redes a automatizar lojas e reduzir horário",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/economia/escala-5x2-chega-ao-varejo-as-vesperas-do-natal-e-obriga-redes-a-automatizar-lojas-e-reduzir-horario/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Janones mostra por que não dá para a mulher ser simpática",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2026/12/a-autoestima-de-janones.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Metade das empresas brasileiras de alto crescimento já tem IA no centro do produto",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/metade-das-empresas-brasileiras-de-alto-crescimento-ja-tem-ia-no-centro-do-produto/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Quem é Ethan Ewing: adversário de Medina em bateria que vale o título da WSL",
-   "resumo": "País do surfe: Filipe Toledo supera Ethan Ewing e é bicampeão mundial Australiano natural de North Stradbroke Island, 28 anos e com três vitórias em sete temporadas no…",
-   "link": "https://ge.globo.com/surfe/wsl/noticia/2026/12/19/quem-e-ethan-ewing-adversario-de-medina-em-bateria-que-vale-o-titulo-da-wsl.ghtml",
-   "data": "2026-12-19T09:00:00+00:00",
+   "titulo": "Manchester vence o Hull City e fica a três pontos do líder",
+   "resumo": "Time de Enzo Maresca volta a vencer após dois empates na Premier League. Primeiro colocado na tabela, Arsenal joga no domingo contra o Manchester United",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/19-12-2026/Manchestercity-hull-city.ghtml",
+   "data": "2026-12-19T17:26:28+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Natal Estrelado ilumina mais de 80 pontos em Niterói",
-   "resumo": "O Natal Estrelado 2026 colore praças, hortos, ruas e avenidas de Niterói. Em todas as regiões da cidade, a decoração encanta adultos e crianças e pode ser vista até o…",
-   "link": "https://www.osaogoncalo.com.br/niteroi/181159/natal-estrelado-ilumina-mais-de-80-pontos-em-niteroi",
-   "data": "2026-12-19T09:58:31-03:00",
+   "titulo": "Receita Federal apreende mais de 63 toneladas de mochilas falsificadas em portos do Rio de Janeiro",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181116/receita-federal-apreende-mais-de-63-toneladas-de-mochilas-falsificadas-em-portos-do-rio-de-janeiro",
+   "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Detran-RJ libera marcação de provas práticas de janeiro nesta segunda e terça",
+   "titulo": "Itaperuna e Porciúncula celebram centenário de paróquias neste fim de semana",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWUxyc21XUzg3c2p1UGVMREF0OWhRQUJQZ05tOTRmeUlqYk1meGFpRmpmM3FiRU1INDZrNE1PTW4tZnRnTWc4SjVPbWVib2UtNE9uOTRodERhWW1zSnp3U0s1UWpGaXF3bGJZdkpsVW9YRS0yVUhieUl4MzlZaDlVUEdn?oc=5",
-   "data": "2026-12-19T10:35:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbEYzNHREY3BUY3pPVlFRdEhXNUx2eTNtRndHLXpYWnRnSG9LZWlNNHVPM1RDVUtRWFl0dmRqekVPRl95a0l0QVdlUTgwdVhwVDY5STNTYmNqSFNfb09EQmRVZWFXREllQWpTNEgxdXFHVHQ1Sy04dGlBV1UyU0kyWGRDNTZiXzBqdkFraA?oc=5",
+   "data": "2026-12-19T15:19:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Mendonça cita a Bíblia em defesa do TSE após Fachin recorrer ao papa Francisco em carta a ministros",
+   "titulo": "Além da AfD na Alemanha, direita avança em oito países europeus",
    "resumo": "",
-   "link": "https://jovempan.com.br/colunistas/bruno-pinheiro/mendonca-cita-a-biblia-em-defesa-do-tse-apos-fachin-recorrer-ao-papa-francisco-em-carta-a-ministros/",
+   "link": "https://jovempan.com.br/mundo/alem-da-afd-na-alemanha-direita-avanca-em-oito-paises-europeus/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Cidade dos Exageros: humorista responsável pela fama de Itu",
+   "titulo": "Ex-The Voice, cantora Fabi Oliveira morre após complicações de cirurgia",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/cidade-dos-exageros-humorista-que-queria-atrair-turismo-e-investimentos-e-responsavel-por-fama-de-itu.ghtml",
-   "data": "2026-12-19T11:00:00+00:00",
+   "link": "https://g1.globo.com/go/goias/noticia/2026/12/19/cantora-fabi-oliveira-morre-em-goiania.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Fim da 6x1: supermercados terão 'guerra de contratação de pessoas', diz presidente da Abras",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/economia/fim-6x1-supermercados-guerra-contratacao-pessoas-abras/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Poesia não tem hora para ser necessária nem bem traduzida",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/poesia-nao-tem-hora-para-ser-necessaria.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Skydive chega ao Windows e permite controlar o computador falando com o ChatGPT",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/skydive-chega-ao-windows-e-permite-controlar-o-computador-falando-com-o-chatgpt/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Joelinton faz gol e sofre falta que resultou em expulsão de rival em vitória do Newcastle",
+   "resumo": "O volante Joelinton foi figura decisiva para a virada por 4 a 1 do Newcastle sobre o Brentford, fora de casa, neste sábado, pela 16ª rodada da Premier League. O…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/19/joelinton-decide-virada-do-newcastle-ao-sofrer-falta-que-resultou-em-vermelho-e-gol-de-cabeca.ghtml",
+   "data": "2026-12-19T17:37:18+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Natal ItaLuz chega aos bairros de Itambi e Manilha",
+   "resumo": "A Prefeitura de Itaboraí, por meio da Secretaria Municipal de Turismo e Eventos (SEMTUR), realizou nesta sexta -feira (18), a inauguração da decoração do Natal ItaLuz…",
+   "link": "https://www.osaogoncalo.com.br/itaborai/181169/natal-italuz-chega-aos-bairros-de-itambi-e-manilha",
+   "data": "2026-12-19T14:47:41-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Campos antecipa para segunda-feira a recarga de janeiro do Cartão Goitacá",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQV8xX1BNS2gxOC1nSExRVEJOdGVwdTJId3lUNWlCdWpaRkFEMU9lb1EtajZ2dGI0YkJ6Snk4UWcyODA4bXAwRXhDTEhCNXNtTFUwbzQwc2w3YUdhSUV1R3lsLUdia3B6dS1JLWU4QzdnVFE4X3llLVhWWVYwRndlM1ZORWh3N3lOMkE?oc=5",
+   "data": "2026-12-19T15:18:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Lula escolhe Audo Faleiro para substituir Mauro Vieira no comando do Itamaraty",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/lula-escolhe-audo-faleiro-para-substituir-mauro-vieira-no-comando-do-itamaraty/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Generosa e intensa: veja quem era a cantora de 48 anos",
+   "resumo": "Cantora Fabi Oliveira morre após complicações de cirurgia, em Goiânia A cantora Fabiana Oliveira, de 48 anos, que morreu em Goiânia, era vocalista da Banda Young e foi…",
+   "link": "https://g1.globo.com/go/goias/noticia/2026/12/19/veja-quem-era-cantora-fabi-oliveira-ex-the-voice-que-morreu-apos-cirurgia-em-goias.ghtml",
+   "data": "2026-12-19T15:00:01+00:00",
    "cor": "#c4170c"
   },
   {
@@ -307,129 +291,113 @@
   },
   {
    "fonte": "Folha",
-   "titulo": "Humor: Papai Noel fica preso no trânsito, e Natal é cancelado",
+   "titulo": "Frase 'surpreendendo zero pessoa' surpreende zero",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/josesimao/2026/12/papai-noel-fica-preso-no-transito-de-sao-paulo-e-natal-e-cancelado.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/ricardo-araujo-pereira/2026/12/a-frase-surpreendendo-um-total-de-zero-pessoas-surpreende-zero-pessoas.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
-   "fonte": "TechTudo",
-   "titulo": "Emerus em GTA 6: veja como conseguir um dos carros mais rápidos do jogo",
-   "resumo": "O Emerus em GTA 6 é um dos carros mais rápidos do jogo e pode ser roubado sem a necessidade de um clonador de chaves. Inspirado no McLaren Senna da vida real, o…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/emerus-em-gta-6-veja-como-conseguir-um-dos-carros-mais-rapidos-do-jogo-edjogos.ghtml",
-   "data": "2026-12-19T05:02:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
    "fonte": "Olhar Digital",
-   "titulo": "Hoje tem bola rolando: confira onde assistir aos jogos e horários das partidas deste sábado (19)",
-   "resumo": "Quer saber quem joga hoje? Confira horários e onde assistir ao vivo aos jogos de hoje (19/12/26) do futebol do Brasil e do mundo na TV e no streaming O post Jogos de…",
-   "link": "https://olhardigital.com.br/2026/12/19/internet-e-redes-sociais/jogos-de-hoje-19-12-26-onde-assistir-futebol-ao-vivo-e-horarios-das-partidas/",
-   "data": "2026-12-19T11:00:00+00:00",
+   "titulo": "Google é pressionado a permitir que usuários desliguem recursos de IA",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/18/inteligencia-artificial/google-e-pressionado-a-permitir-que-usuarios-desliguem-recursos-de-ia/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Medina pode ser campeão mundial mesmo perdendo; entenda",
-   "resumo": "",
-   "link": "https://ge.globo.com/surfe/wsl/noticia/2026/12/18/medina-pode-ser-campeao-mundial-mesmo-perdendo-veja-matematica-do-titulo-da-wsl.ghtml",
-   "data": null,
+   "titulo": "Amuzu diz que está longe de renovar com o Grêmio e revela interesse de outros três clubes",
+   "resumo": "Amuzu é recebido no campo em jogo do Anderlecht Com contrato até o fim do ano, o atacante Francis Amuzu afirmou que está \"longe\" de um acordo para renovar com o Grêmio…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/19/amuzu-diz-que-esta-longe-de-renovar-com-o-gremio-e-revela-interesse-de-outros-tres-clubes.ghtml",
+   "data": "2026-12-19T17:31:08+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "NitTrans interdita trânsito na Praia de Icaraí para shows de aniversário de Niterói",
-   "resumo": "A NitTrans vai interditar o trânsito em um trecho da orla da Praia de Icaraí neste domingo (20) para os shows em comemoração ao aniversário de 453 anos da cidade. A…",
-   "link": "https://www.osaogoncalo.com.br/niteroi/181158/nittrans-interdita-transito-na-praia-de-icarai-para-shows-de-aniversario-de-niteroi",
-   "data": "2026-12-19T09:30:55-03:00",
+   "titulo": "Projeto 'Colorindo Sonhos' revitaliza casas, com ação de Natal no Complexo do Alemão",
+   "resumo": "Transformar os lares e renovar a autoestima dos moradores da comunidade Nova Brasília é o foco da segunda edição do projeto ‘Colorindo Sonhos’, que acontece no dia 20 de…",
+   "link": "https://www.osaogoncalo.com.br/geral/181168/projeto-colorindo-sonhos-revitaliza-casas-com-acao-de-natal-no-complexo-do-alemao",
+   "data": "2026-12-19T14:03:05-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Maricá tem shows grátis de Swing & Simpatia e Sociedade do Samba neste fim de semana",
+   "titulo": "Feira livre de Volta Redonda estende horário até a véspera de Natal",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORDBwcWVSdHJaVmhnckV0UUYxUU9ZekR2WF9SVVFMalBDT09WMzNJXzdQMzY0NzUzOTdDdHdWRk0zVFVSXzkxUE9wYnZkcXpFb0lrVzZ0SExDNDZRRzFvTDNWcDc4RXVzV3BOTnlENGU4X0ZDTThQSEFzam5EemlJVVE1ekoySmFydjB3X3p5SThXdkdDZ2FoWDNrckhmR1d5aldzNEVB?oc=5",
-   "data": "2026-12-19T10:35:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGQ5NVFkTF9HWEZ5MmdFcGltYnBnSXVZLU9oSVhZaG9FOTZtcWI2aTJQZ1JFM3F1MDh1bVZGZ2paU2lNYzAycWlPNFY5NjZLWXNXMnRoUjlheGo2NXhYNGdZeVdSb2tWV2RfUUo4VjBsWFNoTXQ1Y2JDSnZJdjAyemhBbVRhQUM0?oc=5",
+   "data": "2026-12-19T15:16:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Fux valida acordo do governo federal e do DF para socorrer BRB",
+   "titulo": "Lula diz que governo paulista é 'plagiador de projetos' sem mencionar Tarcísio",
    "resumo": "",
-   "link": "https://jovempan.com.br/politica/fux-valida-acordo-do-governo-federal-e-do-df-para-socorrer-brb/",
+   "link": "https://jovempan.com.br/politica/lula-diz-que-governo-paulista-e-plagiador-de-projetos-sem-mencionar-tarcisio/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "MP denuncia Antony por agressões contra ex no Brasil e na Inglaterra",
+   "titulo": "Show de Shakira no Réveillon em Balneário Camboriú é cancelado",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/mp-denuncia-jogador-antony-por-violencia-psicologica-e-agressoes-contra-ex-no-brasil-e-na-inglaterra.ghtml",
+   "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/19/produtora-confirma-cancelamento-show-shakira-balneario-camboriu-reveillon.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Vista da estátua da Justiça no Supremo Tribunal Federal, na Praça dos Três Poderes, em Brasília Foto: Dida Sampaio/Estadão",
+   "titulo": "Moraes aplica a Lei da Dosimetria a mais 40 condenados por atos golpistas. Foto: Wilton Junior/Estadão",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/fernando-schuler/a-constituicao-e-a-virgula/",
+   "link": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Congresso piora expectativas sobre contas públicas com aprovação de pacote de benesses",
-   "resumo": "Na contramão do pacote de ajuste fiscal, o Senado e a Câmara dos Deputados aprovaram em três dias nesta semana uma série de medidas que colocam em xeque o compromisso do…",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-piora-expectativas-sobre-contas-publicas-com-aprovacao-de-pacote-de-benesses.shtml",
-   "data": "2026-12-18T23:00:00-03:00",
+   "titulo": "Delator do Master tem autorização para reorganizar teia de fundos e recuperar até R$ 18 bi",
+   "resumo": "O fundador da Reag , João Carlos Mansur, recebeu autorização dentro de seu acordo de colaboração premiada no caso Master para reestruturar a teia de fundos que ele mesmo…",
+   "link": "https://c-level.folha.uol.com.br/financas/2026/12/delator-do-master-tem-autorizacao-para-reorganizar-teia-de-fundos-e-recuperar-ate-r-18-bi.shtml",
+   "data": "2026-12-19T11:03:00-03:00",
    "cor": "#00618a"
   },
   {
-   "fonte": "TechTudo",
-   "titulo": "Presente de Natal: 7 eletrônicos para surpreender no amigo secreto",
-   "resumo": "Escolher um presente de amigo secreto pode ficar mais interessante quando levamos em consideração os hobbies e os pequenos hábitos de quem foi sorteado. Os eletrônicos…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/presente-de-natal-eletronicos-para-surpreender-no-amigo-secreto-edqualcomprarie.ghtml",
-   "data": "2026-12-19T05:00:01+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
    "fonte": "Olhar Digital",
-   "titulo": "Scrum - Gestão e Desenvolvimento Ágil de Projetos",
+   "titulo": "OpenAI muda comando da segurança após conflitos entre pesquisadores",
    "resumo": "",
-   "link": "https://lp.olhardigital.com.br/scrum-gestao-e-desenvolvimento-agil-de-projetos-online",
+   "link": "https://olhardigital.com.br/2026/12/18/pro/openai-muda-comando-da-seguranca-apos-conflitos-entre-pesquisadores/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Yago Dora tranquiliza fãs e descarta fratura",
+   "titulo": "Gabriel Medina avança às quartas em Pipeline e fica a uma vitória do tetra mundial",
    "resumo": "",
-   "link": "https://ge.globo.com/surfe/wsl/noticia/2026/12/18/yago-dora-passa-por-exames-e-descarta-fratura-apos-deixar-bateria-em-pipeline-com-dores.ghtml",
-   "data": null,
+   "link": "https://ge.globo.com/surfe/wsl/ao-vivo/wsl-pipeline-2026-siga-os-brasileiros-na-disputa-do-titulo.ghtml",
+   "data": "2026-12-19T17:49:02+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Menos telas, mais diversão: 10 ideias de presentes de até R$ 60 para crianças",
-   "resumo": "Com celulares, tablets, videogames e outros dispositivos cada vez mais presentes na rotina infantil, incentivar as crianças a descobrir outras formas de diversão pode…",
-   "link": "https://www.osaogoncalo.com.br/geral/181133/menos-telas-mais-diversao-10-ideias-de-presentes-de-ate-r-60-para-criancas",
-   "data": "2026-12-19T09:00:00-03:00",
+   "titulo": "São Gonçalo ganhará Escola de Circo gratuita para crianças e jovens",
+   "resumo": "O ano de 2027 nem começou, mas as novidades para quem mora no bairro Jardim Catarina, em São Gonçalo (RJ), já dão sinais de que o próximo ano realmente será próspero…",
+   "link": "https://www.osaogoncalo.com.br/sao-goncalo/181167/sao-goncalo-ganhara-escola-de-circo-gratuita-para-criancas-e-jovens",
+   "data": "2026-12-19T13:39:01-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Não recebeu a segunda parcela do 13º? Veja como pedir correção e denunciar",
+   "titulo": "Programa de atendimento domiciliar do Rio recebe Medalha Oswaldo Cruz",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd0dtTnNPZzFfR0lTRWlFODdjYkhiMjVGSG9TZ2JlUTlXNnFoZlVPUmRFX0pJZlVQQ2JMaFlGdXhhcjkxZThYbWlmZFp3U1dOOVRIWWQzVkl3dC00SGU5amdvNlVqUHQwN2d1eGNGdVVpSlBNQmJ4NnhpRkxsODIyM1VR?oc=5",
-   "data": "2026-12-19T10:35:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlZEa1dxeERISEJkcGJnZHBpb2xZUHg4ZERfWWs0YXltRzdFbUZfQ1d2eDBQTXhjYkxNa3Uyb2Q5Nk9Pd0Rqb2lHWjVxbDRCc2k1SUdBYkUtZjF6dV9xdjNTOXpZLVl4c3RBWWNCd3lWbTlqNUozYWl2OG8xSGZ0bm5EdGJWM19xajdld0hwbTk0LUgyanJzQVkxQQ?oc=5",
+   "data": "2026-12-19T15:15:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Lula escolhe Audo Faleiro para substituir Mauro Vieira no comando do Itamaraty",
+   "titulo": "Após alagamentos, Defesa Civil de SP alerta para chuvas fortes no final de semana; veja",
    "resumo": "",
-   "link": "https://jovempan.com.br/politica/lula-escolhe-audo-faleiro-para-substituir-mauro-vieira-no-comando-do-itamaraty/",
+   "link": "https://jovempan.com.br/brasil/apos-alagamentos-defesa-civil-de-sp-alerta-para-chuvas-fortes-no-final-de-semana-veja/",
    "data": null,
    "cor": "#d71920"
   }
