@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T04:48:24.379364+00:00",
+ "atualizado": "2026-12-20T10:44:48.471761+00:00",
  "itens": [
   {
    "fonte": "g1",
@@ -11,170 +11,26 @@
   },
   {
    "fonte": "Estadão",
-   "titulo": "Governo pede ao STF para adiar início da reforma tributária para março de 2027",
+   "titulo": "Lula inicia quarto mandato com mais problemas na economia e menos filtro político",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
-   "data": "2026-12-19T18:50:03+00:00",
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Janones apela a assédio judicial para manter a sua tropa viva",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/janones-apela-a-assedio-judicial-para-manter-viva-a-tropa.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Onde fica a Sala Precisa em Hogwarts Legacy? Veja como chegar",
-   "resumo": "Hogwarts Legacy conta com várias salas famosas da franquia Harry Potter entre os corredores e escadas da Escola de Magia e Bruxaria de Hogwarts e uma que tem grande…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/onde-fica-a-sala-precisa-em-hogwarts-legacy-veja-como-chegar-edjogos.ghtml",
-   "data": "2026-12-20T04:01:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Falha na missão BepiColombo ameaça operações em Mercúrio",
-   "resumo": "Escudo solar que deveria ter sido descartado permanece preso à espaçonave BepiColombo e pode afetar a investigação de Mercúrio pela missão O post Falha na missão…",
-   "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/falha-na-missao-bepicolombo-ameaca-operacoes-em-mercurio/",
-   "data": "2026-12-19T20:04:01+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Grêmio acerta a contratação de atacante ex-Palmeiras e Cruzeiro",
-   "resumo": "Veja os nomes do radar do Grêmio para reforçar o ataque O Grêmio acertou neste sábado a contratação do atacante Bruno Rodrigues. O jogador pertence ao Palmeiras e estava…",
-   "link": "https://ge.globo.com/rs/futebol/noticia/2026/12/19/gremio-acerta-a-contratacao-de-bruno-rodrigues-do-palmeiras.ghtml",
-   "data": "2026-12-19T19:45:14+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Em defesa do Consumidor e da Família",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Lei Seca inicia Operação Verão no Rio na segunda-feira com foco no acesso às praias",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmc1WE81R3JOVHlvZEFSOWxNUGJTX204bDRISWVEd2lSSXRmWHNPQjFXeVlOLWRXX3pBaEJlTUNrSHdzN0tGZzRsOTJRZzRMbWhYZG9TZ2Q2SkJZNWJYRHU5bEQ0SWJtVUQwRUx5T29Hd2FGY2RFQ2hUQzFSTzYySUw1NmZOU2s?oc=5",
-   "data": "2026-12-20T03:30:37+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Governo vai propor ao STF adiamento do início da reforma tributária para março de 2027",
-   "resumo": "",
-   "link": "https://jovempan.com.br/economia/governo-vai-propor-ao-stf-adiamento-do-inicio-da-reforma-tributaria-para-marco-de-2027/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Deputado reeleito vai a júri popular por morte de lutador de jiu-jítsu",
-   "resumo": "",
-   "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/20/justica-juri-popular-morte-lutador-jiu-jitsu-pb.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
-   "data": "2026-12-19T21:12:22+00:00",
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Interação entre agentes de IA tem treta, trapaça e conchavos",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/viniciusmota/2026/12/deu-treta-no-pais-dos-robos.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "ShopeeVIP+: veja o que é, preço e como assinar o novo plano no app",
-   "resumo": "A Shopee lançou o ShopeeVIP+, novo plano da empresa, que oferece uma turbinada de assinatura disponível para celulares Android e iPhone (iOS). Cobrando R$ 19,90 ao mês…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/shopeevip-veja-o-que-e-preco-e-como-assinar-o-novo-plano-no-app-edapps.ghtml",
-   "data": "2026-12-20T04:00:02+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Chuva de meteoros Geminídeas atinge a superfície da Lua – veja imagens",
-   "resumo": "Astrônomo amador registra três impactos de fragmentos das Geminídeas na Lua. Os choques produziram clarões na superfície lunar O post Chuva de meteoros Geminídeas atinge…",
-   "link": "https://olhardigital.com.br/2026/12/19/ciencia-e-espaco/chuva-de-meteoros-geminideas-atinge-a-superficie-da-lua-veja-imagens/",
-   "data": "2026-12-19T17:22:48+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Amuzu vê renovação distante e revela interesse de outros clubes",
-   "resumo": "Amuzu é recebido no campo em jogo do Anderlecht Com contrato até o fim do ano, o atacante Francis Amuzu afirmou que está \"longe\" de um acordo para renovar com o Grêmio…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/19/amuzu-diz-que-esta-longe-de-renovar-com-o-gremio-e-revela-interesse-de-outros-tres-clubes.ghtml",
-   "data": "2026-12-19T17:31:08+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Douglas Ruas apresenta novos secretários de Estado no Rio",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/politica/181102/douglas-ruas-apresenta-novos-secretarios-de-estado-no-rio",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Desvio na RJ-151 reabre acesso em Levy Gasparian; caminhões seguem pela BR-040",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWEhXNzV1NmhSRnFuLUJsMmpPUVJzbG96WE9ySldqUDgxUHRHWUVPSmVHWGNqNzV5TUZ6Mk1RcENzWktPdU0zNkIwSGhSLUFQU1FlNTY2XzM2MHVWQWhtaGJ5SnotYTlIaFRSaE9RN1JZTzZzQzM2T1ROUnlfMmdTckpvMmNuN2ZsQ3RWODg5REkyalRDMGlsQURtbXd0a3Rib0E?oc=5",
-   "data": "2026-12-19T21:07:00+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Quais argumentos as empresas usaram para convencer o governo a adiar a reforma tributária?",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Tarcísio diz não ter 'solução mágica' para enchentes na várzea do rio Tietê: 'Eu não sei. Gostaria de ter'",
-   "resumo": "",
-   "link": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/19/tarcisio-visita-alto-tiete-e-diz-nao-haver-solucao-para-chuvas-no-estado-de-sao-paulo.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Reformômetro Estadão: veja quanto muda o imposto sobre produtos; ferramenta reúne 364 itens",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/economia/reformometro-estadao-veja-quanto-muda-o-imposto-sobre-produtos/",
+   "link": "https://www.estadao.com.br/politica/lula-inicia-quarto-mandato-com-mais-problemas-na-economia-e-menos-filtro-politico/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "O que se dizia no Natal de 2014, antes da explosão de crises",
-   "resumo": "O fantasma de Dilma 2 assombra Lula 4 e também quem se ocupe de modo ponderado de política e economia ou se preocupe com a vida comum, com um mínimo de paz e com a…",
-   "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-se-dizia-no-natal-de-2014-antes-da-explosao-de-crises-que-nos-assombram-ate-hoje.shtml",
-   "data": "2026-12-19T20:10:00-03:00",
+   "titulo": "Lula, na onda azul, mudou de estilo para tratar com Trump",
+   "resumo": "Com a derrota republicana nas eleições americanas, Lula mostrou na reunião do G20 em Miami que mudou de estilo para tratar com Donald Trump . Rebarbou as presepadas do…",
+   "link": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml",
+   "data": "2026-12-19T23:00:00-03:00",
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Quanto ganha o presidente do Brasil? Veja o valor e como consultar outros salários",
-   "resumo": "O subsídio bruto mensal do cargo de presidente do Brasil é de R$ 46.366,19, valor em vigor desde fevereiro de 2025. A informação está disponível no Portal da…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/quanto-ganha-o-presidente-do-brasil-veja-o-valor-e-como-consultar-outros-salarios-edsoftwares.ghtml",
-   "data": "2026-12-20T04:00:01+00:00",
+   "titulo": "7 sites que ajudam a encontrar hotéis baratos para viajar nas férias; confira",
+   "resumo": "Quem vai viajar nas férias de fim de ano e quer economizar na hospedagem pode usar sites que ajudam a encontrar hotéis baratos e comparar preços em um só lugar…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/7-sites-que-ajudam-a-encontrar-hoteis-baratos-para-viajar-nas-ferias-confira.ghtml",
+   "data": "2026-12-20T06:00:01+00:00",
    "cor": "#0a4ea8"
   },
   {
@@ -195,58 +51,58 @@
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Itaboraí certifica 415 usuários na terceira temporada das Oficinas Qualificadas",
-   "resumo": "A Prefeitura de Itaboraí, por meio da Secretaria Municipal de Desenvolvimento Social (SEMDS), realizou, ao longo desta semana (14 a 18/12), as cerimônias de formatura da…",
-   "link": "https://www.osaogoncalo.com.br/itaborai/181172/itaborai-certifica-415-usuarios-na-terceira-temporada-das-oficinas-qualificadas",
-   "data": "2026-12-19T17:51:44-03:00",
+   "titulo": "Em defesa do Consumidor e da Família",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Campanha entrega brinquedos a crianças atendidas pela Sala Lilás de São Gonçalo",
+   "titulo": "Botafogo recebe Pinheiros no NBB nesta segunda; veja como assistir",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05NSXVXLWhaWGhseWNOdXRTdDFWNVJzb2FiRDh1UVBkUE1MWHU0aEJ3TjIwOUxGaHMybGg3NEkyTm1oSDlOdTBVZ0QzaGo2Uy1DVVNiaEswY3lWSEViOVZpZ1pkMkVxUEtzSkdtX0dCc1Rmd1R6Um9oeWg0NkFneElsb0NGb1U4eFMxNmRNRloxNi1EaGJv?oc=5",
-   "data": "2026-12-19T21:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkl5dDZ0czc4cnVmUU13WFktQTJLU29PZE9zSGNZUE1vem9zRUtENWh1ckFrRDkyMDVINzFtMzJZaFBpQVZ5TnN0bWU2dko5Ynpoa25zUU5SRHBvVnBBZmY3Z1IwMXdEWGpaS2VJNHhQY082TXhVQnA1LWkxbUxHcS1LSEpmYVZuYkFUakUxOVREUUlhR1Nocg?oc=5",
+   "data": "2026-12-20T09:32:36+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "CNI, CNC, CNA e CNT dizem que adiamento da tributária contribui para transição mais segura",
+   "titulo": "Governo vai propor ao STF adiamento do início da reforma tributária para março de 2027",
    "resumo": "",
-   "link": "https://jovempan.com.br/economia/cni-cnc-cna-e-cnt-dizem-que-adiamento-da-tributaria-contribui-para-transicao-mais-segura/",
+   "link": "https://jovempan.com.br/economia/governo-vai-propor-ao-stf-adiamento-do-inicio-da-reforma-tributaria-para-marco-de-2027/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Muro desaba no Jabaquara, na Zona Sul de SP; veja VÍDEO",
-   "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/19/video-muro-desaba-no-jabaquara-zona-sul-de-sp.ghtml",
-   "data": null,
+   "titulo": "Diplomado e maioria para ser cassado: o que vai acontecer com Dallagnol",
+   "resumo": "Fachin pede fim de guerra de liminares no caso Dallagnol. E faz um apelo pela contenção dos ministros do STF O julgamento do Tribunal Superior Eleitoral (TSE) sobre a…",
+   "link": "https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml",
+   "data": "2026-12-20T08:00:00+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Quais argumentos as empresas usaram para convencer o governo a adiar a reforma tributária?",
+   "titulo": "Lula diz que aumento de emendas é ‘quase assalto’ e que essa será a ‘primeira briga’ do governo",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/",
-   "data": "2026-12-19T19:38:35+00:00",
+   "link": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/",
+   "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Drogas antiobesidade abrem nova revolução farmacológica",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/o-jogo-da-fome.shtml",
-   "data": null,
+   "titulo": "O que se dizia no Natal de 2014, antes da explosão de crises",
+   "resumo": "O fantasma de Dilma 2 assombra Lula 4 e também quem se ocupe de modo ponderado de política e economia ou se preocupe com a vida comum, com um mínimo de paz e com a…",
+   "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-se-dizia-no-natal-de-2014-antes-da-explosao-de-crises-que-nos-assombram-ate-hoje.shtml",
+   "data": "2026-12-19T20:10:00-03:00",
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "'Ray-Ban Meta' baratinho? Óculos smart chinês custa menos de R$ 500",
-   "resumo": "O Blackview BV200 é um óculos inteligente da fabricante chinesa Blackview que chama atenção pelo preço: na Amazon, a versão com lentes fotocromáticas sai por R$ 569. O…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/ray-ban-meta-baratinho-oculos-smart-chines-custa-menos-de-r-500-edmobile.ghtml",
-   "data": "2026-12-20T04:00:00+00:00",
+   "titulo": "Melhor cooktop de indução 5 bocas: 5 opções que valem cada centavo",
+   "resumo": "A escolha de um cooktop de indução com cinco bocas depende tanto do espaço disponível na bancada quanto dos tipos de preparo feitos no dia a dia. Para comparar as…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/melhor-cooktop-de-inducao-5-bocas-5-opcoes-que-valem-cada-centavo-edqualcomprarlb.ghtml",
+   "data": "2026-12-20T06:00:00+00:00",
    "cor": "#0a4ea8"
   },
   {
@@ -259,10 +115,154 @@
   },
   {
    "fonte": "ge",
-   "titulo": "Zagueiro do Milan sofre lesão assustadora e pode perder fim da temporada; veja vídeo",
-   "resumo": "Mario Gila, zagueiro do Milan, sofre contusão no joelho na partida contra o Como O zagueiro Mario Gila, do Milan, sofreu uma lesão assustadora no joelho esquerdo durante…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/19/zagueiro-do-milan-sofre-lesao-assustadora-e-pode-ficar-fora-ate-o-fim-da-temporada.ghtml",
-   "data": "2026-12-19T20:56:50+00:00",
+   "titulo": "Raphinha faz dois, e Barcelona vence o Real Sociedad pela La Liga",
+   "resumo": "Português João Cancelo fecha a conta com um golaço no começo do segundo tempo",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/jogo/19-12-2026/barcelona-Realsociedad.ghtml",
+   "data": "2026-12-19T23:26:20+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Douglas Ruas apresenta novos secretários de Estado no Rio",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/politica/181102/douglas-ruas-apresenta-novos-secretarios-de-estado-no-rio",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Rio Carnaval Expo fecha no Natal e no Ano-Novo; veja quando visitar",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXE2LUV4S0QzV18xTXBDc0s2bkU0TUgyVDZVaDlfdWtBYkh3NHdKbTNhWlpuRXFRWS0xTEp4RFhoU3hsZHFpbUg1RTJsS3RkS2FEY2FkdW1CSzk2a3BWSnViZmV4UWxXUjgtZjlBY0phZVpIaHJLOVdqUmZsbkk3ejZBOUpZZ244NlJSVHEtMnZnZVNzVDcyZlR3?oc=5",
+   "data": "2026-12-20T09:31:09+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Quais argumentos as empresas usaram para convencer o governo a adiar a reforma tributária?",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "'Aluga por R$ 5 mil': g1 visita imóveis sociais anunciados acima do permitido",
+   "resumo": "Além do Airbnb: como imóveis sociais são negociados acima do teto legal em SP “Naquele apartamento, você pega R$ 5 mil por mês. [...] Quanto mais bonito, maior o valor…",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
+   "data": "2026-12-20T08:00:00+00:00",
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Lula diz que governo paulista é ‘plagiador de projetos’ sem mencionar Tarcísio",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/lula-diz-governo-paulista-plagiar-projetos-sem-mencionar-tarcisio-nprp/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "O peso dos títulos pós-fixados na dívida pública do Brasil",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-divida-indexada.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Lançamentos de jogos em 2027: confira calendário de janeiro ao final do ano",
+   "resumo": "Os principais jogos de 2027 estão reunidos em um calendário do TechTudo, organizado mês a mês. A lista inclui títulos para PC, PlayStation 4 (PS4), PlayStation 5 (PS5)…",
+   "link": "https://www.techtudo.com.br/noticias/2026/12/lancamentos-de-jogos-em-2027-confira-calendario-de-janeiro-ao-final-do-ano-edjogos.ghtml",
+   "data": "2026-12-20T05:01:00+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Criando sua Primeira Aplicação ASP.NET MVC",
+   "resumo": "",
+   "link": "https://lp.olhardigital.com.br/criando-sua-primeira-aplicacao-aspnet-mvc-online",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Isabella Arantes comemora tetra de Gabriel Medina: \"Só Deus sabe o que a gente passou\"",
+   "resumo": "Esposa de Gabriel Medina, Isabella Arantes, comemora título do marido no mundial de surfe A conquista do tetracampeonato mundial de Gabriel Medina teve uma comemoração…",
+   "link": "https://ge.globo.com/surfe/wsl/noticia/2026/12/20/isabella-arantes-comemora-tetra-de-gabriel-medina-so-deus-sabe-o-que-a-gente-passou.ghtml",
+   "data": "2026-12-20T09:00:01+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Itaboraí certifica 415 usuários na terceira temporada das Oficinas Qualificadas",
+   "resumo": "A Prefeitura de Itaboraí, por meio da Secretaria Municipal de Desenvolvimento Social (SEMDS), realizou, ao longo desta semana (14 a 18/12), as cerimônias de formatura da…",
+   "link": "https://www.osaogoncalo.com.br/itaborai/181172/itaborai-certifica-415-usuarios-na-terceira-temporada-das-oficinas-qualificadas",
+   "data": "2026-12-19T17:51:44-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Orla de Icaraí tem bloqueio a partir das 7h neste domingo para shows",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUjkyX2xES2R4TWJjaFZ6Z2N5TkZzUGJSMnpPdmtDMlN0aHItQVloeHpZUjk0MGVHZnh6djdsTkNuNVdRUmxwQ2wyVnVnT1h0UncwM0VoUlZaRUhWTFRCelphazFxUkdjc1VOVTUwQXBIQXAwcXpFQXNGdFg2TVNwSEFKQmRUTXc?oc=5",
+   "data": "2026-12-20T09:31:09+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "CNI, CNC, CNA e CNT dizem que adiamento da tributária contribui para transição mais segura",
+   "resumo": "",
+   "link": "https://jovempan.com.br/economia/cni-cnc-cna-e-cnt-dizem-que-adiamento-da-tributaria-contribui-para-transicao-mais-segura/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "O peru de Natal é, na verdade, uma perua; entenda",
+   "resumo": "Entenda por que a ceia de Natal tem perua e não peru Na ceia de Natal, o peru leva a fama, mas é a perua que costuma ocupar o centro da mesa. Como é menor que o macho…",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/macho-vira-salsicha-femea-vai-a-ceia-entenda-por-que-o-peru-de-natal-e-na-verdade-uma-perua.ghtml",
+   "data": "2026-12-20T07:00:00+00:00",
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Silvio Cascione: Relação Brasil-EUA segue à deriva, com risco crescente de escalada",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/silvio-cascione/relacao-brasil-eua-segue-a-deriva-com-risco-crescente-de-escalada/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "O teatro não é fake, é trans; assistam e depois voltem aqui",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/becky-korich/2026/12/o-teatro-nao-e-fake-e-trans.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "5 eletrodomésticos para deixar o seu 2027 menos cansativo",
+   "resumo": "Se uma das suas resoluções de Ano Novo é ter mais tempo livre para hobbies, estudos ou trabalho, investir em eletrodomésticos que facilitem as tarefas domésticas pode…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/eletrodomesticos-para-deixar-o-seu-2027-menos-cansativo-edqualcomprarlb.ghtml",
+   "data": "2026-12-20T05:00:01+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "MySQL PL SQL - Programando com MySQL",
+   "resumo": "",
+   "link": "https://lp.olhardigital.com.br/mysql-pl-sql-programando-com-mysql-online",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Grêmio tem prazo para comprar percentual maior de Wallace e estipula preço para venda",
+   "resumo": "Wallace fala sobre seu bom momento no Grêmio O Grêmio até até 31 de dezembro para exercer a compra de mais 20% dos direitos econômicos do zagueiro Wallace. O clube…",
+   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/20/gremio-tem-prazo-para-comprar-percentual-maior-de-wallace-e-estipula-preco-para-venda.ghtml",
+   "data": "2026-12-20T08:00:00+00:00",
    "cor": "#06aa48"
   },
   {
@@ -275,10 +275,10 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "São Gonçalo entrega 520 chaves no Cidade Verde; mudanças começam dia 23",
+   "titulo": "BRT ganha 15 ônibus na Zona Oeste; confira horários das linhas 14 e 17",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVZUbFBpVFZqUU9xNVZSMHNkT1NDem8zUlFQRWhzemk4Vzlmel9qbVJ2b2Q4U3hCcjF2R0hnNlBfOXd5MGM4SFR1eU1yYnFnSVMxQVN2bmgzNkUtMk5Yam5uYWgtNHFEZG9MV1pUOF9ma09iNU5GLWd3eWVjTEVpNExoS09FUEt2YU1qblVtSVNiY3pJYlcwVFJB?oc=5",
-   "data": "2026-12-19T21:06:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjlfQWxVRVdPV24xbjZDZ3VsQWdpc3hjTmdMdFQyWnVEcWFtUEFoME0tMEw5X01lSExDNU4wQWdHNlI0WmhPOVo4eEhZUk85dUtvSE1zeExBZHJ6QnF6TUQ0WFY2dl9JNl9oWkwxTElnMDlLaHAtT1hfQ19ydWFxRXpIaGRrcVRTLVF1QUdTUjQtcWV6eXc?oc=5",
+   "data": "2026-12-20T09:10:00+00:00",
    "cor": "#1b3f8b"
   },
   {
@@ -291,50 +291,50 @@
   },
   {
    "fonte": "g1",
-   "titulo": "Chuva e vento forte provocam destelhamento de escola em Jundiaí",
+   "titulo": "Tentando curar a ressaca? O que você come pode piorar",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/19/chuva-e-vento-forte-provocam-quedas-de-arvores-e-destelhamento-de-escola-em-jundiai.ghtml",
-   "data": null,
+   "link": "https://g1.globo.com/saude/noticia/2026/12/20/por-que-o-que-voce-esta-comendo-para-curar-a-ressaca-na-verdade-pode-estar-piorando-seus-sintomas.ghtml",
+   "data": "2026-12-20T07:00:00+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Reforma tributária: entenda proposta de cobrança de imposto sobre herança na previdência privada",
+   "titulo": "‘Sei o caráter desse homem’, diz Lula, ao defender indicação de Trabuco para a Fazenda",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/reforma-tributaria-cobranca-imposto-heranca-previdencia-privada-como-funciona-entenda-pgbl-vgbl-itcmd-nprei/",
+   "link": "https://www.estadao.com.br/economia/lula-fala-sobre-a-indicacao-de-trabuco-para-a-fazenda/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Se os marks zuckerbergs fossem carlos drummonds de andrades",
+   "titulo": "Quase fui vítima de um golpe literário, um 'long con'",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/antonioprata/2026/12/se-os-zuckerbergs-fossem-drummonds.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/giovana-madalosso/2026/12/quase-fui-vitima-de-um-golpe-literario.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Golpe no WhatsApp: veja os mais comuns em 2026 e saiba se proteger",
-   "resumo": "Golpes do aplicativo do WhatsApp podem envolver perfis falsos, pedidos de dinheiro, falsas promessas de emprego e mensagens de supostos advogados para enganar vítimas…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/golpe-no-whatsapp-veja-os-mais-comuns-em-2026-e-saiba-se-proteger-edapps.ghtml",
-   "data": "2026-12-20T03:30:00+00:00",
+   "titulo": "7 presentes tech de Natal que parecem caros, mas custam menos de R$ 200",
+   "resumo": "Dar um bom presente de Natal a alguém querido não precisa custar caro. Entre os eletrônicos, é possível encontrar produtos com design diferenciado e funcionalidades…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/presentes-tech-de-natal-que-parecem-caros-mas-custam-menos-de-200-edqualcomprarie.ghtml",
+   "data": "2026-12-20T05:00:00+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "GTA VI chegou: aproveite as melhores ofertas de jogos Xbox agora",
-   "resumo": "Se você é fã de Xbox, esta é uma boa hora para renovar a biblioteca de jogos. Reunimos três opções em destaque na Amazon — de um dos lançamentos mais aguardados dos…",
-   "link": "https://olhardigital.com.br/2026/12/19/reviews/gta-vi-chegou-aproveite-as-melhores-ofertas-de-jogos-xbox-agora/",
-   "data": "2026-12-19T17:50:47+00:00",
+   "titulo": "Projetos IoT com Bluetooth 4.0",
+   "resumo": "",
+   "link": "https://lp.olhardigital.com.br/projetos-iot-com-bluetooth-online",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Negociações encerradas: Endrick aceita seguir no Real Madrid",
-   "resumo": "As negociações pela saída de Endrick do Real Madrid foram encerradas neste sábado. O ge apurou que as tratativas por uma transferência na janela de janeiro não avançaram…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/19/negociacoes-pela-saida-de-endrick-sao-encerradas-e-atacante-aceita-seguir-no-real-madrid.ghtml",
-   "data": "2026-12-19T19:06:15+00:00",
+   "titulo": "Nova gestão do Inter adota tom duro sobre realidade e pede união: \"Não passaremos por março\"",
+   "resumo": "Jair Ventura apresentado no Inter! Confira trechos da entrevista coletiva As manifestações dos novos dirigentes do Internacional dão o tom do momento conturbado…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/20/nova-gestao-do-inter-adota-tom-duro-sobre-realidade-e-pede-uniao-nao-passaremos-por-marco.ghtml",
+   "data": "2026-12-20T08:00:00+00:00",
    "cor": "#06aa48"
   },
   {
@@ -347,10 +347,10 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Sesi Bauru vence Suzano e chega ao sétimo triunfo seguido na Superliga",
+   "titulo": "Restaurante popular de Inoã terá almoço de Natal a R$ 2 na quarta-feira",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNlZxWjk1MUVsU2RCLWJJYWlRS2pKZFpkTjQweEZHdGhsZU5Rb056RUVkRWtuaDZIRnhCSXU4RzRFRGNWNWI4NDhaeEEtWUN1LVBxYmozdFNEZ1pkdVVVWnhTUi0zb29scnk2aWtOUElDTXkwTFdwaUtVemxvWHBRbkVLMlBjcnMzcDcyVQ?oc=5",
-   "data": "2026-12-19T21:05:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc21DWTYwdWtiNU9YcjNiQ0gxQUJVRlVjNmNpUzlBN1FNbmVmc1Z4dUY4WlpfLTc2cGFXM2Y4U0ZXdHh1bWZmc3l4NEdxVC1VRFMwUGpOVEp4TU11OVA1aWpGeVhtTndLV1lCaHhkMHFsQnZKSkZHX3p4Z29BTXFLYnZJdU9wTnBhcWZrVTBwY2t3dDhYbno3VEFB?oc=5",
+   "data": "2026-12-20T09:10:00+00:00",
    "cor": "#1b3f8b"
   },
   {
@@ -363,50 +363,50 @@
   },
   {
    "fonte": "g1",
-   "titulo": "Alagamentos transformaran ruas em rios em Piracicaba",
-   "resumo": "",
-   "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/19/alagamentos-transformam-ruas-em-rios-em-piracicaba-durante-chuvas-veja-pontos-atingidos.ghtml",
-   "data": null,
+   "titulo": "Tábua de carne: saiba como remover bactérias de forma eficiente",
+   "resumo": "Tábua de carnes KamranAydinov/Freepik Esfregar meio limão com bicarbonato de sódio na tábua de carne pode até render vídeos satisfatórios nas redes sociais, mas não vai…",
+   "link": "https://g1.globo.com/guia/guia-de-compras/tabua-de-carne-saiba-como-remover-bacterias-de-forma-eficiente-1.ghtml",
+   "data": "2026-12-20T07:00:00+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Em 1930, John Maynard Keynes imaginou o que aconteceria em 2030, quando calculou que as pessoas não precisariam mais trabalhar para suprir suas necessidades materiais. Foto: Gordon Anthony",
+   "titulo": "Os meios e os fins: democracia e República no Brasil da polarização",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/the-economist-ia-empregos-o-que-pessoas-farao-dia-todo/",
-   "data": "2026-12-19T17:00:00+00:00",
+   "link": "https://www.estadao.com.br/politica/os-meios-e-os-fins-democracia-e-republica-no-brasil-da-polarizacao/",
+   "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Por fim do acordão da impunidade e pela reforma do Supremo",
-   "resumo": "A terceira passagem de Luiz Inácio Lula da Silva pela Presidência da República se encerra, na política, sem brilho ou marca que não seja a da acomodação a um estado de…",
-   "link": "https://www1.folha.uol.com.br/opiniao/2026/12/por-fim-do-acordao-da-impunidade-e-pela-reforma-do-supremo.shtml",
-   "data": "2026-12-19T20:12:00-03:00",
+   "titulo": "Receita de campanha é maior que de última eleição com doação empresarial, e custo pode subir",
+   "resumo": "A arrecadação das campanhas eleitorais no Brasil supera, desde 2022, o patamar registrado em 2014, última eleição com financiamento empresarial. A volta das doações…",
+   "link": "https://www1.folha.uol.com.br/poder/2026/12/receita-de-campanha-e-maior-que-de-ultima-eleicao-com-doacao-empresarial-e-custo-pode-subir.shtml",
+   "data": "2026-12-19T23:00:00-03:00",
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Melhores animes de 2026: 30 destaques do ano para assistir agora mesmo",
-   "resumo": "Os melhores animes de 2026 reúnem produções inéditas e novas temporadas de franquias conhecidas, com histórias de diferentes gêneros, que vão de fantasias sombrias a…",
-   "link": "https://www.techtudo.com.br/noticias/2026/12/melhores-animes-de-2026-30-destaques-do-ano-para-assistir-agora-mesmo-streaming.ghtml",
-   "data": "2026-12-20T03:02:00+00:00",
+   "titulo": "Seguro de celular vale a pena? Veja se o serviço é para você",
+   "resumo": "O Brasil registrou 308.723 roubos e 483.561 furtos de celular em 2025, segundo o Anuário Brasileiro de Segurança Pública. Ainda que 78% da população tema ter o telefone…",
+   "link": "https://www.techtudo.com.br/guia/2026/12/seguro-de-celular-vale-a-pena-veja-se-o-servico-e-para-voce-edmobile.ghtml",
+   "data": "2026-12-20T05:00:00+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Análise de Dados com Power BI e Python",
+   "titulo": "Introdução à Lógica de Programação no Ambiente VBA do Excel",
    "resumo": "",
-   "link": "https://lp.olhardigital.com.br/formacao-analise-dados-power-bi-python",
+   "link": "https://lp.olhardigital.com.br/introducao-logica-programacao-vba-excel-online",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Roger Guedes brilha, e Al-Rayyan é campeão nacional",
-   "resumo": "O Al-Rayyan contou com grande participação do seu quarteto brasileiro para golear por 4 a 0 o Al-Wahda e levantar a taça da Supercopa Catar-Emirados Árabes (Challenge…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/19/roger-guedes-ex-corinthians-faz-dois-gols-e-al-rayyan-e-campeao-com-quarteto-brasileiro.ghtml",
-   "data": "2026-12-19T19:15:08+00:00",
+   "titulo": "De terceira opção a joia de R$ 120 milhões: Otávio vive ascensão meteórica e se firma no Cruzeiro",
+   "resumo": "Cruzeiro estuda repatriar o lateral-esquerdo Kauã Prates O Cruzeiro terminou a temporada com Kaio Jorge e Matheus Pereira em absoluto destaque, mas viveu um 2026 de…",
+   "link": "https://ge.globo.com/futebol/times/cruzeiro/noticia/2026/12/20/de-terceira-opcao-a-joia-de-r-120-milhoes-otavio-vive-ascensao-meteorica-e-se-firma-no-cruzeiro.ghtml",
+   "data": "2026-12-20T07:00:00+00:00",
    "cor": "#06aa48"
   },
   {
@@ -419,10 +419,10 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Petrobras prevê R$ 30 milhões para pesquisa de combustível de aviação a partir de resíduos",
+   "titulo": "TRF2 entra em recesso neste domingo; veja como acionar o plantão",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGllSkZLbkZkMXRMSXhEc0Q5VGdnel9wQ0dKdlpMeFFnNFVuTWpiUFA3UEhxVFdST1hOZmZDYVlydTZVNURDUnMyMXdfbWEwSjBrdmFhSWJLTGtFVFVVdmlMQnBSNEVSUEdBTTA5dFlUNmJpTi1IWWVVQmFkQnFfQUlrRm5SdnV5WXUxcThoWElBZEM2a29BWmV6ZzFwMGs?oc=5",
-   "data": "2026-12-19T21:05:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWgzeVd2WDB4Mkpld1lLZzFrS3FPd1c2cTZ3ektYdFZWQndDQ3B1YWtoa1FHV2RvdlIxMHFzbmdsOHl0OHhrbUVVZkRaMDZhb0tzenVuVnFJNTh1b0owVFlQMHI1RkFuX3Nzc1QyamtzYjYyQmw4MWNIVExoek9XekZNZXlvek8yNkQ0bDFn?oc=5",
+   "data": "2026-12-20T09:10:00+00:00",
    "cor": "#1b3f8b"
   },
   {
