@@ -1,100 +1,28 @@
 {
- "atualizado": "2026-12-22T16:39:30.963562+00:00",
+ "atualizado": "2026-12-22T21:53:27.282932+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "Dono de loja de veículos de luxo é preso em operação contra esquema do PCC",
+   "titulo": "El Niño deve atingir pico em janeiro, mas efeitos seguem o ano inteiro",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/dono-de-loja-de-veiculos-de-luxo-e-preso-em-operacao-contra-esquema-de-trafico-de-drogas-e-lavagem-de-dinheiro-do-pcc-em-sp.ghtml",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/22/el-nino-deve-atingir-pico-em-janeiro-mas-efeitos-vao-continuar-ao-longo-de-2027-preve-omm.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "PF faz buscas contra Flávio Bolsonaro e Willer Tomaz em operação sobre lavagem de dinheiro com bets",
+   "titulo": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica e Santoro para nº 2 da pasta",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-faz-buscas-em-enderecos-de-flavio-bolsonaro-e-willer-tomaz-em-operacao-sobre-lavagem-de-dinheiro/",
-   "data": null,
+   "link": "https://www.estadao.com.br/economia/trabuco-samuel-pessoa-secretaria-politica-economica-fazenda/",
+   "data": "2026-12-22T19:20:36+00:00",
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Fachin salva STF do vexame ao afastar Moraes da presidência",
+   "titulo": "Voto feminino é consciência e o masculino, ressentimento; será?",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/fachin-afasta-moraes-da-presidencia-e-salva-stf-do-vexame.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/wilson-gomes/2026/12/por-que-o-voto-feminino-e-consciencia-e-o-masculino-ressentimento.shtml",
    "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Melhor ar-condicionado Inverter: 10 opções do barato ao top para comprar",
-   "resumo": "Escolher o melhor ar-condicionado Inverter envolve mais do que comparar a capacidade de refrigeração e o preço. A eficiência energética, o nível de ruído e os recursos…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/melhor-ar-condicionado-inverter-edqualcomprarie.ghtml",
-   "data": "2026-12-22T06:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Por que os EUA impuseram restrições ao Brasil por chips de IA",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/por-que-os-eua-impuseram-restricoes-ao-brasil-por-chips-de-ia/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Junior Santos pode ir para o Juventude; siga o Mercado",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/mercado-da-bola/ao-vivo/mercado-da-bola-2027.ghtml",
-   "data": "2026-12-22T16:22:43+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Em defesa do Consumidor e da Família",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Arquivo de Loterias",
-   "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VQml3emo3QVJwY1ROdDQ5WW1nekstOTFjOWppTUxpRTdieWxfTXIzYWxEVXBYS0duTmxkRWZqb3F1akNzcXdNb2lTQl9rNkF4RmVKR240dFc?oc=5",
-   "data": "2026-12-22T11:36:02+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "PF faz buscas em escritórios de Flávio Bolsonaro e Willer Tomaz em Brasília",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/pf-faz-buscas-em-escritorios-de-flavio-bolsonaro-e-willer-tomaz-em-brasilia/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Operação prende 11 PMs suspeitos de roubo de armas de facções",
-   "resumo": "",
-   "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/22/operacao-macula-bahia-goias.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "PF apreende R$ 110 mil em cofre de hangar usado por advogado alvo de operação",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-apreende-r-110-mil-em-cofre-de-hangar-usado-por-advogado-alvo-de-operacao/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Na Câmara dos Deputados, o cristianismo agora tem dono",
-   "resumo": "No apagar das luzes do ano legislativo de 2026, foi criada, na Câmara dos Deputados , a Bancada Cristã. Não seria culpa do leitor se, diante da notícia, ele se…",
-   "link": "https://www1.folha.uol.com.br/colunas/rodrigo-toniol/2026/12/na-camara-dos-deputados-o-cristianismo-agora-tem-dono.shtml",
-   "data": "2026-12-22T07:00:00-03:00",
    "cor": "#00618a"
   },
   {
@@ -107,65 +35,65 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Intel mira o mercado chinês após suspensão de chips da Nvidia",
-   "resumo": "A Intel tenta ampliar sua presença na China, mas novas regras americanas de exportação podem afetar as vendas de chips avançados O post Intel mira o mercado chinês após…",
-   "link": "https://olhardigital.com.br/2026/12/22/pro/intel-mira-o-mercado-chines-apos-suspensao-de-chips-da-nvidia/",
-   "data": "2026-12-22T15:12:37+00:00",
+   "titulo": "Inédito! SpaceX captura os dois estágios do megafoguete Starship pela primeira vez na história",
+   "resumo": "SpaceX faz história ao recuperar os dois estágios do Starship na torre de lançamento durante o 16º voo de teste do megafoguete O post Inédito! SpaceX captura os dois…",
+   "link": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/inedito-spacex-captura-os-dois-estagios-do-megafoguete-starship-pela-primeira-vez-na-historia/",
+   "data": "2026-12-22T19:49:56+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Grêmio busca reforço para a criação e mira Everton Ribeiro",
-   "resumo": "",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/22/gremio-busca-reforco-para-a-criacao-depois-da-saida-de-quatro-meias-em-2026.ghtml",
-   "data": null,
+   "titulo": "Bandeira do Atlético-MG que irritou esposa de Medina já foi utilizada em outro título brasileiro no surfe",
+   "resumo": "\"Papai tá chegando com o troféu\", confira a comemoração de Miguel Pupo em Trestles O episódio envolvendo Gabriel Medina e a bandeira do Atlético-MG repercutiu nas redes…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/22/bandeira-do-atletico-mg-que-irritou-esposa-de-medina-ja-foi-utilizada-em-outro-titulo-brasileiro-no-surfe.ghtml",
+   "data": "2026-12-22T21:41:03+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Mulher é alvo de operação após enviar 12 ofícios falsos em nome da Polícia Civil",
-   "resumo": "Policiais civis da Delegacia de Repressão aos Crimes de Informática (DRCI) deflagraram, nesta terça-feira (22), a Operação Papel Fantasma, para cumprir quatro mandados…",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181208/mulher-e-alvo-de-operacao-apos-enviar-12-oficios-falsos-em-nome-da-policia-civil",
-   "data": "2026-12-22T08:39:10-03:00",
+   "titulo": "Em defesa do Consumidor e da Família",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Arquivo de Quina",
+   "titulo": "Casas de Papai Noel de Niterói encerram visitas nesta quarta-feira, 23",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52cDZzVjhBcE1DZjA2S3I0cUNXcEJHR1ZhalU4SlNqeDJGSjVmQnRaOGJoc1lwaXlCSHdraG5Lejk2RV85SnAtZEUyMk1VRVd3ZHB2U1VaTm54LWZhbWZLOA?oc=5",
-   "data": "2026-12-22T11:36:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN2xhREtJdkdhbXZ4ZmV4MnF4S2M1Sk0wYzdYU0w5WGdKMW1BZ0tTQUx4YmZhNXpkYm9aUmdMZ1JlV2lHRDJlTklYaGpJSFpPcXJ2Z1QwT0J5aFJZVHFuRDFVeWpWTUtjX2liNWMtVlJ4dE5ObU9HdzlTMlp4bnAyRkttUXZHX0U?oc=5",
+   "data": "2026-12-22T21:32:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Defesa de Willer Tomaz nega lavagem de dinheiro após operação da PF",
-   "resumo": "Advogado afirma que todas as operações financeiras de suas empresas são lícitas e foram declaradas às autoridades competentes",
-   "link": "https://jovempan.com.br/politica/defesa-de-willer-tomaz-nega-lavagem-de-dinheiro-apos-operacao-da-pf/",
-   "data": "2026-12-22T16:08:26+00:00",
+   "titulo": "PF faz buscas em escritórios de Flávio Bolsonaro e Willer Tomaz em Brasília",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/pf-faz-buscas-em-escritorios-de-flavio-bolsonaro-e-willer-tomaz-em-brasilia/",
+   "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Apesar de vista de Mendonça, ministros podem votar em julgamento até 8/1",
+   "titulo": "PF investiga elos entre Flávio Bolsonaro e Willer Tomaz em esquema de bets",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/22/fachin-diz-que-julgamento-de-decisoes-individuais-continua-apesar-de-pedido-de-vista-de-mendonca.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Flávio e advogado suspeito de lavagem com bets trocavam mensagens cifradas e autodestrutivas, diz PF",
+   "titulo": "Raquel Landim: Trabuco, Alckmin e Isnaldo, a trinca de um governo Lula centrista",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/flavio-e-advogado-suspeito-de-lavagem-com-bets-trocavam-mensagens-cifradas-e-autodestrutivas-diz-pf/",
+   "link": "https://www.estadao.com.br/politica/raquel-landim/trabuco-alckmin-e-isnaldo-a-trinca-de-um-governo-lula-centrista/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Os três livros que me ajudaram a sobreviver ao ano de 2026",
+   "titulo": "Lula dará as costas para o caso de sucesso em seu governo?",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/juliano-spyer/2026/12/os-tres-livros-que-me-ajudaram-a-sobreviver-a-2026.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/lula-dara-as-costas-para-o-sucesso.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -179,39 +107,39 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Estimulação elétrica recupera movimentos em 47 pessoas paralisadas",
-   "resumo": "Pesquisa relata que 47 pessoas com lesões completas recuperaram movimentos voluntários após estimulação elétrica da medula O post Estimulação elétrica recupera…",
-   "link": "https://olhardigital.com.br/2026/12/22/medicina-e-saude/estimulacao-eletrica-recupera-movimentos-em-47-pessoas-paralisadas/",
-   "data": "2026-12-22T14:44:44+00:00",
+   "titulo": "Carro voador da Embraer completa teste inédito no Brasil",
+   "resumo": "Protótipo da Eve realizou a transição completa para voo sustentado pelas asas e alcançou 157 km/h durante ensaio em São Paulo O post Carro voador da Embraer completa…",
+   "link": "https://olhardigital.com.br/2026/12/22/carros-e-tecnologia/carro-voador-da-embraer-completa-teste-inedito-no-brasil/",
+   "data": "2026-12-22T20:08:17+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Botafogo e Medina negociam rescisão",
-   "resumo": "Medina será o primeiro nome da barca do Botafogo, que decidiu não comprar os 50% dos direitos econômicos do jogador. O meia tem influência sobre o próprio futuro e…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/22/botafogo-e-medina-negociam-rescisao-e-meia-aguarda-para-definir-novo-clube.ghtml",
-   "data": "2026-12-22T15:31:57+00:00",
+   "titulo": "Supercopa do Brasil: Fla x Palmeiras em Brasília já tem data marcada",
+   "resumo": "Ingressos para a Supercopa do Brasil em Brasília abrem nesta quinta-feira (15/01) A Supercopa do Brasil será no dia 24 de janeiro no Estádio Mané Garrincha, em Brasília…",
+   "link": "https://ge.globo.com/futebol/supercopa-do-brasil/noticia/2026/12/22/supercopa-do-brasil-final-entre-flamengo-e-palmeiras-sera-em-brasilia-e-tem-data-definida.ghtml",
+   "data": "2026-12-22T16:39:59+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Homem que trocou socos com guarda municipal em São Gonçalo é levado à delegacia",
-   "resumo": "O homem que trocou socos com um guarda municipal em Alcântara, São Gonçalo, foi levado à delegacia na noite de segunda-feira (21), menos de 24 horas após a briga. O…",
-   "link": "https://www.osaogoncalo.com.br/sao-goncalo/181229/homem-que-trocou-socos-com-guarda-municipal-em-sao-goncalo-e-levado-a-delegacia",
-   "data": "2026-12-22T13:37:03-03:00",
+   "titulo": "Mulher é alvo de operação após enviar 12 ofícios falsos em nome da Polícia Civil",
+   "resumo": "Policiais civis da Delegacia de Repressão aos Crimes de Informática (DRCI) deflagraram, nesta terça-feira (22), a Operação Papel Fantasma, para cumprir quatro mandados…",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181208/mulher-e-alvo-de-operacao-apos-enviar-12-oficios-falsos-em-nome-da-policia-civil",
+   "data": "2026-12-22T08:39:10-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Arquivo de Lotofácil",
+   "titulo": "Niterói abre crédito adicional de R$ 4,87 milhões para limpeza, transporte e outros serviços",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RSVAwNG5qei1xRWFFcmhXRGppbTFKUnFRWkZDWWJDdDVrXzUydkVTUHRqSXdXdnhVcDEyRXJIZTZGQ0VkeHFOOTdzanR2bXBadkFsZUFmQTh0STRmZFY2TnlBbWRoUQ?oc=5",
-   "data": "2026-12-22T11:35:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSFhnY3ZFRzNHYm5rSllEQUtvLWRQX3BTZHdrMW1OcGFPOUo5N2NBeXJnRDN2eFg1cVhwVncwNWJwM0IzTDEzR2dzcXAyeHg2VVRyTEY1UDdvWERsUS1QMm5rRlpFc2N6MUJhQTRpTzlTWjZfN1VvaWpGRW82Y0M1cWhyQVlaYmxTS0hWU3RWRkw3NUNxYVk5T2FR?oc=5",
+   "data": "2026-12-22T21:32:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Operação do STF e PF investiga Flávio e Willer Tomaz; veja mais alvos",
+   "titulo": "Autorizada por Moraes, operação da PF investiga Flávio e Willer Tomaz; veja mais alvos",
    "resumo": "",
    "link": "https://jovempan.com.br/politica/operacao-do-stf-e-pf-investiga-flavio-e-willer-tomaz-veja-mais-alvos/",
    "data": null,
@@ -219,25 +147,25 @@
   },
   {
    "fonte": "g1",
-   "titulo": "'Não devemos ter medo de ouvir críticas', diz Fachin",
+   "titulo": "Operação mira advogado e escritório de Flávio Bolsonaro",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/22/nao-devemos-ter-medo-de-reconhecer-nossos-problemas-e-ouvir-criticas-diz-fachin.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Quem é Willer Tomaz, alvo da PF em operação sobre bets que cita Flávio Bolsonaro",
+   "titulo": "Bradesco: Trabuco oficializa saída do conselho de administração e Glüher assume cargo",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/quem-e-willer-tomaz-alvo-da-pf-em-operacao-sobre-bets-que-cita-flavio-bolsonaro-npr/",
+   "link": "https://www.estadao.com.br/economia/negocios/bradesco-trabuco-oficializa-saida-do-conselho-de-administracao-e-gluher-assume-cargo/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "A angústia de ficar presa no elevador: 'Fiquei em pânico'",
+   "titulo": "Nem sempre morar só significa isolamento, mas existem riscos",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/miriangoldenberg/2026/12/a-angustia-de-ficar-presa-no-elevador.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/a-liberdade-e-os-riscos-de-morar-sozinho.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -251,106 +179,178 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Bilhões da Meta podem financiar saúde mental de adolescentes nos EUA",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/bilhoes-da-meta-podem-financiar-saude-mental-de-adolescentes-nos-e/",
-   "data": null,
+   "titulo": "Efeitos do El Niño devem persistir mesmo após pico previsto para janeiro",
+   "resumo": "El Niño deve alcançar intensidade máxima em janeiro de 2027, mas a OMM prevê que seus efeitos climáticos persistam ao longo do ano O post Efeitos do El Niño devem…",
+   "link": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/efeitos-do-el-nino-devem-persistir-mesmo-apos-pico-previsto-para-janeiro/",
+   "data": "2026-12-22T18:57:45+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Cofres vazios, fascismo e boicote da torcida: as marcas da líder Lazio",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-italiano/noticia/2026/12/22/redencao-de-gattuso-boicote-da-torcida-e-bisneto-de-mussolini-a-curiosa-lideranca-da-lazio.ghtml",
-   "data": null,
+   "titulo": "Jefté decide ir ao CAS para reduzir suspensão por doping",
+   "resumo": "Jefté vai à Corte Arbitral do Esporte para recorrer da suspensão por testar positivo em exame antidoping. O lateral-esquerdo do Palmeiras foi punido por dois anos pelo…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/jefte-do-palmeiras-decide-ir-ao-cas-para-reduzir-suspensao-de-dois-anos-por-doping-entenda-o-caso.ghtml",
+   "data": "2026-12-22T18:44:01+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "São Gonçalo convoca beneficiários do Bolsa Família para acompanhamento de saúde",
-   "resumo": "Beneficiários de São Gonçalo que recebem Bolsa Família devem procurar uma unidade de saúde da família (USF) ou um dos polos sanitários mais próximos de sua residência…",
-   "link": "https://www.osaogoncalo.com.br/sao-goncalo/181228/sao-goncalo-convoca-beneficiarios-do-bolsa-familia-para-acompanhamento-de-saude",
-   "data": "2026-12-22T13:31:19-03:00",
+   "titulo": "Vasco encaminha empréstimo de Spinelli ao Mirassol",
+   "resumo": "O Vasco acertou com o Mirassol o empréstimo do atacante Claudio Spinelli. O argentino, de 29 anos, defenderá o clube paulista até o fim de 2027. A saída do jogador não…",
+   "link": "https://www.osaogoncalo.com.br/vasco/181236/vasco-encaminha-emprestimo-de-spinelli-ao-mirassol",
+   "data": "2026-12-22T18:52:10-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Cabo Frio mantém vacinação contra o HPV para jovens de 15 a 19 anos até o fim de dezembro",
+   "titulo": "Aluguel Universitário de Niterói tem 965 aprovados na primeira etapa do quarto edital",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wOERfMng0SXRQdzVjcVdJMG5heEhjaEkxQVNvcTRQcE1BMjl6bG5aRUxBQjNoTklqdVo2ZVYxWlltNm9tUWZwS0JSaFVvYzdGdGEzZHdQNVlpM2lVd1FXcHpRUnIyRG1aYzlHWHBHNm8wQ0U2dVVMaGdIX1U?oc=5",
-   "data": "2026-12-22T11:34:42+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaldxN240MXNUUlhaTV9WY3N6engtam1ONklheWxBbXVYSEh5ODIzSlB4cWtWWDBERGg3alZXNU4yQ0xuRlRONl9GY3BkY1dPZlg2aEsyTXA5eEl2dlh2Tms3SHlZNmxxZDhzM2h0bmV6WndMWHlXRG1HTTg0LUM0TzdOVk1BNDJMQnFVUmtB?oc=5",
+   "data": "2026-12-22T21:32:00+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Lula bate o martelo sobre Renan Filho e Jader Filho e garante três ministérios ao MDB",
+   "titulo": "Defesa de Willer Tomaz nega lavagem de dinheiro após operação da PF",
    "resumo": "",
-   "link": "https://jovempan.com.br/politica/lula-bate-o-martelo-sobre-renan-filho-e-jader-filho-e-garante-tres-ministerios-ao-mdb/",
+   "link": "https://jovempan.com.br/politica/defesa-de-willer-tomaz-nega-lavagem-de-dinheiro-apos-operacao-da-pf/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Zanin acompanha Gilmar e vota para restringir decisões individuais; Fux diverge",
+   "titulo": "Willer Tomaz é advogado e considerado maior apostador do Brasil",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/22/quem-e-willer-tomaz-advogado-alvo-operacao-pf.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Bolsonaros miram espaços no PL e buscam controle partidário após planos sem êxito na última década",
+   "titulo": "Marcos Pereira, presidente do Republicanos, recusa convite para ser ministro de Lula",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/bolsonaros-miram-espacos-no-pl-e-buscam-controle-partidario-apos-planos-sem-exito-na-ultima-decada/",
+   "link": "https://www.estadao.com.br/politica/marcos-pereira-presidente-do-republicanos-recusa-convite-para-ser-ministro-de-lula/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Por que famosos se expõem tanto nas redes sociais?",
+   "titulo": "Regular a IA pode tirar muito dinheiro de poucos poderosos",
    "resumo": "",
-   "link": "https://f5.folha.uol.com.br/colunistas/rosana-hermann/2026/12/da-briga-entre-richarlison-e-belle-ao-xixi-no-carro-por-que-famosos-se-expoem-tanto-nas-redes.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/joanna-moura/2026/12/cada-tempo-tem-o-apocalipse-que-merece.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "ChatGPT 'vira' Papai Noel e conversa em português; veja como conversar",
-   "resumo": "O ChatGPT voltou a oferecer a voz do Papai Noel para celebrar o Natal de 2026. Com o recurso, os usuários podem conversar com o Bom Velhinho em português, brincar de…",
-   "link": "https://www.techtudo.com.br/dicas-e-tutoriais/2026/12/chatgpt-vira-papai-noel-e-conversa-em-portugues-veja-como-conversar-edsoftwares.ghtml",
-   "data": "2026-12-22T16:10:13+00:00",
+   "titulo": "INSS de dezembro começa a pagar hoje (22); veja quem recebe antes do Natal",
+   "resumo": "Os pagamentos do Instituto Nacional do Seguro Social (INSS) referentes a dezembro de 2026 começam nesta terça-feira (22) e seguem até o dia 8 de janeiro de 2027. Segundo…",
+   "link": "https://www.techtudo.com.br/guia/2026/12/inss-de-dezembro-comeca-a-pagar-hoje-22-veja-quem-recebe-antes-do-natal-edsoftwares.ghtml",
+   "data": "2026-12-22T21:12:59+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Entenda por que a Roblox é alvo de uma ação nos Estados Unidos",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/entenda-por-que-a-roblox-e-alvo-de-uma-acao-nos-estados-unidos/",
-   "data": null,
+   "titulo": "China, Europa e Japão rejeitam plano dos EUA para chips de IA",
+   "resumo": "China ameaçou retaliar, enquanto União Europeia e Japão questionaram o projeto americano que restringe exportações de chips avançados O post China, Europa e Japão…",
+   "link": "https://olhardigital.com.br/2026/12/22/pro/china-europa-e-japao-rejeitam-plano-dos-eua-para-chips-de-ia/",
+   "data": "2026-12-22T18:16:30+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Homem que invadiu CT do Bayern vai à casa de Kimmich",
+   "titulo": "Reforço de R$ 3 milhões encanta Abel e vira nova aposta",
    "resumo": "",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/homem-que-invadiu-ct-do-bayern-para-falar-com-kimmich-foge-de-clinica-e-vai-a-casa-do-jogador.ghtml",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/22/joia-2027-reforco-de-r-3-milhoes-fabiano-encanta-abel-em-treinos-e-vira-nova-aposta-no-palmeiras.ghtml",
    "data": null,
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Danilo, do Botafogo, recebe proposta de R$ 121 milhões de clube russo",
-   "resumo": "O Botafogo recebeu uma proposta de 20 milhões de euros (cerca de R$ 121 milhões) do Dínamo Moscou, da Rússia, pelo volante Danilo. De acordo com informações divulgadas…",
-   "link": "https://www.osaogoncalo.com.br/botafogo/181227/danilo-do-botafogo-recebe-proposta-de-r-121-milhoes-de-clube-russo",
-   "data": "2026-12-22T13:26:40-03:00",
+   "titulo": "Presente não agradou? Entenda seus direitos sobre trocas e devoluções após as festas",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/geral/181235/presente-nao-agradou-entenda-seus-direitos-sobre-trocas-e-devolucoes-apos-as-festas",
+   "data": "2026-12-22T17:21:01-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Maricá lança bicicletas elétricas grátis nesta terça",
+   "titulo": "São João da Barra prevê homologar seleção de guarda-vidas nesta quarta-feira (23)",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRUV6dkw0eS12eHJlWUstTVI5MFBkUWtHNWRxbkhNSjcyeVpZY3B6ZEo1UmF1cWticUVaOXNEc3hSMFVjQ2xsclM5dk5tbjU2VlNwbjhBU0JFLS1WUDdwbXBhdXVTVm40eWtNX0JWSElEZUsxcUlDUXp5LVpmaTJxaG9wS09QYXdKYjNTRHl3?oc=5",
-   "data": "2026-12-22T11:11:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHFJQlVQc2FfMmxXU0RmTU9GcVJtNzgyRlNrVlJYQVFaN2RLMjRSSnJkNWhaU19naHk5TWUxWjRMU0Q2b3lBM0k3VDcza09aeTkzT1FpS1E3aE9JUkRnR0lTSkh5eDNGTGdoU1F2ektLNExRRkdlMGQyR08tRFFqZDdXVmk4R2djTzhoVmstTmM?oc=5",
+   "data": "2026-12-22T21:31:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Moraes autoriza visita de barbeiro a Bolsonaro às vésperas do Natal",
+   "resumo": "A defesa do ex-presidente solicitou os serviços de Charlinston Borges Fernandes para os dias 23 ou 24 de dezembro",
+   "link": "https://jovempan.com.br/colunistas/bruno-pinheiro/moraes-autoriza-visita-de-barbeiro-a-bolsonaro-as-vesperas-do-natal/",
+   "data": "2026-12-22T18:45:43+00:00",
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Dólar cai e fecha em R$ 5,65, com adiamento da reforma tributária; Ibovespa cai",
+   "resumo": "",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Fábio Alves: Trabuco assume Fazenda com confiança do mercado abalada e risco fiscal elevado",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/economia/fabio-alves/o-reverso-da-fortuna-trabuco-assume-fazenda-com-confianca-do-mercado-abalada-e-risco-fiscal-elevado/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Anabolizantes são bombas de produtividade ao trabalhador",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/bruno-gualano/2026/12/bombas-de-produtividade.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "10 filmes Disney+ que são excelentes e se destacaram em 2026",
+   "resumo": "Os filmes lançados no Disney+ ao longo de 2026 reunem produções que chamaram a atenção dos assinantes e conquistaram espaço entre os destaques do streaming. De grandes…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-disney-que-sao-excelentes-e-se-destacaram-em-2026-streaming.ghtml",
+   "data": "2026-12-22T21:00:00+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Filme de Zelda ganha primeiro trailer; veja elenco e estreia",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/22/games-e-consoles/filme-zelda-primeiro-trailer-elenco-data-estreia/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Vasco anuncia saída de CEO e chegada de novo diretor financeiro",
+   "resumo": "Cahê Mota explica entraves na negociação do Vasco com o Al-Hilal por Kaio César O Vasco anunciou, em comunicado divulgado na tarde desta terça-feira, mudanças no…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/vasco-anuncia-saida-de-ceo-e-chegada-de-novo-diretor-financeiro.ghtml",
+   "data": "2026-12-22T20:16:07+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "PRF prende homem procurado por tentativa de homicídio, em Niterói",
+   "resumo": "Na tarde desta segunda-feira (21), policiais rodoviários federais prenderam um homem procurado por tentativa de homicídio contra três pessoas de uma mesma família. A…",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181234/prf-prende-homem-procurado-por-tentativa-de-homicidio-em-niteroi",
+   "data": "2026-12-22T16:28:40-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Miracema convoca beneficiários do Bolsa Família para pesagem e avaliação de saúde",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalpIZ1pkT2Vqc1p5TUtLQ0paOFoyYTFqdXp3Wng4aHVQd1J5YjNOYnNfMTJ6a2RpdFY4MTZhV2QyVkVQZTA3RExxSWpVS2x4bTd5UW9JZUR0VjQzLUg2ZXpDZUU5am1UbzNEOE5WTW9vMkNVNDh6MllZS0ljazNzbkZmMWM?oc=5",
+   "data": "2026-12-22T21:31:00+00:00",
    "cor": "#1b3f8b"
   },
   {
@@ -363,66 +363,66 @@
   },
   {
    "fonte": "g1",
-   "titulo": "Tribunal condena membros da equipe médica de Maradona por homicídio",
-   "resumo": "Maradona: justiça da Argentina anuncia veredito de médicos do craque Um tribunal argentino condenou nesta terça-feira (22) membros da equipe médica do jogador de futebol…",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/22/tribunal-argentino-condena-membros-da-equipe-medica-de-diego-maradona-por-homicidio-diz-agencia.ghtml",
-   "data": "2026-12-22T15:29:31+00:00",
+   "titulo": "Suíça coloca 73 pessoas em quarentena por sarampo; França e Alemanha também registram exposição",
+   "resumo": "Mais de 70 pessoas são colocadas em quarentena na Suíça após casos de sarampo Adobe Stock Mais de 70 pessoas foram colocadas em quarentena nas proximidades de Basileia…",
+   "link": "https://g1.globo.com/saude/noticia/2026/12/22/suica-coloca-73-pessoas-em-quarentena-por-sarampo-franca-e-alemanha-tambem-registram-exposicao.ghtml",
+   "data": "2026-12-22T20:28:18+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Cardeal Sergio da Rocha. Dida Sampaio/Estadão",
+   "titulo": "O que liga Flávio Bolsonaro a Willer Tomaz? Entenda por que os dois estão na mira da PF",
    "resumo": "",
-   "link": "https://www.estadao.com.br/sao-paulo/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sp-apos-renuncia-de-dom-odilo-scherer-npr/",
+   "link": "https://www.estadao.com.br/politica/o-que-liga-flavio-bolsonaro-a-willer-tomaz-entenda-por-que-os-dois-estao-na-mira-da-pf-npr/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "PF cumpre buscas em operação contra Flávio Bolsonaro e Willer Tomaz sobre lavagem de dinheiro",
+   "titulo": "Trabuco levará a Lula nomes de George Santoro e Samuel Pessôa para equipe na Fazenda",
    "resumo": "",
-   "link": "https://c-level.folha.uol.com.br/negocios/2026/12/pf-faz-buscas-em-operacao-contra-flavio-bolsonaro-e-willer-tomaz.shtml",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Como economizar no streaming em 2027? Veja dicas para aproveitar",
-   "resumo": "Com a grande variedade de plataformas de streaming disponíveis atualmente, acompanhar tantos lançamentos de filmes e séries pode acabar pesando no bolso, especialmente…",
-   "link": "https://www.techtudo.com.br/noticias/2026/12/como-economizar-no-streaming-em-2027-veja-dicas-para-aproveitar-streaming.ghtml",
-   "data": "2026-12-22T15:53:39+00:00",
+   "titulo": "10 filmes da Apple TV muito bons que foram destaques em 2026",
+   "resumo": "Os melhores filmes da Apple TV em 2026 apostam em elencos estrelados e narrativas capazes de agradar a diferentes perfis de espectadores. E ao longo dos meses, o…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-da-apple-tv-muito-bons-que-foram-destaques-em-2026-streaming.ghtml",
+   "data": "2026-12-22T20:30:00+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Região Sul deve concentrar os maiores volumes de chuva no Brasil",
+   "titulo": "Entre avanços e tropeços: o que mudou na IA em 2026",
    "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/regiao-sul-deve-concentrar-os-maiores-volumes-de-chuva-no-brasil/",
+   "link": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/entre-avancos-e-tropecos-o-que-mudou-na-ia-em-2026/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Ida de Richarlison para clube turco vai gerar ganho para o Fluminense",
-   "resumo": "Os gols de Fluminense 2 x 1 Cruz Azul pela Copa Xerém 2026 A negociação envolvendo Richarlison, atualmente no Tottenham-ING, para o Trabzonspor-TUR, pode ter impacto…",
-   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/22/fluminense-recebera-parte-da-venda-de-richarlison-para-clube-turco-veja-valores.ghtml",
-   "data": "2026-12-22T15:32:30+00:00",
+   "titulo": "Vasco é o segundo time da Série A com menos lesões em 2026",
+   "resumo": "",
+   "link": "https://ge.globo.com/gato-mestre/noticia/2026/12/22/vasco-reduz-lesoes-e-e-o-segundo-time-da-serie-a-com-menos-baixas-medicas-em-2026-veja-balanco.ghtml",
+   "data": null,
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Veja a previsão do tempo para São Gonçalo e Niterói até o Natal",
-   "resumo": "Quem vai passar o feriado em São Gonçalo e Niterói deve ficar bastante atento ao forte calor que fará até a sexta-feira de Natal. Segundo dados do Climatempo, a previsão…",
-   "link": "https://www.osaogoncalo.com.br/geral/181226/veja-a-previsao-do-tempo-para-sao-goncalo-e-niteroi-ate-o-natal",
-   "data": "2026-12-22T13:10:19-03:00",
+   "titulo": "Câmeras de Niterói ajudam a prender casal com carro clonado no Méier",
+   "resumo": "O sistema de monitoramento da Prefeitura de Niterói ajudou a identificar um carro clonado que circulava pelo Rio de Janeiro. A partir das informações levantadas pelo…",
+   "link": "https://www.osaogoncalo.com.br/niteroi/181233/cameras-de-niteroi-ajudam-a-prender-casal-com-carro-clonado-no-meier",
+   "data": "2026-12-22T15:51:39-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Lotofácil 3861 hoje: horário do sorteio de 22/12",
+   "titulo": "Campos recebe inscrições de ambulantes para a Festa de Santo Amaro nos dias 29 e 30",
    "resumo": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41Y3ljeWF2Mlc0MlRNN21QMVVvcDlCd29lenI1R3NMaFJCUW80bWtpWlhHZkxmV2hEa00zWE5QVm9EdDlzUW56SGR0dUJNeURBWHdFamk3d1NpbzhBbVJ0Y2pyLW9wOGJMQnY5d3o0aw?oc=5",
-   "data": "2026-12-22T11:10:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdnJkM19Wenlpc3RGV0pubWR6WW4tUF9XTTJobVdJdXJlblJDeEc2blAtOExxRklkbHpNWDNOeGpWUHZaOFF4TmpKbXBaOWxLS1ZQQndaTF9GM3VLMEtDdjFXTEt1blRaaXlJMnJFRWp5akVJZVRsWmVRSWplQ1ZrWXFaQmJPRjJIN0hmZVd1clQ?oc=5",
+   "data": "2026-12-22T21:31:00+00:00",
    "cor": "#1b3f8b"
   },
   {
