@@ -1,27 +1,99 @@
 {
- "atualizado": "2026-12-23T02:11:16.715495+00:00",
+ "atualizado": "2026-12-23T09:03:09.353194+00:00",
  "itens": [
   {
    "fonte": "g1",
    "titulo": "Acordo abre caminho para Brasil e EUA discutirem crime organizado",
-   "resumo": "Brasil e Estados Unidos anunciam acordo para acabar com impasse diplomático Brasil e Estados Unidos anunciaram nesta terça-feira (22) um acordo para resolver um impasse…",
+   "resumo": "",
    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/brasil-e-eua-anunciam-acordo-para-resolver-impasse-diplomatico-em-torno-dos-embaixadores-dos-dois-paises.ghtml",
-   "data": "2026-12-23T00:19:00+00:00",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Trabuco escolhe Samuel Pessôa para a Secretaria de Política Econômica e Santoro para nº 2 da pasta",
+   "titulo": "Tensões globais impulsionam negócios em defesa e colocam nacionais na mira de investidores",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/trabuco-samuel-pessoa-secretaria-politica-economica-fazenda/",
-   "data": "2026-12-22T19:20:36+00:00",
+   "link": "https://www.estadao.com.br/economia/negocios/tensoes-globais-negocios-defesa-empresas-nacionais-mira-investidores/",
+   "data": "2026-12-23T08:30:00+00:00",
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Em seu quarto mandato, Lula assume personagem sem freios",
+   "titulo": "Trabuco escolhe equipe que não indica caminho na Fazenda",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/no-quarto-mandato-lula-assume-personagem-sem-freios.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/trabuco-escolhe-equipe-ecletica-com-ideias-divergentes-que-nao-indica-caminho-na-fazenda.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "12 animações excelentes que você pode ter deixado passar em 2026",
+   "resumo": "",
+   "link": "https://www.techtudo.com.br/listas/2026/12/12-animacoes-excelentes-que-voce-pode-ter-deixado-passar-em-2026-streaming.ghtml",
+   "data": null,
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Inédito! SpaceX captura os dois estágios do megafoguete Starship pela primeira vez na história",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/inedito-spacex-captura-os-dois-estagios-do-megafoguete-starship-pela-primeira-vez-na-historia/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Com a volta de Rodrigo Caio, Fla desenha nova comissão técnica",
+   "resumo": "Saídas no Flamengo? Luiza Sá e Cahê explicam postura do clube e renovação de Léo Pereira O Flamengo encaminhou o retorno de Rodrigo Caio para a comissão técnica…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/23/com-a-volta-de-rodrigo-caio-flamengo-desenha-nova-comissao-tecnica-para-descentralizar-poderes.ghtml",
+   "data": "2026-12-23T07:00:01+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Em defesa do Consumidor e da Família",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Arquivo de Loteca",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zSWFUS2llYnREUzJ1U0lmUUdaUzF5ekFrZzc0Z1V5NGVrcHA1SWlKOThyckVRMVB5MTNaRUQ1VzJqZ0NYQXRBWjYwUW9LU0I3WWQtQXE5M1FOazU4Z2FIMm5n?oc=5",
+   "data": "2026-12-22T23:32:59+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "EUA vão restabelecer visto de embaixadora brasileira após acordo com governo Lula",
+   "resumo": "Brasil se comprometeu a aprovar indicação de Donald Trump para a embaixada americana em Brasília",
+   "link": "https://jovempan.com.br/politica/eua-vao-restabelecer-visto-de-embaixadora-brasileira-apos-acordo-com-governo-lula/",
+   "data": "2026-12-22T23:35:01+00:00",
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Hollywood lamenta morte de Clint Eastwood: 'Vou sentir sua falta'",
+   "resumo": "",
+   "link": "https://g1.globo.com/pop-arte/noticia/2026/12/23/hollywood-lamenta-morte-de-clint-eastwood-aos-96-anos.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Godoy: Exército do Brasil assina compra de obuseiros de Israel quatro dias após posse do governo Eisenkot",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/marcelo-godoy/exercito-brasil-assina-compra-obuseiros-israel-depois-posse-eisenkot/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Trump está de olho nas eleições dos EUA e vai atacar Cuba",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/trump-vai-atacar-cuba.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -35,65 +107,65 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Inédito! SpaceX captura os dois estágios do megafoguete Starship pela primeira vez na história",
-   "resumo": "SpaceX faz história ao recuperar os dois estágios do Starship na torre de lançamento durante o 16º voo de teste do megafoguete O post Inédito! SpaceX captura os dois…",
-   "link": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/inedito-spacex-captura-os-dois-estagios-do-megafoguete-starship-pela-primeira-vez-na-historia/",
-   "data": "2026-12-22T19:49:56+00:00",
+   "titulo": "Carro voador da Embraer completa teste inédito no Brasil",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/22/carros-e-tecnologia/carro-voador-da-embraer-completa-teste-inedito-no-brasil/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Quem é o dono da bandeira do Galo que irritou esposa de Medina",
-   "resumo": "\"Papai tá chegando com o troféu\", confira a comemoração de Miguel Pupo em Trestles O episódio envolvendo Gabriel Medina e a bandeira do Atlético-MG repercutiu nas redes…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/22/bandeira-do-atletico-mg-que-irritou-esposa-de-medina-ja-foi-utilizada-em-outro-titulo-brasileiro-no-surfe.ghtml",
-   "data": "2026-12-22T21:41:03+00:00",
+   "titulo": "Gabigol entre Santos e Cruzeiro: veja como está a situação do atacante",
+   "resumo": "Artilheiro do Santos em 2024, Gabigol aguarda negociação do clube com o Cruzeiro O futuro de Gabigol pode ser definido somente em 2027. O jogador, que está emprestado ao…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/23/gabigol-entre-santos-e-cruzeiro-veja-como-esta-a-situacao-do-atacante.ghtml",
+   "data": "2026-12-23T07:00:01+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Em defesa do Consumidor e da Família",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
-   "data": null,
+   "titulo": "Ceia de Natal comunitária leva esperança e dignidade a pessoas em situação de vulnerabilidade",
+   "resumo": "O Natal está chegando e, nesta data especial, sempre reunimos a família, organizamos amigo oculto, celebramos o nascimento de Jesus e fazemos a ceia, todos juntos. No…",
+   "link": "https://www.osaogoncalo.com.br/geral/181239/ceia-de-natal-comunitaria-leva-esperanca-e-dignidade-a-pessoas-em-situacao-de-vulnerabilidade",
+   "data": "2026-12-22T19:09:17-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Aluguel Universitário de Niterói tem 965 aprovados na primeira etapa do quarto edital",
-   "resumo": "Niterói divulgou nesta terça-feira o resultado preliminar do quarto edital do Aluguel Universitário: dos 1.103 candidatos inscritos, 965 foram aprovados na primeira…",
-   "link": "https://ofluminense.com.br/niteroi-aluguel-universitario-965-aprovados-quarto-edital/",
-   "data": "2026-12-22T21:32:16+00:00",
+   "titulo": "Arquivo de Dupla Sena",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yN1hJcXRLWHQ0MDFIYU9YS1BpUjJXc0dQYjNmNU8yR0dtaVVoRUFZYWFiR1ZSdy0tQ0dMS0Z0RnFXb1hMYTlTWjl1cTVSNE14NVQwdGlYVFBJWjRVdmI1VEdoeEcwZjA?oc=5",
+   "data": "2026-12-22T23:32:26+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "EUA vão restabelecer visto de embaixadora brasileira após acordo com governo Lula",
-   "resumo": "Brasil se comprometeu a aprovar indicação de Donald Trump para a embaixada americana em Brasília",
-   "link": "https://jovempan.com.br/politica/eua-vao-restabelecer-visto-de-embaixadora-brasileira-apos-acordo-com-governo-lula/",
-   "data": "2026-12-22T23:35:01+00:00",
+   "titulo": "Moraes autoriza visita de barbeiro a Bolsonaro às vésperas do Natal",
+   "resumo": "",
+   "link": "https://jovempan.com.br/colunistas/bruno-pinheiro/moraes-autoriza-visita-de-barbeiro-a-bolsonaro-as-vesperas-do-natal/",
+   "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
+   "titulo": "'Um dos melhores diretores com quem trabalhei', diz Sônia Braga",
    "resumo": "",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
-   "data": "2026-12-22T22:20:09+00:00",
+   "link": "https://g1.globo.com/pop-arte/noticia/2026/12/23/um-dos-melhores-diretores-com-quem-trabalhei-diz-sonia-braga-sobre-clint-eastwood.ghtml",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Raquel Landim: Trabuco, Alckmin e Isnaldo, a trinca de um governo Lula centrista",
+   "titulo": "Os planos da maior indústria bélica do País para defender o Brasil com mísseis, foguetes e drones",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/raquel-landim/trabuco-alckmin-e-isnaldo-a-trinca-de-um-governo-lula-centrista/",
+   "link": "https://www.estadao.com.br/politica/marcelo-godoy/os-planos-da-maior-industria-belica-do-pais-para-defender-o-brasil-com-misseis-foguetes-e-drones/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Lula dará as costas para o caso de sucesso em seu governo?",
+   "titulo": "China volta a bater recorde na balança comercial",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/lula-dara-as-costas-para-o-sucesso.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/sergio-vale/2026/12/japanizacao-da-china.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -107,57 +179,57 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Carro voador da Embraer completa teste inédito no Brasil",
-   "resumo": "Protótipo da Eve realizou a transição completa para voo sustentado pelas asas e alcançou 157 km/h durante ensaio em São Paulo O post Carro voador da Embraer completa…",
-   "link": "https://olhardigital.com.br/2026/12/22/carros-e-tecnologia/carro-voador-da-embraer-completa-teste-inedito-no-brasil/",
-   "data": "2026-12-22T20:08:17+00:00",
+   "titulo": "Nvidia cria equipe para assumir comando em caso de emergência com Jensen Huang",
+   "resumo": "Nvidia cria equipe interina para assumir a liderança em caso de ausência de Jensen Huang e anuncia mudanças nos controles internos O post Nvidia cria equipe para assumir…",
+   "link": "https://olhardigital.com.br/2026/12/22/pro/nvidia-cria-equipe-para-assumir-comando-em-caso-de-emergencia-com-jensen-huang/",
+   "data": "2026-12-22T23:57:20+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Veja possível recorde mundial de brasileiro em onda gigante",
-   "resumo": "Initial plugin text O brasileiro Kalani Lattanzi, de 32 anos, pegou, no último domingo, o que pode ter sido a maior onda já surfada de todos os tempos. O feito aconteceu…",
-   "link": "https://ge.globo.com/surfe/noticia/2026/12/22/garrett-mcnamara-aponta-possivel-recorde-mundial-de-brasileiro-em-onda-gigante-de-nazare.ghtml",
-   "data": "2026-12-22T21:24:35+00:00",
+   "titulo": "Mozart, técnico do Mirassol, sofre acidente em rodovia do Paraná",
+   "resumo": "Técnico Mozart sofre acidente no Paraná O técnico Mozart, recentemente anunciado pelo Mirassol, sofreu um acidente automobilístico, nesta terça-feira, no Paraná. Ele não…",
+   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/22/mozart-tecnico-do-mirassol-sofre-acidente-de-carro-em-rodovia-do-parana.ghtml",
+   "data": "2026-12-22T22:38:28+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Guarda prende homem por arrombamento e furto no Boaçu, em São Gonçalo",
-   "resumo": "A Guarda Municipal de São Gonçalo prendeu um homem de 30 anos após arrombamento e furto de produtos de uma loja no Boaçu na madrugada desta terça-feira (22). Ele foi…",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181222/guarda-prende-homem-por-arrombamento-e-furto-no-boacu-em-sao-goncalo",
-   "data": "2026-12-22T12:26:02-03:00",
+   "titulo": "Líder do tráfico na Grota, em Niterói, é preso após pagar hacker para apagar mandado",
+   "resumo": "Uma investigação da Polícia Civil identificou uma fraude no sistema nacional de mandados de prisão que beneficiou Bruno Pereira Antunes, conhecido como Do Jaca, apontado…",
+   "link": "https://www.osaogoncalo.com.br/niteroi/181238/lider-do-trafico-na-grota-em-niteroi-e-preso-apos-pagar-hacker-para-apagar-mandado",
+   "data": "2026-12-22T19:01:27-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Casas de Papai Noel de Niterói encerram visitas nesta quarta-feira, 23",
-   "resumo": "As casas do Papai Noel do Natal Estrelado de Niterói encerram as visitas nesta quarta-feira, 23 de dezembro. A decoração natalina instalada em mais de 80 pontos…",
-   "link": "https://ofluminense.com.br/niteroi-casas-papai-noel-ultimas-visitas-23-dezembro/",
-   "data": "2026-12-22T21:32:17+00:00",
+   "titulo": "Arquivo de Dia de Sorte",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YZl9xNGVwSzFCc05RQWlVSFo2Q0VXUHZ0eml5U0UyOFlNYkZPVWtzZDV4UUZXdEE1OGpOTWRtUHlzcEpUVHgwRkdzbUhsRDJHM3lxd2hjZGJ6Q2xFNnhlaVBJLUlXa0s5Q1E?oc=5",
+   "data": "2026-12-22T23:31:45+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Moraes autoriza visita de barbeiro a Bolsonaro às vésperas do Natal",
+   "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
    "resumo": "",
-   "link": "https://jovempan.com.br/colunistas/bruno-pinheiro/moraes-autoriza-visita-de-barbeiro-a-bolsonaro-as-vesperas-do-natal/",
+   "link": "https://jovempan.com.br/politica/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Com calor recorde, Grande SP tem alagamentos e falta de luz em 480 mil imóveis",
+   "titulo": "Trump publica vídeo de Clint Eastwood após morte do ator aos 96 anos",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/cidade-de-sp-recorde-calor-estado-de-atencao-alagamentos.ghtml",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-publica-video-de-clint-eastwood-apos-morte-do-ator-aos-96-anos.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Bradesco: Trabuco oficializa saída do conselho de administração e Glüher assume cargo",
+   "titulo": "Ex-TCU assume presidência do conselho da Avibras, empresa bélica dos irmãos Batista",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/negocios/bradesco-trabuco-oficializa-saida-do-conselho-de-administracao-e-gluher-assume-cargo/",
+   "link": "https://www.estadao.com.br/economia/negocios/bruno-dantas-assume-presidencia-de-conselho-da-avibras-a-empresa-belica-dos-irmaos-batista/",
    "data": null,
    "cor": "#1d3f6e"
   },
@@ -179,78 +251,6 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Nvidia cria equipe para assumir comando em caso de emergência com Jensen Huang",
-   "resumo": "Nvidia cria equipe interina para assumir a liderança em caso de ausência de Jensen Huang e anuncia mudanças nos controles internos O post Nvidia cria equipe para assumir…",
-   "link": "https://olhardigital.com.br/2026/12/22/pro/nvidia-cria-equipe-para-assumir-comando-em-caso-de-emergencia-com-jensen-huang/",
-   "data": "2026-12-22T23:57:20+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Resumo do Central: São Paulo quer Barletta, prioridades de Seedorf no Corinthians e Bahia busca ex-rival",
-   "resumo": "Central do Mercado: Ana Canhedo traz detalhes da renovação de Neymar com o Santos A chegada do técnico Rafael Guanaes \"acordou\" o São Paulo na busca por reforços. O…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/22/resumo-do-central-sao-paulo-quer-barletta-prioridades-de-seedorf-no-corinthians-e-bahia-busca-ex-rival.ghtml",
-   "data": "2026-12-22T23:04:14+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Ceia de Natal comunitária leva esperança e dignidade a pessoas em situação de vulnerabilidade",
-   "resumo": "O Natal está chegando e, nesta data especial, sempre reunimos a família, organizamos amigo oculto, celebramos o nascimento de Jesus e fazemos a ceia, todos juntos. No…",
-   "link": "https://www.osaogoncalo.com.br/geral/181239/ceia-de-natal-comunitaria-leva-esperanca-e-dignidade-a-pessoas-em-situacao-de-vulnerabilidade",
-   "data": "2026-12-22T19:09:17-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Rio das Ostras divulga resultado final para 1.364 vagas em creches municipais",
-   "resumo": "Rio das Ostras publicou a classificação definitiva do processo seletivo das creches municipais para 2027. São 1.364 vagas, e os responsáveis pelas crianças aprovadas…",
-   "link": "https://ofluminense.com.br/rio-das-ostras-resultado-final-creches-2027-matriculas/",
-   "data": "2026-12-22T21:30:09+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "André Mendonça suspende julgamento de decisões monocráticas",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/andre-mendonca-suspende-julgamento-de-decisoes-monocraticas/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Rio entra no nível 4 de calor e pode atingir 40°C no Natal",
-   "resumo": "",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/rio-sistema-alerta-rio-calor.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Marcos Pereira, presidente do Republicanos, recusa convite para ser ministro de Lula",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/marcos-pereira-presidente-do-republicanos-recusa-convite-para-ser-ministro-de-lula/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Abandone metas de Ano-Novo e faça Plano de Contentamento",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/socorro-acioli/2026/12/abandone-as-metas-para-o-ano-novo-e-faca-um-plano-de-contentamento.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "INSS de dezembro começa a pagar hoje (22); veja quem recebe antes do Natal",
-   "resumo": "Os pagamentos do Instituto Nacional do Seguro Social (INSS) referentes a dezembro de 2026 começam nesta terça-feira (22) e seguem até o dia 8 de janeiro de 2027. Segundo…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/inss-de-dezembro-comeca-a-pagar-hoje-22-veja-quem-recebe-antes-do-natal-edsoftwares.ghtml",
-   "data": "2026-12-22T21:12:59+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
    "titulo": "Problema em sistema de resfriamento da ISS mobiliza equipes da NASA",
    "resumo": "NASA investiga falha em um dos circuitos de resfriamento da ISS. Astronautas estão seguros e uma caminhada espacial é avaliada O post Problema em sistema de resfriamento…",
    "link": "https://olhardigital.com.br/2026/12/22/ciencia-e-espaco/problema-em-sistema-de-resfriamento-da-iss-mobiliza-equipes-da-nasa/",
@@ -259,82 +259,10 @@
   },
   {
    "fonte": "ge",
-   "titulo": "Vini Jr revela seu maior sonho",
-   "resumo": "Vini Jr. é tietado por rivais em jogo do Real; Endrick pede pra sair Cria do Ninho do Urubu, o atacante Vini Jr se declarou para o Flamengo e afirmou que seu maior sonho…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/22/vini-jr-revela-como-quer-ser-lembrado-e-admite-meu-maior-sonho-e-poder-voltar-para-o-flamengo.ghtml",
-   "data": "2026-12-22T20:01:03+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Líder do tráfico na Grota, em Niterói, é preso após pagar hacker para apagar mandado",
-   "resumo": "Uma investigação da Polícia Civil identificou uma fraude no sistema nacional de mandados de prisão que beneficiou Bruno Pereira Antunes, conhecido como Do Jaca, apontado…",
-   "link": "https://www.osaogoncalo.com.br/niteroi/181238/lider-do-trafico-na-grota-em-niteroi-e-preso-apos-pagar-hacker-para-apagar-mandado",
-   "data": "2026-12-22T19:01:27-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Rio tem quase 20 mil trabalhadores com abono salarial ainda sem saque em 2026",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/rio-abono-salarial-2026-19965-pagamentos-pendentes/",
-   "data": null,
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Nunes: 'Escala 5×2 aumenta em R$ 1 bilhão o custo do transporte público em SP'",
-   "resumo": "Prefeito afirma que ainda não há definição sobre o reajuste da tarifa de ônibus em 2027; decisão dependerá de estudos",
-   "link": "https://jovempan.com.br/brasil/nunes-escala-5x2-aumenta-em-r-1-bilhao-o-custo-do-transporte-publico-em-sp/",
-   "data": "2026-12-22T22:40:21+00:00",
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Região metropolitana do RJ registra chuva forte e granizo",
-   "resumo": "",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/regiao-metropolitana-do-rj-registra-chuva-forte.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Fábio Alves: Trabuco assume Fazenda com confiança do mercado abalada e risco fiscal elevado",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/economia/fabio-alves/o-reverso-da-fortuna-trabuco-assume-fazenda-com-confianca-do-mercado-abalada-e-risco-fiscal-elevado/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Nem sempre morar só significa isolamento, mas existem riscos",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/a-liberdade-e-os-riscos-de-morar-sozinho.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "10 filmes Disney+ que são excelentes e se destacaram em 2026",
-   "resumo": "Os filmes lançados no Disney+ ao longo de 2026 reunem produções que chamaram a atenção dos assinantes e conquistaram espaço entre os destaques do streaming. De grandes…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-disney-que-sao-excelentes-e-se-destacaram-em-2026-streaming.ghtml",
-   "data": "2026-12-22T21:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Apple corrige falha grave no iPhone que pode ter sido explorada em ataques",
-   "resumo": "A Apple liberou atualizações de segurança nesta segunda-feira (21) para corrigir três vulnerabilidades que afetam iPhones, iPads, Macs e outros dispositivos da marca…",
-   "link": "https://olhardigital.com.br/2026/12/22/seguranca/apple-corrige-falha-grave-no-iphone-que-pode-ter-sido-explorada-em-ataques/",
-   "data": "2026-12-23T00:50:25+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Barça de Raphinha e Gabriel Jesus ameaça recorde de 95 anos",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/22/maquina-de-gols-de-flick-ameaca-recorde-de-quase-100-anos-com-raphinha-e-gabriel-jesus.ghtml",
-   "data": null,
+   "titulo": "Palmeiras descarta vender Vitor Roque e quer recuperar atacante",
+   "resumo": "Palmeiras descarta negociar Vitor Roque e quer recuperar atacante em 2027 Vitor Roque enfrentou uma temporada marcada por lesões e queda de rendimento. Tanto que ele…",
+   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/23/palmeiras-descarta-vender-vitor-roque-e-quer-recuperar-atacante.ghtml",
+   "data": "2026-12-23T07:00:01+00:00",
    "cor": "#06aa48"
   },
   {
@@ -347,66 +275,66 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Niterói entra em nível 2 de calor; temperaturas podem chegar a 40°C",
+   "titulo": "Arquivo de Lotomania",
    "resumo": "",
-   "link": "https://ofluminense.com.br/niteroi-nivel-2-calor-40-graus-dezembro-2026/",
-   "data": null,
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84c1k3Z1JGWWR4U3lGcEVTc2hBU29LWUZRM1k1MXIwTWUtN1pwS2JBb0U0V0JrOUtVM2R2OEgwNlM1Q0kxWG5Fcjlid0d2SXVmWnlBc3o4Zm55LVpCRkNzWHY3UVhhZw?oc=5",
+   "data": "2026-12-22T23:31:40+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Vice-presidente da Argentina é convidada para posse de Lula, diz porta-voz",
-   "resumo": "",
-   "link": "https://jovempan.com.br/mundo/vice-presidente-da-argentina-e-convidada-para-posse-de-lula-diz-porta-voz/",
-   "data": null,
+   "titulo": "Nunes: 'Escala 5×2 aumenta em R$ 1 bilhão o custo do transporte público em SP'",
+   "resumo": "Prefeito afirma que ainda não há definição sobre o reajuste da tarifa de ônibus em 2027; decisão dependerá de estudos",
+   "link": "https://jovempan.com.br/brasil/nunes-escala-5x2-aumenta-em-r-1-bilhao-o-custo-do-transporte-publico-em-sp/",
+   "data": "2026-12-22T22:40:21+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Falha de energia afeta operação na Linha 8-Diamante em São Paulo",
+   "titulo": "Entre desafios ambientais, Lula é pressionado a reconduzir Marina Silva",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/falha-de-energia-afeta-operacao-na-linha-8-diamante-nesta-terca-feira-passageiros-relatam-espera-de-45-minutos.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/23/entre-avancos-nos-numeros-e-desafios-ambientais-lula-e-pressionado-a-reconduzir-marina-silva-ao-ministerio.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "A viatura autopropulsada obuseiro Atmos 2000, fabricada pela israelense Elbit Systems: contrato com o Exército foi assinado no dia 14, em Brasília. Foto: Elbit Systems/Divulgação",
+   "titulo": "Como a Avibras vai entrar no contrato milionário do Exército com israelenses após venda para Joesley",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/marcelo-godoy/exercito-brasil-assina-compra-obuseiros-israel-depois-posse-eisenkot/",
+   "link": "https://www.estadao.com.br/politica/marcelo-godoy/como-a-avibras-vai-entrar-no-contrato-milionario-do-exercito-com-israelenses-apos-venda-para-joesley/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Trabuco levará a Lula nomes de George Santoro e Samuel Pessôa para equipe na Fazenda",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml",
-   "data": null,
+   "titulo": "A democracia que não se protege deixa de sê-lo",
+   "resumo": "Há cem anos, o meu país, Portugal , passava o primeiro Natal em ditadura . Depois desse veio outro, e outro, e outro ainda, numa longa sequência que durou praticamente…",
+   "link": "https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/a-democracia-que-nao-se-protege-deixa-de-se-lo.shtml",
+   "data": "2026-12-22T23:00:00-03:00",
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "10 filmes da Apple TV muito bons que foram destaques em 2026",
-   "resumo": "Os melhores filmes da Apple TV em 2026 apostam em elencos estrelados e narrativas capazes de agradar a diferentes perfis de espectadores. E ao longo dos meses, o…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-da-apple-tv-muito-bons-que-foram-destaques-em-2026-streaming.ghtml",
-   "data": "2026-12-22T20:30:00+00:00",
+   "titulo": "5 geladeiras que são caras, mas valem cada centavo",
+   "resumo": "",
+   "link": "https://www.techtudo.com.br/listas/2026/12/geladeiras-que-sao-caras-mas-valem-cada-centavo-edqualcomprarlb.ghtml",
+   "data": null,
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "China, Europa e Japão rejeitam plano dos EUA para chips de IA",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/22/pro/china-europa-e-japao-rejeitam-plano-dos-eua-para-chips-de-ia/",
-   "data": null,
+   "titulo": "Apple corrige falha grave no iPhone que pode ter sido explorada em ataques",
+   "resumo": "A Apple liberou atualizações de segurança nesta segunda-feira (21) para corrigir três vulnerabilidades que afetam iPhones, iPads, Macs e outros dispositivos da marca…",
+   "link": "https://olhardigital.com.br/2026/12/22/seguranca/apple-corrige-falha-grave-no-iphone-que-pode-ter-sido-explorada-em-ataques/",
+   "data": "2026-12-23T00:50:25+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "São Paulo anuncia vaga para CEO no LinkedIn; veja requisitos",
-   "resumo": "Voz do Setorista: São Paulo agenda reunião com Lucas para discutir renovação A Page Executive, empresa de recrutamento de profissionais de liderança contratada pelo São…",
-   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/22/sao-paulo-anuncia-vaga-para-ceo-no-linkedin-veja-requisitos.ghtml",
-   "data": "2026-12-22T19:19:08+00:00",
+   "titulo": "Quem é o dono da bandeira do Galo que irritou esposa de Medina",
+   "resumo": "\"Papai tá chegando com o troféu\", confira a comemoração de Miguel Pupo em Trestles O episódio envolvendo Gabriel Medina e a bandeira do Atlético-MG repercutiu nas redes…",
+   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/22/bandeira-do-atletico-mg-que-irritou-esposa-de-medina-ja-foi-utilizada-em-outro-titulo-brasileiro-no-surfe.ghtml",
+   "data": "2026-12-22T21:41:03+00:00",
    "cor": "#06aa48"
   },
   {
@@ -419,10 +347,74 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "VLT terá Linha 3 funcionando 24 horas na virada do ano no Rio",
+   "titulo": "Quina 7181: resultado e rateio de 08/12",
    "resumo": "",
-   "link": "https://ofluminense.com.br/vlt-carioca-linha-3-reveillon-2027-natal/",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhTDVtZjhsT29NSzZJVEIxMUxkR29XM1drNG5zcHoxeTdXUkR5WDBxYzVrb0xUcTZYcV9CRDBmRVpiTEQ4QVFjUC1UZUJhSGdRUTVvekw1bGllYUdkQ1RJWDBPQVo5S1NKdXp1cmRxclRCUTA3RXUw?oc=5",
+   "data": "2026-12-22T23:30:53+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Vice-presidente da Argentina é convidada para posse de Lula, diz porta-voz",
+   "resumo": "",
+   "link": "https://jovempan.com.br/mundo/vice-presidente-da-argentina-e-convidada-para-posse-de-lula-diz-porta-voz/",
    "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "REPRISE: A crise do modelo econômico e a inteligência artificial",
+   "resumo": "",
+   "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/23/reprise-a-crise-do-modelo-economico-e-a-inteligencia-artificial-o-assunto-1872.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Segundo estudos, presentes que não custam dinheiro, podem fazer a diferença na aprendizagem, no bem-estar emocional e na relação com a família. Foto: Reprodução",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/educacao/renata-cafardo/seis-presentes-de-natal-para-o-seu-filho-que-nao-cabem-numa-caixa/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Sob Lula 3, Bolsa brasileira tem menor número de aberturas de capital desde o início do Plano Real",
+   "resumo": "A Bolsa de valores brasileira encerra o terceiro mandato do presidente Luiz Inácio Lula da Silva (PT) com apenas uma nova empresa abrindo capital por meio de IPO (oferta…",
+   "link": "https://c-level.folha.uol.com.br/financas/2026/12/sob-lula-3-bolsa-brasileira-tem-menor-numero-de-aberturas-de-capital-desde-o-inicio-do-plano-real.shtml",
+   "data": "2026-12-23T04:00:00-03:00",
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Videogame portátil: 7 opções para comprar neste Natal",
+   "resumo": "Um videogame portátil é uma ótima opção de presente de Natal para quem gosta de jogar em qualquer lugar, seja durante viagens, deslocamentos ou momentos de descanso…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/videogame-portatil-7-opcoes-para-comprar-neste-natal-edqualcomprarjg.ghtml",
+   "data": "2026-12-23T09:00:01+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "China, Europa e Japão rejeitam plano dos EUA para chips de IA",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/22/pro/china-europa-e-japao-rejeitam-plano-dos-eua-para-chips-de-ia/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Veja possível recorde mundial de brasileiro em onda gigante",
+   "resumo": "Initial plugin text O brasileiro Kalani Lattanzi, de 32 anos, pegou, no último domingo, o que pode ter sido a maior onda já surfada de todos os tempos. O feito aconteceu…",
+   "link": "https://ge.globo.com/surfe/noticia/2026/12/22/garrett-mcnamara-aponta-possivel-recorde-mundial-de-brasileiro-em-onda-gigante-de-nazare.ghtml",
+   "data": "2026-12-22T21:24:35+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Quina 7179: resultado e rateio de 06/12",
+   "resumo": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jdzZKLTBfUWdySUUwUzRjV3hMM1lhcERnM1BibXpsVGR5aGNNS0JRcFlGVXBsU1hONmQyMHdJS19IYlhOYy1GUTZIajBKSTJGdGFlWTlIbmpwaU01V01WOElKSkkxQ19jOW1qQ1U2ZlhxRHpCWTRr?oc=5",
+   "data": "2026-12-22T23:30:48+00:00",
    "cor": "#1b3f8b"
   },
   {
