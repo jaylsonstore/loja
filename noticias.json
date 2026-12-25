@@ -1,20 +1,20 @@
 {
- "atualizado": "2026-12-25T01:44:09.839742+00:00",
+ "atualizado": "2026-12-25T08:54:33.201785+00:00",
  "itens": [
   {
    "fonte": "g1",
    "titulo": "Sensores e drones monitoram riscos de enchentes e deslizamentos no Rio Grande do Sul",
-   "resumo": "Pesquisadores do RS desenvolvem tecnologias para antecipar situações climáticas de risco Pesquisadores do Rio Grande do Sul desenvolveram novas tecnologias para…",
+   "resumo": "",
    "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/sensores-e-drones-monitoram-riscos-de-enchentes-e-deslizamentos-no-rs.ghtml",
-   "data": "2026-12-25T00:06:24+00:00",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Envolvido com Vorcaro, Gonet pede saída de Mendonça da relatoria do caso Master",
+   "titulo": "O segredo dos CEOs: 7 executivos dão dicas de como criar boas relações que abrem portas no trabalho",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/gonet-ve-risco-de-anulacao-das-investigacoes-cita-lava-jato-e-pede-saida-de-mendonca-do-caso-master/",
-   "data": null,
+   "link": "https://www.estadao.com.br/economia/segredo-ceos-dicas-boas-relacoes-abrem-portas-trabalho/",
+   "data": "2026-12-25T08:30:00+00:00",
    "cor": "#1d3f6e"
   },
   {
@@ -35,18 +35,18 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Trump vai sancionar lei que restringe exportação de chips de IA para China",
-   "resumo": "Trump promete sancionar lei que amplia controles sobre chips de IA exportados à China, que ameaça retaliar contra os EUA O post Trump vai sancionar lei que restringe…",
-   "link": "https://olhardigital.com.br/2026/12/24/pro/trump-vai-sancionar-lei-que-restringe-exportacao-de-chips-de-ia-para-china/",
-   "data": "2026-12-24T19:32:19+00:00",
+   "titulo": "IA identifica teste nuclear da China em foto de 1968 da missão Apollo 8",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/ia-identifica-teste-nuclear-da-china-em-foto-de-1968-da-missao-apollo-8/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Richarlison, Danilo e joia do Ceará agitam mercado; veja resumo",
-   "resumo": "Central do Mercado: Inter anuncia mudança no departamento de futebol feminino Mesmo às vésperas do Natal, a janela de transferências continuou agitada. No Brasil e no…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/24/resumo-da-central-richarlison-na-turquia-botafogo-com-propostas-por-danilo-e-gremio-tira-joia-do-ceara.ghtml",
-   "data": "2026-12-24T21:03:13+00:00",
+   "titulo": "Cedric Doumbe aplica nocaute brutal em Jake Paul; assista",
+   "resumo": "",
+   "link": "https://ge.globo.com/combate/noticia/2026/12/24/cedric-doumbe-aplica-nocaute-brutal-em-jake-paul-no-sexto-round-assista.ghtml",
+   "data": null,
    "cor": "#06aa48"
   },
   {
@@ -75,161 +75,17 @@
   },
   {
    "fonte": "g1",
-   "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções e cita 'custo de vida ainda alto'",
-   "resumo": "O presidente Luiz Inácio Lula da Silva disse, em pronunciamento de Natal transmitido em rede nacional de rádio e televisão, que o governo vai enfrentar em 2027 as…",
+   "titulo": "Lula fala em enfrentar facções e cita 'custo de vida ainda alto'",
+   "resumo": "",
    "link": "https://g1.globo.com/politica/noticia/2026/12/24/em-pronunciamento-de-natal-lula-fala-em-enfrentar-faccoes-fila-de-espera-do-sus-e-custo-de-vida-ainda-alto.ghtml",
-   "data": "2026-12-24T23:30:56+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Gonet contraria DF em disputa por R$ 12,2 bi do BRB e se opõe a liberar fortuna do pai de Vorcaro",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/gonet-contraria-df-em-disputa-por-r-122-bi-do-brb-e-e-contra-liberar-fortuna-do-pai-de-vorcaro/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Lula exercita espírito natalino ao aceitar indicação para pasta",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/opiniao/2026/12/lula-um-bom-velhinho-para-o-centrao.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "O Espetáculo Vai Começar: veja datas dos novos episódios do dorama na Netflix",
-   "resumo": "",
-   "link": "https://www.techtudo.com.br/noticias/2026/12/o-espetaculo-vai-comecar-veja-datas-dos-novos-episodios-do-dorama-na-netflix-streaming.ghtml",
-   "data": null,
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "IA identifica teste nuclear da China em foto de 1968 da missão Apollo 8",
-   "resumo": "Pesquisador usou o modelo de IA Opus 5.6, da Anthropic, para identificar um teste nuclear chinês em fotografias feitas pela missão Apollo 8 em 1968 O post IA identifica…",
-   "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/ia-identifica-teste-nuclear-da-china-em-foto-de-1968-da-missao-apollo-8/",
-   "data": "2026-12-24T16:26:20+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Valores complicam renovação de Amuzu com o Grêmio",
-   "resumo": "Central do Mercado: Grêmio e Amuzu ficam longe de renovação A renovação do Grêmio com Amuzu ganhou mais um capítulo. O clube gaúcho entendeu que a pedida salarial do…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/valores-complicam-renovacao-de-amuzu-com-o-gremio-saiba-mais.ghtml",
-   "data": "2026-12-24T21:45:55+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Equipe de transição de Douglas Ruas e Defesa Civil alinham ações contra calor extremo no RJ",
-   "resumo": "Diante das altas temperaturas que atingem o Estado do Rio de Janeiro, a equipe de transição do governador eleito Douglas Ruas trabalha em conjunto com a Defesa Civil…",
-   "link": "https://www.osaogoncalo.com.br/geral/181282/equipe-de-transicao-de-douglas-ruas-e-defesa-civil-alinham-acoes-contra-calor-extremo-no-rj",
-   "data": "2026-12-24T18:41:31-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Atlético-MG anuncia Felipe Rabelo para comandar saúde e performance",
-   "resumo": "O Atlético-MG anunciou nesta quinta-feira (24) a chegada de Felipe Rabelo para a gestão executiva de saúde e performance. O profissional terá a missão de articular os…",
-   "link": "https://ofluminense.com.br/atletico-mg-felipe-rabelo-saude-performance-dezembro-2026/",
-   "data": "2026-12-24T23:02:18+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Tarifaço, 6×1, isenção do IR: Lula fez 17 pronunciamentos em rede nacional durante o 3º mandato",
-   "resumo": "Presidente usou espaço na TV para anunciar medidas econômicas, defender a soberania nacional e apresentar promessas para os próximos quatro anos",
-   "link": "https://jovempan.com.br/politica/tarifaco-6x1-isencao-do-ir-relembro-os-17-pronunciamentos-de-lula-em-rede-nacional-durante-o-3o-mandato/",
-   "data": "2026-12-24T23:26:57+00:00",
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "PGR pede que Fachin reassuma caso Master ou faça novo sorteio para tirar Mendonça da relatoria",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Pedido de Gonet para Mendonça deixar caso Master é inédito; entenda os próximos passos",
+   "titulo": "A inteligência artificial está afetando o mercado de trabalho? Mais evidências apontam que sim",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pedido-de-gonet-para-mendonca-deixar-caso-master-e-inedito-entenda-os-proximos-passos/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Um realismo esperançoso ou esperança realista para o Natal",
-   "resumo": "A melhor notícia que 2027 pode nos dar na economia é que a dureza do ano será breve e que poderemos esperar um 2028 melhor, quem sabe até bom. Não é coisa que se goste…",
-   "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/um-realismo-esperancoso-ou-esperanca-realista-para-o-natal-e-2027.shtml",
-   "data": "2026-12-24T17:00:00-03:00",
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "8 RPGs onde você começa como um zé-ninguém e vira uma lenda",
-   "resumo": "",
-   "link": "https://www.techtudo.com.br/listas/2026/12/8-rpgs-onde-voce-comeca-como-um-ze-ninguem-e-vira-uma-lenda-edjogos.ghtml",
-   "data": null,
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Robô explorador da NASA bate recorde de permanência em Marte",
-   "resumo": "O rover Curiosity bate recorde em Marte e segue investigando sinais de água e condições favoráveis à vida no planeta O post Robô explorador da NASA bate recorde de…",
-   "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/robo-explorador-da-nasa-bate-recorde-de-permanencia-em-marte/",
-   "data": "2026-12-24T18:32:38+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Grêmio acerta a contratação de ex-Galaxy",
-   "resumo": "Grêmio negocia contratação de João Klauss, do Los Angeles Galaxy O Grêmio acertou a contratação de João Klauss. O centroavante de 29 anos chega do Los Angeles Galaxy…",
-   "link": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/24/gremio-acerta-a-contratacao-de-centroavante-joao-klauss.ghtml",
-   "data": "2026-12-24T21:56:08+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Defesa Civil de Niterói emite alerta máximo de calor",
-   "resumo": "Em plena véspera de Natal (24), a Defesa Civil de Niterói informou que a cidade entrou em Nível 4 de calor e vive no seu maior índice devido à temperatura do ar elevada…",
-   "link": "https://www.osaogoncalo.com.br/niteroi/181276/defesa-civil-de-niteroi-emite-alerta-maximo-de-calor",
-   "data": "2026-12-24T15:12:53-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "ONU pede US$ 60,1 milhões para socorrer famílias em Carrefour, no Haiti",
-   "resumo": "A ONU e parceiros humanitários lançaram um plano emergencial de US$ 60,1 milhões para atender 184 mil pessoas afetadas pela violência em Carrefour, nos arredores da…",
-   "link": "https://ofluminense.com.br/onu-haiti-carrefour-ajuda-humanitaria-60-milhoes-dezembro-2026/",
-   "data": "2026-12-24T21:06:52+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Lula oficializa salário mínimo de R$ 1.743 para 2027; veja o que muda",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/lula-oficializa-salario-minimo-de-r-1-743-para-2027-veja-o-que-muda/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Rio registra máxima de 39,4ºC; sensação térmica chega a 44ºC",
-   "resumo": "",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/rio-registra-maxima-de-394oc-na-vespera-de-natal.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Servidores pedem apuração sobre contas de plano de saúde que aportou em Master, Digimais e Fictor",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/economia/negocios/servidores-pedem-apuracao-sobre-contas-de-plano-de-saude-que-aportou-em-master-digimais-e-fictor/",
+   "link": "https://www.estadao.com.br/economia/inteligencia-artificial-mercado-de-trabalho-evidencias/",
    "data": null,
    "cor": "#1d3f6e"
   },
@@ -243,26 +99,98 @@
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Melhor chuveiro elétrico para o Natal: 6 modelos que valem a pena",
-   "resumo": "Escolher um chuveiro elétrico envolve muito mais do que considerar o preço. Potência, controle de temperatura, pressão da água e facilidade de manutenção são…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/melhor-chuveiro-eletrico-para-o-natal-6-modelos-que-valem-a-pena-edqualcomprarlb.ghtml",
-   "data": "2026-12-24T08:00:00+00:00",
+   "titulo": "O Espetáculo Vai Começar: veja datas dos novos episódios do dorama na Netflix",
+   "resumo": "",
+   "link": "https://www.techtudo.com.br/noticias/2026/12/o-espetaculo-vai-comecar-veja-datas-dos-novos-episodios-do-dorama-na-netflix-streaming.ghtml",
+   "data": null,
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
    "titulo": "China ameaça retaliar se EUA restringirem exportação de chips de IA",
-   "resumo": "China ameaça adotar contramedidas se Trump sancionar projeto dos EUA que amplia restrições à exportação de chips de IA O post China ameaça retaliar se EUA restringirem…",
+   "resumo": "",
    "link": "https://olhardigital.com.br/2026/12/24/pro/china-ameaca-retaliar-se-eua-restringirem-exportacao-de-chips-de-ia/",
-   "data": "2026-12-24T15:39:25+00:00",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Medina conquistou feito que poucos atletas podem alcançar",
-   "resumo": "Tô Felizão: atletas brasileiros fazendo história mundo afora Dia 19 de dezembro de 2014. Pipeline, Havaí. Pela primeira vez na história, um brasileiro se sagrava campeão…",
-   "link": "https://ge.globo.com/blogs/to-felizao-com-bruno-fratus/post/2026/12/24/titulo-de-medina-no-ano-de-retorno-ao-surfe-e-feito-que-poucos-atletas-podem-alcancar.ghtml",
-   "data": "2026-12-24T19:59:26+00:00",
+   "titulo": "Equilíbrio do elenco, janela, títulos: cinco desafios de Joaquín Papa",
+   "resumo": "",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/25/equilibrio-do-elenco-janela-titulos-veja-cinco-desafios-de-joaquin-papa-no-flamengo.ghtml",
+   "data": null,
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Equipe de transição de Douglas Ruas e Defesa Civil alinham ações contra calor extremo no RJ",
+   "resumo": "Diante das altas temperaturas que atingem o Estado do Rio de Janeiro, a equipe de transição do governador eleito Douglas Ruas trabalha em conjunto com a Defesa Civil…",
+   "link": "https://www.osaogoncalo.com.br/geral/181282/equipe-de-transicao-de-douglas-ruas-e-defesa-civil-alinham-acoes-contra-calor-extremo-no-rj",
+   "data": "2026-12-24T18:41:31-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Horóscopo de Aquário hoje (25/12): encontre equilíbrio entre apoio e autonomia",
+   "resumo": "A Lua em Câncer destaca simbolicamente o cotidiano e os cuidados práticos para Aquário nesta manhã de Natal. Com o Sol em Capricórnio no setor do descanso e da…",
+   "link": "https://ofluminense.com.br/horoscopo-aquario-hoje-25-12-2026/",
+   "data": "2026-12-25T03:30:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Tarifaço, 6×1, isenção do IR: Lula fez 17 pronunciamentos em rede nacional durante o 3º mandato",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/tarifaco-6x1-isencao-do-ir-relembro-os-17-pronunciamentos-de-lula-em-rede-nacional-durante-o-3o-mandato/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Bancada cristã na Câmara pode ameaçar Estado laico, dizem especialistas",
+   "resumo": "",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Quantas horas os CEOs trabalham por dia? O que eles aconselham para ter sucesso",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/economia/negocios/quantas-horas-os-ceos-trabalham-por-dia/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Os neurônios da lulinha-colibri vêm de fora do próprio cérebro",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/suzanaherculanohouzel/2026/12/os-neuronios-da-lulinha-vem-de-fora-do-cerebro.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "8 RPGs onde você começa como um zé-ninguém e vira uma lenda",
+   "resumo": "",
+   "link": "https://www.techtudo.com.br/listas/2026/12/8-rpgs-onde-voce-comeca-como-um-ze-ninguem-e-vira-uma-lenda-edjogos.ghtml",
+   "data": null,
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Feliz Natal: cartões e frases para enviar aos amigos e família no WhatsApp",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/24/internet-e-redes-sociais/feliz-natal-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-whatsapp-em-2026/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Gatito abre as portas para retorno na Série B e \"abençoa\" Gabriel no gol",
+   "resumo": "",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/25/gatito-abre-as-portas-para-volta-ao-botafogo-na-serie-b-e-abencoa-gabriel-no-gol-salvou-o-time.ghtml",
+   "data": null,
    "cor": "#06aa48"
   },
   {
@@ -275,10 +203,74 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Campos terá ônibus gratuito entre Guarus e Centro a partir de segunda (28)",
-   "resumo": "Campos passará a oferecer um ônibus circular gratuito entre Guarus e o Centro a partir de segunda-feira (28), enquanto a Ponte João Barcelos Martins permanece…",
-   "link": "https://ofluminense.com.br/campos-onibus-gratuito-guarus-centro-28-dezembro-2026/",
-   "data": "2026-12-24T21:06:50+00:00",
+   "titulo": "Horóscopo de Capricórnio hoje (25/12): acolha a parceria e flexibilize a rotina",
+   "resumo": "O Sol está em Capricórnio e a Lua permanece em Câncer durante a manhã, após a fase cheia. Na leitura solar do seu signo, isso ressalta os vínculos, a cooperação e o modo…",
+   "link": "https://ofluminense.com.br/horoscopo-capricornio-hoje-25-12-2026/",
+   "data": "2026-12-25T03:30:00+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Lula oficializa salário mínimo de R$ 1.743 para 2027; veja o que muda",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/lula-oficializa-salario-minimo-de-r-1-743-para-2027-veja-o-que-muda/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Natal terá calor extremo em várias capitais e risco de temporais no Sul e Norte",
+   "resumo": "",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/natal-tera-calor-extremo-em-diferentes-capitais-e-risco-de-temporais-no-sul-e-norte-veja-previsao-para-sexta-feira-25.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Conheça os CEOs com regras nada convencionais para conciliar trabalho e vida pessoal",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/economia/conheca-os-ceos-com-regras-nada-convencionais-para-conciliar-trabalho-e-vida-pessoal/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Trump enxerga revanche na derrubada do regime cubano",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/laura-greenhalgh/2026/12/sobre-o-natal-em-cuba-e-o-reveillon-na-florida.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "6 notebooks para trabalhar que são tão bons quanto o Dell Inspiron",
+   "resumo": "A linha Dell Inspiron costuma ser uma das opções lembradas por quem procura um notebook para trabalhar, já que combina bom desempenho, tela confortável e preço…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/notebooks-para-trabalhar-que-sao-tao-bons-quanto-o-dell-inspiron-edqualcomprarie.ghtml",
+   "data": "2026-12-25T08:00:00+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "A Estrela de Belém pode ter sido um cometa? Entenda as hipóteses da astronomia",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/a-estrela-de-belem-pode-ter-sido-um-cometa-entenda-as-hipoteses-da-astronomia/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Menino com doença rara conhece elenco do Timão e emociona Garro",
+   "resumo": "",
+   "link": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/24/menino-com-doenca-rara-conhece-elenco-do-corinthians-e-emociona-garro-com-agradecimento.ghtml",
+   "data": null,
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "ONU pede US$ 60,1 milhões para socorrer famílias em Carrefour, no Haiti",
+   "resumo": "A ONU e parceiros humanitários lançaram um plano emergencial de US$ 60,1 milhões para atender 184 mil pessoas afetadas pela violência em Carrefour, nos arredores da…",
+   "link": "https://ofluminense.com.br/onu-haiti-carrefour-ajuda-humanitaria-60-milhoes-dezembro-2026/",
+   "data": "2026-12-24T21:06:52+00:00",
    "cor": "#1b3f8b"
   },
   {
@@ -291,17 +283,17 @@
   },
   {
    "fonte": "g1",
-   "titulo": "Natal terá onda de calor em mais 14 estados e no DF; veja previsão",
+   "titulo": "RS tem chance de granizo e chuva de até 120 mm; veja previsão",
    "resumo": "",
-   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/natal-tera-onda-de-calor-em-15-estados-e-no-df-rio-pode-chegar-a-sensacao-termica-de-45c-e-sp-deve-bater-recorde.ghtml",
+   "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/25/natal-rs-calor-e-tempestades.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Master ofereceu ativos de Tanure em tentativa de venda do banco ao BRB",
+   "titulo": "Na era da saúde, Buffett viveu até os 96 anos comendo McDonald's e tomando Coca-Cola",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/negocios/master-ofereceu-ativos-de-tanure-em-tentativa-de-venda-do-banco-ao-brb/",
+   "link": "https://www.estadao.com.br/einvestidor/estrategia-e-patrimonio/na-era-da-saude-buffett-viveu-ate-os-96-com-mcdonalds-5-coca-colas-por-dia-e-cachorro-quente/",
    "data": null,
    "cor": "#1d3f6e"
   },
@@ -315,42 +307,34 @@
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Apps falsos do Muse roubam contas do Facebook; veja como se proteger",
-   "resumo": "Aplicativos falsos do Muse AI, inteligência artificial (IA) da Meta, foram identificados na App Store, loja oficial de apps do iPhone (iOS). Segundo uma investigação do…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/apps-falsos-do-muse-roubam-contas-do-facebook-veja-como-se-proteger-edapps.ghtml",
-   "data": "2026-12-24T06:00:00+00:00",
+   "titulo": "Aluguel de celular vale a pena ou é cilada? Veja prós, contras e cuidados necessários",
+   "resumo": "Alugar um celular custa a partir de R$ 89,90 por mês no Brasil, valor cobrado pela Leapfone por um Galaxy A16 seminovo, e pode passar de R$ 500 mensais em modelos topo…",
+   "link": "https://www.techtudo.com.br/guia/2026/12/aluguel-de-celular-vale-a-pena-ou-e-cilada-veja-pros-contras-e-cuidados-necessarios-edmobile.ghtml",
+   "data": "2026-12-25T07:00:00+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Óculos da Meta são proibidos na Holanda por risco à privacidade",
-   "resumo": "Justiça da Holanda suspende a venda dos óculos inteligentes da Meta por riscos à privacidade e prevê multas de até 10 milhões de euros O post Óculos da Meta são…",
-   "link": "https://olhardigital.com.br/2026/12/24/seguranca/oculos-da-meta-sao-proibidos-na-holanda-por-risco-a-privacidade/",
-   "data": "2026-12-24T19:06:43+00:00",
+   "titulo": "Smartwatches em promoção: veja uma seleção com ótimas opções na Amazon",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/24/reviews/smartwatches-em-promocao-veja-uma-selecao-com-otimas-opcoes-na-amazon-9/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Medina é recebido com festa em Maresias para comemorar tetra",
-   "resumo": "Gabriel Medina celebra título mundial em Maresias: \"Não existe lugar melhor do que aqui\" Celulares em mãos e um grito único da multidão: “o campeão voltou!”. Foi assim…",
-   "link": "https://ge.globo.com/sp/vale-do-paraiba-regiao/surfe/noticia/2026/12/24/ao-som-de-o-campeao-voltou-medina-e-recebido-com-festa-em-maresias-para-comemorar-tetra.ghtml",
-   "data": "2026-12-24T14:11:38+00:00",
+   "titulo": "Corinthians recebe R$ 40 milhões e quita parte de pendências",
+   "resumo": "",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/corinthians-recebe-r-40-milhoes-da-xp-e-paga-parcelas-de-acordo-com-a-uniao-salarios-e-13o.ghtml",
+   "data": null,
    "cor": "#06aa48"
   },
   {
-   "fonte": "O São Gonçalo",
-   "titulo": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-   "resumo": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças…",
-   "link": "https://www.osaogoncalo.com.br/geral/181280/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
-   "data": "2026-12-24T17:09:32-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
    "fonte": "O Fluminense",
-   "titulo": "Novo centro de hemodiálise do SUS em Campo Grande pode atender 300 pacientes",
-   "resumo": "O Centro Carioca de Hemodiálise foi inaugurado nesta quinta-feira, 24, em Campo Grande, para atender moradores da Zona Oeste pelo SUS. A unidade tem 50 cadeiras e prevê…",
-   "link": "https://ofluminense.com.br/rio-centro-hemodialise-campo-grande-300-pacientes-sus-dezembro-2026/",
-   "data": "2026-12-24T21:06:49+00:00",
+   "titulo": "Campos terá ônibus gratuito entre Guarus e Centro a partir de segunda (28)",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/campos-onibus-gratuito-guarus-centro-28-dezembro-2026/",
+   "data": null,
    "cor": "#1b3f8b"
   },
   {
@@ -363,66 +347,58 @@
   },
   {
    "fonte": "g1",
-   "titulo": "Entenda por que sensação térmica pode variar de pessoa para pessoa",
+   "titulo": "Calor em SP bate recorde pelo 3º dia e desafia motoboys",
    "resumo": "",
-   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/sensacao-termica-entenda-como-e-medida-e-por-que-ela-pode-variar-de-pessoa-para-pessoa.ghtml",
+   "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/calor-em-sao-paulo-bate-recorde-pelo-terceiro-dia-e-desafia-motoboys.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Fila no guichê de check-in da companhia aérea Gol no terminal 2 do aeroporto internacional de Cumbica em Guarulhos Foto: tiago queiroz/Estadao",
+   "titulo": "Usinas eólicas no Rio Grande do Norte. Foto: Voltalia",
    "resumo": "",
-   "link": "https://www.estadao.com.br/sao-paulo/vou-passar-o-natal-no-aeroporto-diz-passageiro-prejudicado-por-caos-em-guarulhos/",
+   "link": "https://www.estadao.com.br/politica/coluna-do-estadao/brasil-recomenda-que-empresa-francesa-de-eolicas-repare-danos-ao-meio-ambiente/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Vento derruba galpão sobre trilhos e paralisa trens para o aeroporto de Guarulhos e a zona leste de São Paulo",
-   "resumo": "A circulação de trens nas linhas 12-Safira e 13-Jade foi interrompida na região de Engenheiro Goulart, na zona leste de São Paulo , por volta das 16h15 desta…",
-   "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/vento-derruba-galpao-sobre-trilhos-e-paralisa-trens-para-aeroporto-de-guarulhos-e-zona-leste-de-sao-paulo.shtml",
-   "data": "2026-12-24T18:53:00-03:00",
+   "titulo": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027",
+   "resumo": "A família de Ronaldo e Sueli Dumont tinha nove integrantes há duas décadas. Hoje, são 31 pessoas, distribuídas entre filhos e netos. Na de Pedro e Micinéia Silva, o…",
+   "link": "https://www1.folha.uol.com.br/mercado/2026/12/ciclo-de-melhora-da-renda-e-queda-da-pobreza-da-sinais-de-esgotamento-e-ameaca-avanco-em-2027.shtml",
+   "data": "2026-12-24T23:00:00-03:00",
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "WhatsApp em clima de Natal: veja como personalizar o app para a data",
-   "resumo": "Com a chegada do Natal, é possível personalizar o celular para entrar no clima das festas. No Android, uma opção é trocar o ícone de aplicativos como o WhatsApp por…",
-   "link": "https://www.techtudo.com.br/dicas-e-tutoriais/2026/12/whatsapp-em-clima-de-natal-veja-como-personalizar-o-app-para-a-data-edapps.ghtml",
-   "data": "2026-12-24T05:30:00+00:00",
+   "titulo": "Ganhou celular no Natal? Veja 7 cuidados essenciais antes de começar a usar",
+   "resumo": "Quem ganhou um celular novo no Natal costuma ter pressa para tirar o aparelho da caixa, baixar os aplicativos favoritos e testar a câmera. Alguns ajustes, porém, devem…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/ganhou-celular-no-natal-veja-7-cuidados-essenciais-antes-de-comecar-a-usar-edmobile.ghtml",
+   "data": "2026-12-25T06:00:00+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Feliz Natal: cartões e frases para enviar aos amigos e família no WhatsApp",
+   "titulo": "Criando sua Primeira Aplicação ASP.NET MVC",
    "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/24/internet-e-redes-sociais/feliz-natal-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-whatsapp-em-2026/",
+   "link": "https://lp.olhardigital.com.br/criando-sua-primeira-aplicacao-aspnet-mvc-online",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Cedric Doumbe aplica nocaute brutal em Jake Paul no sexto round; assista",
-   "resumo": "Rafael Cordeiro refuta acusações de luta armada entre Mike Tyson e Jake Paul Cedric Doumbe entrou para a luta com uma roupa que dizia de um lado \"aposentadoria Jake\", e…",
-   "link": "https://ge.globo.com/combate/noticia/2026/12/24/cedric-doumbe-aplica-nocaute-brutal-em-jake-paul-no-sexto-round-assista.ghtml",
-   "data": "2026-12-24T23:28:44+00:00",
+   "titulo": "Onde estão os atletas envolvidos na compra de Yuri Alberto",
+   "resumo": "",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/24/do-azerbaijao-a-russia-onde-estao-os-atletas-envolvidos-na-compra-de-yuri-alberto-pelo-corinthians.ghtml",
+   "data": null,
    "cor": "#06aa48"
   },
   {
-   "fonte": "O São Gonçalo",
-   "titulo": "Manifestantes fecham rua no Lindo Parque, em São Gonçalo, em protesto contra a Enel",
-   "resumo": "Moradores do bairro Lindo Parque, em São Gonçalo, foram para a rua protestar contra a falta de energia elétrica na região. Segundo relatos de quem vive no local, a…",
-   "link": "https://www.osaogoncalo.com.br/geral/181279/manifestantes-fecham-rua-no-lindo-parque-em-sao-goncalo-em-protesto-contra-a-enel",
-   "data": "2026-12-24T17:06:24-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
    "fonte": "O Fluminense",
-   "titulo": "Niterói entra no nível máximo de calor e abre ponto de hidratação no Centro",
-   "resumo": "Niterói entrou no nível 4 de calor, o máximo do protocolo municipal, ao meio-dia desta quinta-feira. As temperaturas podem chegar a 40°C e a Defesa Civil recomenda…",
-   "link": "https://ofluminense.com.br/niteroi-nivel-4-calor-ponto-hidratacao-praca-arariboia-natal-2026/",
-   "data": "2026-12-24T21:06:47+00:00",
+   "titulo": "Novo centro de hemodiálise do SUS em Campo Grande pode atender 300 pacientes",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/rio-centro-hemodialise-campo-grande-300-pacientes-sus-dezembro-2026/",
+   "data": null,
    "cor": "#1b3f8b"
   },
   {
