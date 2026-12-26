@@ -1,100 +1,28 @@
 {
- "atualizado": "2026-12-26T15:14:19.154112+00:00",
+ "atualizado": "2026-12-26T19:40:27.355537+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "'Jornal da Almoço' mostra cobertura da tragédia em SC",
+   "titulo": "Com 42,5ºC, RS registra maior temperatura do Brasil pelo 2º dia seguido",
    "resumo": "",
-   "link": "https://g1.globo.com/sc/santa-catarina/ao-vivo/assista-ao-vivo-aos-telejornais-da-nsc.ghtml",
+   "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/26/rs-temperatura-calor-brasil.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Lula vai criar assessoria para assuntos econômicos no Planalto e quer Guilherme Mello no posto",
+   "titulo": "Lula confirma Kassab em Cidades, anuncia Fátima Bezerra para Mulheres e adia lista final para 31/12",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-vai-criar-assessoria-para-assuntos-economicos-no-planalto-e-chamar-guilherme-mello-para-o-posto/",
+   "link": "https://www.estadao.com.br/politica/lula-cita-kassab-em-cidades-anuncia-fatima-bezerra-para-mulheres-e-adia-lista-final-quem-sabe-31/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Com Tarcísio e Ricardo Nunes, São Paulo está ao deus-dará",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/mariosergioconti/2026/12/com-tarcisio-de-freitas-e-ricardo-nunes-sao-paulo-esta-ao-deus-dara.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "6 RPGs tipo Final Fantasy com mais de 80 horas de história",
-   "resumo": "Jogos de RPG como Octopath Traveler 2, Metaphor: ReFantazio e Persona 5 Royal são ótimas opções para quem gosta de Final Fantasy e busca aventuras de longa duração. Os…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/6-rpgs-tipo-final-fantasy-com-mais-de-80-horas-de-historia-edjogos.ghtml",
-   "data": "2026-12-26T04:01:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "James Webb: 5 anos depois do lançamento, telescópio continua a reescrever a história do Universo",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/james-webb-5-anos-depois-do-lancamento-telescopio-continua-a-reescrever-a-historia-do-universo/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Igor Thiago conta bastidores com Ancelotti na Copa e fala de amizade com Rayan e Endrick",
-   "resumo": "Igor Thiago estrela campanha do Brentford em parceira com o filme Kingsman Nos tempos de Cruzeiro, Igor Thiago tinha o hábito de observar os companheiros de treino…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/de-muito-cru-no-cruzeiro-ao-sonho-da-selecao-igor-thiago-conta-bastidores-com-ancelotti-na-copa.ghtml",
-   "data": "2026-12-26T08:00:00+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Em defesa do Consumidor e da Família",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Rio terá sábado de calor intenso, com máxima de 41°C e sem chuva",
-   "resumo": "O Sistema Alerta Rio informou na manhã deste sábado (26) que a capital fluminense deve ter máxima de 41°C, com céu de poucas nuvens e sem chuva. A onda de calor mantém o…",
-   "link": "https://ofluminense.com.br/rio-previsao-tempo-26-dezembro-2026-calor-41-graus/",
-   "data": "2026-12-26T11:08:18+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Lula defende fiscalização de casas de repouso após incêndio em Santa Catarina",
-   "resumo": "Informações preliminares apontavam para 13 vítimas, mas um 14º corpo foi localizado à noite durante as buscas",
-   "link": "https://jovempan.com.br/politica/lula-defende-fiscalizacao-de-casas-de-repouso-apos-incendio-em-santa-catarina/",
-   "data": "2026-12-26T15:11:56+00:00",
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "'Verdadeiro herói': vizinho arrisca a própria vida e resgata 3 idosas",
-   "resumo": "",
-   "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/26/vizinho-salva-idosas-incendio-sc.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Congresso mais à direita deve ampliar cobrança fiscal de Lula, mas dificultar reformas",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/congresso-mais-a-direita-deve-ampliar-cobranca-fiscal-de-lula-mas-dificultar-reformas/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "A minha favorita não era candidata a palavra do ano",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/a-palavra-do-ano.shtml",
-   "data": null,
+   "titulo": "Radicais de esquerda têm direito de apostar contra PT",
+   "resumo": "Pouco depois da vitória de Lula em outubro, duas brigas bastante interligadas envolveram a esquerda nas redes sociais: a reação ao ajuste fiscal e a mudança do grupo…",
+   "link": "https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/radicais-de-esquerda-tem-direito-de-apostar-contra-pt-mas-devem-ser-lidos-a-luz-dessa-aposta.shtml",
+   "data": "2026-12-26T14:23:00-03:00",
    "cor": "#00618a"
   },
   {
@@ -107,65 +35,65 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Calor extremo bate recordes em 291 cidades brasileiras durante o Natal",
-   "resumo": "Recordes de calor atingiram 291 cidades brasileiras no Natal de 2026. O Inmet colocou mais de 2,2 mil municípios sob alerta vermelho O post Calor extremo bate recordes…",
-   "link": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/calor-extremo-bate-recordes-em-291-cidades-brasileiras-durante-o-natal/",
-   "data": "2026-12-26T13:49:41+00:00",
+   "titulo": "James Webb: 5 anos depois do lançamento, telescópio continua a reescrever a história do Universo",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/25/ciencia-e-espaco/james-webb-5-anos-depois-do-lancamento-telescopio-continua-a-reescrever-a-historia-do-universo/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Goleiro da seleção portuguesa lamenta saída de CR7",
-   "resumo": "Cristiano Ronaldo anuncia saída da seleção de Portugal O goleiro Diogo Costa, uma das referências do atual elenco da seleção portuguesa, foi sincero ao comentar a saída…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/goleiro-da-selecao-portuguesa-lamenta-saida-de-cristiano-ronaldo-impensavel-dizer-que-ficamos-melhores.ghtml",
-   "data": "2026-12-26T12:40:26+00:00",
+   "titulo": "Fla chega a acordo com River para renovar empréstimo de sub-20",
+   "resumo": "Reserva de Rossi, Andrew quer mais chances no Flamengo em 2027 O Flamengo acertou a renovação do empréstimo do meia Juan Sayago, de 19 anos, até dezembro de 2027. Ele…",
+   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/26/flamengo-chega-a-acordo-com-o-river-plate-para-renovar-emprestimo-de-juan-sayago.ghtml",
+   "data": "2026-12-26T16:20:00+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Disque Denúncia divulga cartaz de procurado por morte de prefeito de Rio Bonito",
+   "titulo": "Em defesa do Consumidor e da Família",
    "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181257/disque-denuncia-divulga-cartaz-de-procurado-por-morte-de-prefeito-de-rio-bonito",
+   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
    "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Ferroviária confirma seis reforços para retorno à elite paulista",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/ferroviaria-seis-reforcos-estreia-paulistao-2027/",
-   "data": null,
+   "titulo": "São Gonçalo reforça orçamento da saúde em R$ 10,04 milhões com seis decretos",
+   "resumo": "Seis decretos publicados no Diário Oficial de São Gonçalo em 23 de dezembro autorizaram créditos que somam R$ 10.041.551,19 para reforçar dotações do Fundo Municipal de…",
+   "link": "https://ofluminense.com.br/sao-goncalo-saude-seis-decretos-creditos-10-milhoes-dezembro-2026/",
+   "data": "2026-12-26T18:10:35+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Incêndio em casa de repouso deixa 14 mortos em Porto Belo, em Santa Catarina",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/incendio-em-casa-de-repouso-deixa-mortos-em-porto-belo-em-santa-catarina/",
-   "data": null,
+   "titulo": "Lula confirma Kassab nas Cidades, anuncia Fátima Bezerra e chega a 20 ministros definidos",
+   "resumo": "Convite ao presidente nacional do PSD foi antecipado pela Jovem Pan em 2 de dezembro; petista diz que gostaria de montar um governo apenas com integrantes do PT, mas…",
+   "link": "https://jovempan.com.br/politica/lula-anuncia-fatima-bezerra-para-ministerio-das-mulheres-e-chega-a-19-ministros-confirmados/",
+   "data": "2026-12-26T16:02:46+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Lula promete reforçar fiscalização em lares de idosos",
-   "resumo": "Presidente Lula durante transmissão ao vivo neste sábado (26) Reprodução O presidente Luiz Inácio Lula da Silva (PT) lamentou neste sábado (26) o incêndio em um lar de…",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
-   "data": "2026-12-26T14:27:49+00:00",
+   "titulo": "Município com recorde de calor registrou -0,4ºC em junho",
+   "resumo": "Calor exige exige cuidados além da hidratação, principalmente para quem se expõe ao sol Os gaúchos convivem com climas extremos no Rio Grande do Sul, seja no calor do…",
+   "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/26/cidade-rs-dia-calor-registrou-temperatura-negativa-junho.ghtml",
+   "data": "2026-12-26T18:34:23+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Trabuco confirma Samuel Pessôa, George Santoro, Felipe Salto e Laura Carvalho na Fazenda",
+   "titulo": "Lula participará do Fórum Econômico Mundial, em Davos, após 20 anos",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/equipe-de-trabuco-tera-george-santoro-samuel-pessoa-e-laura-carvalho/",
-   "data": null,
+   "link": "https://www.estadao.com.br/politica/lula-participara-do-forum-economico-mundial-em-davos-apos-20-anos/",
+   "data": "2026-12-26T17:16:19+00:00",
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Para prever a China, olhe para Li Qiang, possível sucessor de Xi",
+   "titulo": "Acabar com a reeleição não vai resolver os males da política",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/para-prever-a-china-em-2027-olhe-para-li-qiang-possivel-sucessor-de-xi.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/fim-da-reeleicao-nao-resolve-os-males-da-politica.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -179,66 +107,66 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Nova variante da Covid-19 já se espalhou por todas as regiões do Brasil",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/25/medicina-e-saude/nova-variante-da-covid-19-ja-se-espalhou-por-todas-as-regioes-do-brasil/",
-   "data": null,
+   "titulo": "Estrela faminta é flagrada pelo Hubble devorando a atmosfera de planeta",
+   "resumo": "Cientistas identificaram um processo inédito em imagens do Hubble: uma estrela capturando gases liberados pela atmosfera de um planeta próximo O post Estrela faminta é…",
+   "link": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/estrela-faminta-e-flagrada-pelo-hubble-devorando-a-atmosfera-de-planeta/",
+   "data": "2026-12-26T16:48:41+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Cabe no seu time? Veja gringos que estão livres no mercado",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/25/cabe-no-seu-time-veja-gringos-que-estao-livres-no-mercado-ou-em-fim-de-contrato.ghtml",
-   "data": null,
+   "titulo": "No G-4, Liverpool cede empate ao Hull",
+   "resumo": "Mac Allister abre o placar de cabeça, mas o zagueiro Egan garante o empate no segundo tempo",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/26-12-2026/hull-city-Liverpool.ghtml",
+   "data": "2026-12-26T19:34:19+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "PF apreende cerca de R$ 2 milhões em espécie no Aeroporto Santos Dumont",
+   "titulo": "Motorista é preso com milhares de porções de drogas na Ponte Rio-Niterói",
    "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181254/pf-apreende-cerca-de-r-2-milhoes-em-especie-no-aeroporto-santos-dumont",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181265/motorista-e-preso-com-milhares-de-porcoes-de-drogas-na-ponte-rio-niteroi",
    "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Paraná Clube assegura permanência do atacante carioca Samuel",
+   "titulo": "Clippers x Grizzlies: horário e onde acompanhar o duelo da NBA",
    "resumo": "",
-   "link": "https://ofluminense.com.br/parana-clube-samuel-atacante-carioca-permanencia-2027/",
+   "link": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
    "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido de afastamento da PGR",
-   "resumo": "Ministro terá cinco dias corridos a partir de 7 de janeiro; presidente do STF ainda não decidiu se admitirá o requerimento",
-   "link": "https://jovempan.com.br/politica/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr/",
-   "data": "2026-12-26T14:09:43+00:00",
+   "titulo": "Professora e sindicalista, Fátima Bezerra assume Ministério das Mulheres após dois mandatos no RN",
+   "resumo": "Aliada histórica de Lula, petista encerra oito anos à frente do Executivo potiguar e chegou a ser cotada para comandar a pasta responsável pelo Bolsa Família",
+   "link": "https://jovempan.com.br/politica/professora-e-sindicalista-fatima-bezerra-assume-ministerio-das-mulheres-apos-dois-mandatos-no-rn/",
+   "data": "2026-12-26T16:25:33+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Homem atira após briga na Imigrantes, foge e depois dispara em PMs",
-   "resumo": "Trecho da Rodovia dos Imigrantes interditado após motorista disparar em policiais em razão de um acidente de trânsito com outro veículo em São Paulo. Divulgação/ PM de…",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/26/pms-sao-alvo-de-tiros-apos-atenderem-acidente-na-rodovia-dos-imigrantes-em-sp-faixa-e-parcialmente-interditada.ghtml",
-   "data": "2026-12-26T13:09:43+00:00",
+   "titulo": "Onda de calor deve continuar até o começo de 2027, diz meteorologista",
+   "resumo": "",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/onda-de-calor-deve-persistir-ate-o-comeco-de-2027-diz-meteorologista.ghtml",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
+   "titulo": "Lula vai criar assessoria para assuntos econômicos no Planalto e quer Guilherme Mello no posto",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/avaliacao-negativa-do-congresso-piora-e-vai-de-26-para-32-diz-datafolha/",
+   "link": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-vai-criar-assessoria-para-assuntos-economicos-no-planalto-e-chamar-guilherme-mello-para-o-posto/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Almir Suruí retorna à liderança do povo indígena após 25 anos",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/txai-surui/2026/12/almir-surui-retorna-lideranca-do-movimento-indigena-apos-25-anos.shtml",
-   "data": null,
+   "titulo": "Ou minha Bíblia está avariada, ou presépio não replica relato",
+   "resumo": "Na véspera de Natal , estava a ler um artigo de jornal em que se dizia que o presépio replica o relato bíblico. Fiquei meio sobressaltado: ou a minha Bíblia está…",
+   "link": "https://www1.folha.uol.com.br/colunas/ricardo-araujo-pereira/2026/12/ou-minha-biblia-esta-avariada-ou-presepio-nao-replica-relato-biblico-algum.shtml",
+   "data": "2026-12-26T16:02:00-03:00",
    "cor": "#00618a"
   },
   {
@@ -251,65 +179,65 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Robôs de IA sobrecarregam sites e dificultam acesso a acervos",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/25/inteligencia-artificial/robos-de-ia-sobrecarregam-sites-e-dificultam-acesso-a-acervos/",
-   "data": null,
+   "titulo": "China deve fazer teste de pouso e decolagem na Lua em 2027",
+   "resumo": "A China planeja testar o pouso e a decolagem de um módulo na Lua em 2027, como preparação para enviar seus primeiros astronautas para lá até 2030 O post China deve fazer…",
+   "link": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/china-deve-fazer-teste-de-pouso-e-decolagem-na-lua-em-2027/",
+   "data": "2026-12-26T15:12:21+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "David completa 1 mês preso; como está o caso do atacante do Vasco",
-   "resumo": "Polícia investiga se David Corrêa, o DVD do Vasco, pagou R$ 30 mil a motorista de aplicativo para levar vítima a emboscada A prisão de David completa um mês neste…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/26/david-completa-um-mes-preso-veja-como-esta-o-caso-do-atacante-do-vasco.ghtml",
-   "data": "2026-12-26T04:00:01+00:00",
+   "titulo": "São Paulo tem interesse em zagueiro do Fluminense",
+   "resumo": "Desarmes e lances de Jemmes no Brasileirão 2026 O São Paulo demonstrou interesse na contratação de Jemmes, do Fluminense, mas as negociações pelo jogador de 26 anos…",
+   "link": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/26/sao-paulo-tem-interesse-em-jemmes-do-fluminense-mas-modelo-de-negocio-esfria-conversas.ghtml",
+   "data": "2026-12-26T16:04:15+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Encontro de Natal em Copacabana: VLT amplia horário de circulação para atender público",
-   "resumo": "O VLT Carioca terá operação especial para facilitar o deslocamento do público que pretende acompanhar o Encontro de Natal, no neste sábado (26), em Copacabana. Das 23h…",
-   "link": "https://www.osaogoncalo.com.br/geral/181316/encontro-de-natal-em-copacabana-vlt-amplia-horario-de-circulacao-para-atender-publico",
-   "data": "2026-12-26T11:52:59-03:00",
+   "titulo": "Polícia prende segundo suspeito da morte de prefeito de Rio Bonito; Vídeo!",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181263/policia-prende-segundo-suspeito-da-morte-de-prefeito-de-rio-bonito-video",
+   "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Veja as dez linhas de ônibus com operação reforçada para show em Copacabana",
-   "resumo": "Quatro linhas diurnas terão horário ampliado até 23h59 neste sábado (26) e outras seis linhas noturnas receberão reforço para atender o público do show gratuito em…",
-   "link": "https://ofluminense.com.br/rio-onibus-reforco-linhas-show-copacabana-26-dezembro-2026/",
-   "data": "2026-12-26T11:08:17+00:00",
+   "titulo": "Bolsa Atleta fecha 2026 com recorde de 11,2 mil beneficiários",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/bolsa-atleta-recorde-11200-beneficiarios-balanco-2026/",
+   "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Direita perde lideranças históricas em 2026, mas avança radicalismo conservador na Europa",
-   "resumo": "",
-   "link": "https://jovempan.com.br/mundo/direita-perde-liderancas-historicas-em-2026-mas-avanca-radicalismo-conservador-na-europa/",
-   "data": null,
+   "titulo": "‘Dono’ do PSD e cacique do Centrão, Kassab volta ao Ministério das Cidades",
+   "resumo": "Candidato a vice-presidente na chapa de Ronaldo Caiado, ex-prefeito de São Paulo articulou a derrota de Lula nas eleições e agora integrará o primeiro escalão do petista",
+   "link": "https://jovempan.com.br/politica/dono-do-psd-e-cacique-do-centrao-kassab-volta-ao-ministerio-das-cidades/",
+   "data": "2026-12-26T16:22:15+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Fachin dá prazo para Mendonça antes de decidir sobre relatoria do caso Master",
-   "resumo": "Presidente do Supremo Tribunal Fedreal (STF), ministro Edson Fachin Antonio Augusto/STF O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu…",
-   "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
-   "data": "2026-12-26T14:06:27+00:00",
+   "titulo": "Como é calculada a sensação térmica",
+   "resumo": "",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-e-calculada-a-sensacao-termica.ghtml",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Vizinho de casa de repouso atingida por incêndio salva três pessoas: 'Verdadeiro herói’",
+   "titulo": "Quem já foi escolhido e quais cargos ainda faltam para compor governo Lula 4? Veja os 20 anunciados",
    "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/vizinho-de-casa-de-repouso-atingida-por-incendio-em-sc-salva-tres-pessoas-verdadeiro-heroi-npr/",
-   "data": "2026-12-26T11:54:34+00:00",
+   "link": "https://www.estadao.com.br/politica/cotados-ministerios-estatais-governo-lula-4/",
+   "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Delegar tarefas envolve aceitar decisões diferentes das suas",
+   "titulo": "Se o mundo está mudando, o futebol também tem de mudar",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/flavio-augusto/2026/12/a-quem-faremos-falta.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/tostao/2026/12/a-busca-por-novos-caminhos.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -323,65 +251,65 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "X libera artigos longos para contas gratuitas e faz atualizações no app para iOS",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/25/internet-e-redes-sociais/x-libera-artigos-longos-para-contas-gratuitas-e-faz-atualizacoes-no-app-para-ios/",
-   "data": null,
+   "titulo": "BYD inaugura 3.000ª estação de recarga ultrarrápida na China",
+   "resumo": "Testes realizados em temperaturas de até -30 °C mostraram que veículos podem atingir 97% de bateria em cerca de 12 minutos. O post BYD inaugura 3.000ª estação de recarga…",
+   "link": "https://olhardigital.com.br/2026/12/26/carros-e-tecnologia/byd-inaugura-3-000a-estacao-de-recarga-ultrarrapida-na-china/",
+   "data": "2026-12-26T16:48:59+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Athletico tenta a contratação de goleiro do Botafogo",
-   "resumo": "Jogadores do Athletico revivem momentos marcantes 25 anos após o título Em busca de goleiro no mercado, o Athletico tenta a contratação de Gabriel Batista, do Botafogo…",
-   "link": "https://ge.globo.com/pr/futebol/noticia/2026/12/26/athletico-tenta-a-contratacao-do-goleiro-gabriel-batista-do-botafogo.ghtml",
-   "data": "2026-12-26T14:04:33+00:00",
+   "titulo": "São Paulo inicia conversas com Lucas por renovação",
+   "resumo": "São Paulo agenda reunião com Lucas para discutir renovação para 2027 A reunião natalina entre São Paulo e Lucas, na sexta-feira, realizada online, ainda não definiu o…",
+   "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/26/sao-paulo-inicia-conversas-com-lucas-por-renovacao-mas-definicao-fica-para-janeiro.ghtml",
+   "data": "2026-12-26T14:43:15+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Perdão de dívidas do MEI será automático, sem solicitação e sem pagamento de taxas",
-   "resumo": "O cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da…",
-   "link": "https://www.osaogoncalo.com.br/geral/181315/perdao-de-dividas-do-mei-sera-automatico-sem-solicitacao-e-sem-pagamento-de-taxas",
-   "data": "2026-12-26T11:47:18-03:00",
+   "titulo": "Com temperatura elevada, Rio entra no quarto dia com nível de Calor 5",
+   "resumo": "Desde quarta-feira (23) às 17h35, a cidade do Rio permanece com nível de Calor 5, conforme decisão do Centro de Operações e Resiliência da Prefeitura do Rio (COR.Rio)…",
+   "link": "https://www.osaogoncalo.com.br/geral/181326/com-temperatura-elevada-rio-entra-no-quarto-dia-com-nivel-de-calor-5",
+   "data": "2026-12-26T16:00:07-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Cartão de R$ 200 chega a 3.503 novas famílias no Rio; veja como consultar",
-   "resumo": "A Prefeitura do Rio concluiu na quarta-feira (23) a quinta etapa da entrega do Cartão da Primeira Infância Carioca, destinada a 3.503 novas famílias. O benefício de R$…",
-   "link": "https://ofluminense.com.br/rio-cartao-primeira-infancia-3503-familias-dezembro-2026-consulta/",
-   "data": "2026-12-26T11:08:17+00:00",
+   "titulo": "Magé divulga seleção final de 31 blocos para o Carnaval de 2027",
+   "resumo": "A Secretaria Municipal de Cultura, Turismo e Eventos de Magé divulgou o resultado final da fase de análise documental e seleção do edital Blocos nas Ruas de Magé 2027. O…",
+   "link": "https://ofluminense.com.br/mage-carnaval-2027-resultado-final-31-blocos/",
+   "data": "2026-12-26T18:10:35+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Incêndio em casa de repouso deixa ao menos 14 mortos em Porto Belo, em Santa Catarina",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/incendio-em-casa-de-repouso-deixa-13-mortos-em-porto-belo-em-santa-catarina/",
-   "data": null,
+   "titulo": "Kassab promete equipe técnica: 'Grande responsabilidade'",
+   "resumo": "Presidente do PSD destacou habitação, mobilidade e saneamento como prioridades da gestão; convite foi antecipado pela Jovem Pan em 2 de dezembro",
+   "link": "https://jovempan.com.br/politica/anunciado-por-lula-kassab-promete-equipe-tecnica-nas-cidades-grande-responsabilidade/",
+   "data": "2026-12-26T17:42:58+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF",
+   "titulo": "Lula confirma Gilberto Kassab como ministro das Cidades",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/26/datafolha-avaliacao-ministros-stf.ghtml",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Após tragédia em SC, Lula diz que Ministério do Idoso irá fiscalizar casas de repouso do País",
+   "titulo": "Congresso mais à direita deve ampliar cobrança fiscal de Lula, mas dificultar reformas",
    "resumo": "",
-   "link": "https://www.estadao.com.br/brasil/apos-tragedia-em-sc-lula-diz-que-ministerio-do-idoso-ira-fiscalizar-todas-as-casas-de-repouso-do-pais-npr/",
-   "data": "2026-12-26T14:40:59+00:00",
+   "link": "https://www.estadao.com.br/politica/congresso-mais-a-direita-deve-ampliar-cobranca-fiscal-de-lula-mas-dificultar-reformas/",
+   "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Incêndio deixa 14 mortos em casa de repouso no litoral norte de Santa Catarina",
+   "titulo": "Minha amiga achou o segredo para viver em paz no mundo",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-deixa-13-mortos-em-casa-de-repouso-no-litoral-norte-de-sc.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/antonioprata/2026/12/sob-as-minhas-rugas-de-preocupacao.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -395,42 +323,114 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Como a tecnologia ajuda a identificar sinais de surtos de doenças no Brasil",
+   "titulo": "“Almirante Karam”: conheça o submarino que aproxima o Brasil da propulsão nuclear",
+   "resumo": "Com 71 metros de comprimento e capacidade para 41 tripulantes, o submarino da Classe Riachuelo tem autonomia estimada de até 70 dias. O post “Almirante Karam”: conheça o…",
+   "link": "https://olhardigital.com.br/2026/12/26/carros-e-tecnologia/almirante-karam-conheca-o-submarino-que-aproxima-o-brasil-da-propulsao-nuclear/",
+   "data": "2026-12-26T17:26:42+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Bayern demonstra interesse em Rashford, do Manchester United",
+   "resumo": "Gringolândia: \"Pochettino precisa ter como prioridade o Manchester United não tomar gol\" O Bayern de Munique está interessado na contratação do atacante Marcus Rashford…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/bayern-demonstra-interesse-em-rashford-do-manchester-united.ghtml",
+   "data": "2026-12-26T18:35:35+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Botafogo fecha contratação do ponta Ademir, do Bahia",
+   "resumo": "O Botafogo chegou em um acordo e fechou a contratação do ponta Ademir que estava de saída do Bahia. A informação é do jornalista Venê Casagrande.De acordo com a…",
+   "link": "https://www.osaogoncalo.com.br/botafogo/181325/botafogo-fecha-contratacao-do-ponta-ademir-do-bahia",
+   "data": "2026-12-26T15:53:00-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Niterói autoriza venda de 15 imóveis públicos, mas lei não informa valores de avaliação",
+   "resumo": "A Prefeitura de Niterói foi autorizada a vender 15 imóveis integrantes do patrimônio municipal, entre eles unidades no Centro e áreas em Icaraí e Piratininga. A medida…",
+   "link": "https://ofluminense.com.br/niteroi-lei-4192-alienacao-venda-15-imoveis-publicos/",
+   "data": "2026-12-26T18:10:34+00:00",
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido de afastamento da PGR",
    "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/25/medicina-e-saude/como-a-tecnologia-ajuda-a-identificar-sinais-de-surtos-de-doencas-no-brasil/",
+   "link": "https://jovempan.com.br/politica/fachin-da-prazo-para-mendonca-se-manifestar-sobre-pedido-de-afastamento-da-pgr/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Fátima Bezerra é anunciada como ministra das Mulheres",
+   "resumo": "Lula ao lado da governadora Fátima Bezerra durante evento no Rio Grande do Norte. Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado…",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
+   "data": "2026-12-26T16:11:07+00:00",
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Casa de repouso em SC lamenta 14 mortes em incêndio e pede ‘cautela’ na divulgação dos fatos",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/sao-paulo/casa-de-repouso-em-sc-lamenta-14-mortes-em-incendio-e-pede-cautela-na-divulgacao-dos-fatos-npr/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra",
+   "resumo": "O presidente Lula ( PT ) afirmou neste sábado (26) que já escolheu quase todos os ministros para seu próximo mandato, mas adiou o anúncio da equipe completa para o fim…",
+   "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml",
+   "data": "2026-12-26T12:25:00-03:00",
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "6 RPGs tipo Final Fantasy com mais de 80 horas de história",
+   "resumo": "Jogos de RPG como Octopath Traveler 2, Metaphor: ReFantazio e Persona 5 Royal são ótimas opções para quem gosta de Final Fantasy e busca aventuras de longa duração. Os…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/6-rpgs-tipo-final-fantasy-com-mais-de-80-horas-de-historia-edjogos.ghtml",
+   "data": "2026-12-26T04:01:00+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "X libera artigos longos para contas gratuitas e faz atualizações no app para iOS",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/25/internet-e-redes-sociais/x-libera-artigos-longos-para-contas-gratuitas-e-faz-atualizacoes-no-app-para-ios/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Ademir não fica no Bahia e tem Botafogo como provável destino",
-   "resumo": "Aos 11 min do 2º tempo - gol de dentro da área de Ademir do Bahia contra o Atlético-MG Ademir não vai fazer parte do elenco do Bahia em 2026 e tem o Botafogo como o…",
-   "link": "https://ge.globo.com/ba/futebol/noticia/2026/12/26/fora-dos-planos-ademir-nao-fica-no-bahia-em-2027-e-tem-botafogo-como-provavel-destino.ghtml",
-   "data": "2026-12-26T14:25:56+00:00",
+   "titulo": "Igor Thiago conta bastidores com Ancelotti na Copa",
+   "resumo": "Igor Thiago estrela campanha do Brentford em parceira com o filme Kingsman Nos tempos de Cruzeiro, Igor Thiago tinha o hábito de observar os companheiros de treino…",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/26/de-muito-cru-no-cruzeiro-ao-sonho-da-selecao-igor-thiago-conta-bastidores-com-ancelotti-na-copa.ghtml",
+   "data": "2026-12-26T08:00:00+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Guardas do GOE apreendem adolescente após furto de cordão de ouro de turista em Copacabana",
-   "resumo": "Guardas municipais do Grupamento de Operações Especiais (GOE), que integram a Operação Tolerância Zero contra o Crime no Verão, apreenderam um adolescente de 17 anos…",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181314/guardas-do-goe-apreendem-adolescente-apos-furto-de-cordao-de-ouro-de-turista-em-copacabana",
-   "data": "2026-12-26T11:44:37-03:00",
+   "titulo": "Adolescente de 16 anos morre baleado na Cidade de Deus; família acusa PM",
+   "resumo": "Um adolescente de 16 anos morreu depois de ser baleado, na Cidade de Deus, na madrugada deste sábado (16). Familiares alegam que o disparo partiu de policiais…",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181324/adolescente-de-16-anos-morre-baleado-na-cidade-de-deus-familia-acusa-pm",
+   "data": "2026-12-26T15:04:22-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Nova Iguaçu oferece 21 bolsas de R$ 400 para monitores do preparatório municipal",
-   "resumo": "O município de Nova Iguaçu seleciona universitários cotistas para ministrar aulas e monitorias no preparatório gratuito de pré-vestibular e pré-técnico. São 21…",
-   "link": "https://ofluminense.com.br/nova-iguacu-preparatorio-21-bolsas-monitores-janeiro-2027/",
-   "data": "2026-12-26T11:08:17+00:00",
+   "titulo": "Saúde prepara ações de prevenção à mpox em aeroportos, festas e aplicativos",
+   "resumo": "O Ministério da Saúde anunciou uma articulação nacional para ampliar orientações sobre mpox em festas, aeroportos, hotéis, bares e plataformas digitais. O trabalho…",
+   "link": "https://ofluminense.com.br/mpox-saude-aeroportos-eventos-aplicativo-prevencao-dezembro-2026/",
+   "data": "2026-12-26T18:08:11+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Rússia volta a atacar Kiev após fim da trégua de Natal e deixa um morto",
-   "resumo": "",
-   "link": "https://jovempan.com.br/mundo/russia-volta-a-atacar-kiev-apos-fim-da-tregua-de-natal-e-deixa-um-morto/",
-   "data": null,
+   "titulo": "Cidade de São Paulo bate recorde de calor neste sábado com 37,2º",
+   "resumo": "Na sexta, a capital já tinha registrado o dia 25 de dezembro mais quente da história, ao marcar 36,6°C na estação Mirante de Santana",
+   "link": "https://jovempan.com.br/brasil/cidade-de-sao-paulo-bate-recorde-de-calor-neste-sabado-com-372o/",
+   "data": "2026-12-26T19:17:56+00:00",
    "cor": "#d71920"
   }
  ]
