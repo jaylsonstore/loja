@@ -1,27 +1,27 @@
 {
- "atualizado": "2026-12-27T16:56:53.790399+00:00",
+ "atualizado": "2026-12-27T21:24:18.414223+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "2 bombeiros morrem ao combater incêndio em loja na Zona Norte do Rio",
-   "resumo": "Dois bombeiros morrem e dois ficam feridos em incêndio na Zona Norte do RJ Dois bombeiros morreram em um incêndio que atinge uma loja de produtos domésticos, desde a…",
+   "titulo": "Dois bombeiros morrem durante combate a incêndio em loja no Rio",
+   "resumo": "",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/27/incendio-atinge-loja-no-meier.ghtml",
-   "data": "2026-12-27T13:54:50+00:00",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Sob avanço de facções no mercado de capitais, CVM tem núcleo antilavagem com apenas dois servidores",
+   "titulo": "Lelê Villar, jogadora de futebol de areia, volta ao Brasil após mais de um ano presa na Rússia",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/sob-avanco-de-faccoes-no-mercado-de-capitais-cvm-tem-nucleo-antilavagem-com-apenas-dois-servidores/",
+   "link": "https://www.estadao.com.br/esportes/lele-villar-brasileira-do-futebol-de-areia-volta-ao-pais-apos-mais-de-um-ano-presa-na-russia/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Avanços pontuais não podem ser confundidos com superação",
+   "titulo": "No apagar das luzes, presidente da Câmara ganha mais poder",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/ana-cristina-rosa/2026/12/o-novo-exige-compromisso.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/mais-poder-para-quem-preside-a-camara.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -35,18 +35,18 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Disputa por chips entre EUA e China pode ganhar força em 2027",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/27/pro/disputa-por-chips-entre-eua-e-china-pode-ganhar-forca-em-2027/",
-   "data": null,
+   "titulo": "Gemini ganha bloqueios contra tentativas de quebrar criptografia",
+   "resumo": "Google atualiza regras de uso e implementa barreiras nos modelos Carbon e Neon para impedir aplicações que comprometam sistemas de criptografia O post Gemini ganha…",
+   "link": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/gemini-ganha-bloqueios-contra-tentativas-de-quebrar-criptografia/",
+   "data": "2026-12-27T19:00:18+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "De camisa do ouro a figurinha: sala do Santuário de Aparecida vira memorial com itens da Rio 2016",
-   "resumo": "Fé no esporte: Santuário de Aparecida reúne memórias da Rio-2016 Fé e esporte são temas que fazem parte do cotidiano do Brasil. É o único país pentacampeão mundial de…",
-   "link": "https://ge.globo.com/olimpiadas/noticia/2026/12/27/de-camisa-do-ouro-a-figurinha-sala-do-santuario-de-aparecida-vira-memorial-com-itens-da-rio-2016.ghtml",
-   "data": "2026-12-27T15:24:01+00:00",
+   "titulo": "Deyverson reforça torcida pelo Vasco e revela propostas",
+   "resumo": "Anresf aponta conflito e abre prazo para o Vasco apresentar plano de remediação na SAF Deyverson está de saída da LDU e mira um retorno para o futebol brasileiro…",
+   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/deyverson-reforca-torcida-pelo-vasco-e-revela-propostas-do-futebol-brasileiro.ghtml",
+   "data": "2026-12-27T20:50:18+00:00",
    "cor": "#06aa48"
   },
   {
@@ -59,41 +59,41 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Porto Real realiza teste do pezinho em horário especial até quarta-feira",
-   "resumo": "Famílias com recém-nascidos em Porto Real podem realizar o teste do pezinho em horário especial durante o recesso de fim de ano. O atendimento ocorre na maternidade do…",
-   "link": "https://ofluminense.com.br/porto-real-teste-pezinho-26-30-dezembro-2026-maternidade/",
-   "data": "2026-12-27T15:09:06+00:00",
+   "titulo": "Elefante-marinho aparece em Camboinhas e área da praia é isolada",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/elefante-marinho-camboinhas-niteroi-area-isolada/",
+   "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "El Niño mais intenso desde 1950 traz calor recorde ao Brasil e caos na América Latina",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/do-calor-extremo-as-enchentes-mortais-como-o-el-nino-esta-castigando-a-america-latina/",
-   "data": null,
+   "titulo": "Justiça nega pedido do Novo para barrar uso de dinheiro público em shows da posse de Lula",
+   "resumo": "Ação popular assinada por 12 integrantes da legenda questiona acordos do governo federal e suplementação de R$ 15 milhões ao Ministério da Cultura",
+   "link": "https://jovempan.com.br/politica/justica-nega-pedido-do-novo-para-barrar-uso-de-dinheiro-publico-em-shows-da-posse-de-lula/",
+   "data": "2026-12-27T20:03:54+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Bombeiros resgatam moradores de prédio no Centro do Rio",
+   "titulo": "Calor extremo pode mudar o efeito de remédios e aumentar riscos para idosos",
    "resumo": "",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/27/incendio-predio-rio.ghtml",
+   "link": "https://g1.globo.com/saude/noticia/2026/12/27/calor-idosos-remedios.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "'Ficou evidente que temos de olhar também para fraudes e crimes', diz superintendente da CVM",
+   "titulo": "Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de Lelê Villar",
    "resumo": "",
-   "link": "https://www.estadao.com.br/einvestidor/direto-da-faria-lima/ficou-evidente-que-temos-de-olhar-tambem-para-fraudes-e-crimes-diz-superintendente-da-cvm/",
+   "link": "https://www.estadao.com.br/internacional/quem-e-sergei-cherkasov-espiao-russo-extraditado-pelo-brasil-em-troca-de-lele-villar-npr/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Temo que, por modernos demais, sejamos alvos fáceis",
+   "titulo": "Se algo correr mal por causa da IA, teremos sido bem estúpidos",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/o-perigo-que-vem-sabe-se-la-de-onde.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/mafalda-anjos/2026/12/ia-um-cataclismo-ao-virar-da-esquina.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -107,65 +107,65 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Calor intenso ameaça a saúde e reduz a produtividade no Brasil",
+   "titulo": "Disputa por chips entre EUA e China pode ganhar força em 2027",
    "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/27/ciencia-e-espaco/calor-intenso-ameaca-a-saude-e-reduz-a-produtividade-no-brasil/",
+   "link": "https://olhardigital.com.br/2026/12/27/pro/disputa-por-chips-entre-eua-e-china-pode-ganhar-forca-em-2027/",
    "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Vargas e Fornal são escolhidos melhores do vôlei na temporada",
-   "resumo": "Turquia (0) 20 x 17 (1) Brasil - Ace de Vargas a 103 km/h, e Brasil pede tempo A turca Melissa Vargas e o polonês Tomasz Fornal foram escolhidos os melhores do ano pela…",
-   "link": "https://ge.globo.com/volei/noticia/2026/12/27/vargas-e-fornal-sao-escolhidos-os-melhores-do-volei-na-temporada.ghtml",
-   "data": "2026-12-27T16:24:00+00:00",
+   "titulo": "Bahia anuncia espanhol do Grupo City como diretor de futebol",
+   "resumo": "Central do Mercado: Grêmio quer reforçar o meio-campo e libera zagueiro para o Bahia O espanhol Andreu Freixes é o novo diretor de futebol do Bahia. Ele foi anunciado…",
+   "link": "https://ge.globo.com/ba/futebol/times/bahia/noticia/2026/12/27/bahia-anuncia-espanhol-do-grupo-city-como-novo-diretor-de-futebol.ghtml",
+   "data": "2026-12-27T19:36:03+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "'Lidera Mulher' forma mais de 200 mulheres empreendedoras em São Gonçalo neste ano",
-   "resumo": "Para impulsionar o empreendimento de mulheres da cidade, o programa Lidera Mulher de São Gonçalo teve mais um ano de sucesso. Em 2026, foram formadas mais 266 novas…",
-   "link": "https://www.osaogoncalo.com.br/sao-goncalo/181347/lidera-mulher-forma-mais-de-200-mulheres-empreendedoras-em-sao-goncalo-neste-ano",
-   "data": "2026-12-27T13:42:14-03:00",
+   "titulo": "Milhares de cariocas sofrem quinto dia de calor extremo sem energia",
+   "resumo": "Milhares de pessoas atravessam os dias de calor extremo no Rio de Janeiro sem energia elétrica em suas casas. Segundo o painel de ocorrências da concessionária Light…",
+   "link": "https://www.osaogoncalo.com.br/geral/181348/milhares-de-cariocas-sofrem-quinto-dia-de-calor-extremo-sem-energia",
+   "data": "2026-12-27T14:11:00-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Agetransp suspende prazos processuais administrativos até 20 de janeiro",
-   "resumo": "A Agetransp comunicou às concessionárias e permissionárias de transportes e rodovias do Rio de Janeiro que os prazos processuais administrativos estão suspensos até 20…",
-   "link": "https://ofluminense.com.br/agetransp-suspensao-prazos-processuais-administrativos-20-janeiro-2027/",
-   "data": "2026-12-27T15:09:09+00:00",
+   "titulo": "Coppe/UFRJ seleciona candidatos a 40 vagas em nanotecnologia",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/coppe-ufrj-40-vagas-mestrado-doutorado-engenharia-nanotecnologia-2027/",
+   "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Último domingo do ano tem Rio a 43°C e chuvas pelo país; veja a previsão",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/ultimo-domingo-do-ano-tem-rio-a-43c-e-chuvas-pelo-pais-veja-a-previsao/",
-   "data": null,
+   "titulo": "Após intimação da Justiça, EBC diz que avalia exibir show de Roger Waters na posse de Lula",
+   "resumo": "Estatal afirma que não será responsável pela geração do sinal dos shows e que prestará esclarecimentos à Justiça Federal dentro do prazo legal",
+   "link": "https://jovempan.com.br/politica/apos-intimacao-da-justica-ebc-diz-que-avalia-exibir-show-de-roger-waters-na-posse-de-lula/",
+   "data": "2026-12-27T18:24:29+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Incêndio em casa de repouso em SP mata um idoso e deixa 4 feridos",
+   "titulo": "De quanta água o corpo precisa por dia e por que ela é tão importante?",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/incendio-em-casa-de-repouso-deixa-um-idoso-morto-e-quatro-feridos-na-zona-leste-de-sp.ghtml",
+   "link": "https://g1.globo.com/saude/noticia/2026/12/27/agua-organismo.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "PF diz que Paulo Guedes ampliou atuação em empresa investigada após restrição da CVM",
+   "titulo": "Quem é Lelê Villar? Brasileira presa na Rússia já foi terceira melhor do mundo no futebol de areia",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-diz-que-paulo-guedes-ampliou-atuacao-em-empresa-investigada-apos-restricao-da-cvm/",
+   "link": "https://www.estadao.com.br/esportes/futebol/quem-e-lele-villar-brasileira-presa-na-russia-terceira-melhor-do-mundo-futebol-de-areia-npres/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Ancelotti está em home office no Canadá, bem longe do Brasil",
+   "titulo": "Temo que, por modernos demais, sejamos alvos fáceis",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/ancelotti-em-home-office-bem-longe-do-brasil.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/o-perigo-que-vem-sabe-se-la-de-onde.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -179,65 +179,65 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Seis países registram ataques cibernéticos em sequência no Natal",
-   "resumo": "Casos no Canadá, Austrália, Coreia do Sul, Itália, EUA e China incluem dados expostos, fraudes em pagamentos e roubo de dinheiro O post Seis países registram ataques…",
-   "link": "https://olhardigital.com.br/2026/12/27/seguranca/seis-paises-registram-ataques-ciberneticos-em-sequencia-no-natal/",
-   "data": "2026-12-27T14:49:18+00:00",
+   "titulo": "A Apple adiou dois recursos de IA do Apple Watch por privacidade",
+   "resumo": "Entenda o contraste entre a IA individual da Apple e o avanço de agentes corporativos de Google, Microsoft e OpenAI nas empresas O post A Apple adiou dois recursos de IA…",
+   "link": "https://olhardigital.com.br/2026/12/27/inteligencia-artificial/a-apple-adiou-dois-recursos-de-ia-do-apple-watch-por-privacidade/",
+   "data": "2026-12-27T17:38:32+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Cruzeiro vence o Botafogo de virada no NBB",
-   "resumo": "Cruzeiro 91 x 77 Botafogo | Melhores momentos | 12ª rodada | NBB 2026/27 O Cruzeiro segue vivo na busca por uma vaga na Copa Super 8. Neste domingo, a equipe mineira…",
-   "link": "https://ge.globo.com/basquete/nbb/noticia/2026/12/27/cruzeiro-vence-o-botafogo-de-virada-no-nbb.ghtml",
-   "data": "2026-12-27T16:21:04+00:00",
+   "titulo": "Mirassol se reapresenta para a temporada de 2027",
+   "resumo": "Trocas entre Mirassol e Novorizontino geram polêmica, mas são comuns na região O Mirassol se reapresentou neste domingo para iniciar a preparação para a temporada de…",
+   "link": "https://ge.globo.com/sp/tem-esporte/futebol/times/mirassol/noticia/2026/12/27/mirassol-se-reapresenta-para-a-temporada-de-2027.ghtml",
+   "data": "2026-12-27T19:36:40+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "O ponta-direita Adson pode deixar o Vasco",
-   "resumo": "Segundo o jornalista Venê Casagrande, mais um jogador está de saída do Cruz-Maltino. O nome da vez é do ponta canhoto Adson, de 26 anos, que tem acordo de empréstimo…",
-   "link": "https://www.osaogoncalo.com.br/vasco/181346/o-ponta-direita-adson-pode-deixar-o-vasco",
-   "data": "2026-12-27T13:37:10-03:00",
+   "titulo": "'Lidera Mulher' forma mais de 200 mulheres empreendedoras em São Gonçalo neste ano",
+   "resumo": "Para impulsionar o empreendimento de mulheres da cidade, o programa Lidera Mulher de São Gonçalo teve mais um ano de sucesso. Em 2026, foram formadas mais 266 novas…",
+   "link": "https://www.osaogoncalo.com.br/sao-goncalo/181347/lidera-mulher-forma-mais-de-200-mulheres-empreendedoras-em-sao-goncalo-neste-ano",
+   "data": "2026-12-27T13:42:14-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "UFF abre seleção para professor de Direito em Macaé com salário de R$ 6,1 mil",
-   "resumo": "A Universidade Federal Fluminense selecionará um professor substituto de Direito Público e Privado em Macaé, com jornada de 40 horas por semana e remuneração de R$…",
-   "link": "https://ofluminense.com.br/uff-macae-professor-substituto-direito-publico-privado-edital-170-2026/",
-   "data": "2026-12-27T15:09:08+00:00",
+   "titulo": "Faperj abre edital para pesquisadores do Rio realizarem intercâmbio na França",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/faperj-franca-mobilidade-internacional-2027-inscricoes-17-fevereiro/",
+   "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Inmet emite alerta vermelho de onda de calor para 11 estados; veja as cidades",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/inmet-alerta-vermelho-onda-de-calor-27-12-2026/",
-   "data": null,
+   "titulo": "Inmet estende alerta de 'grande perigo' para onda de calor até terça-feira",
+   "resumo": "Aviso anterior terminaria às 18h desta segunda-feira (28); segundo o órgão, se espera temperatura 5ºC acima da média por período maior do que 5 dias",
+   "link": "https://jovempan.com.br/brasil/inmet-estende-alerta-de-grande-perigo-para-onda-de-calor-ate-terca-feira/",
+   "data": "2026-12-27T17:11:16+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Queda de balão provoca incêndio em terminal de ônibus de SP",
+   "titulo": "Incêndio em casa de repouso em SP mata idoso e deixa 4 feridos",
    "resumo": "",
-   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/queda-de-balao-provoca-incendio-no-terminal-sao-mateus-na-zona-leste-de-sp.ghtml",
+   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/incendio-em-casa-de-repouso-deixa-um-idoso-morto-e-quatro-feridos-na-zona-leste-de-sp.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Câmara aprova punição a bancos por discriminação de políticos e investigados",
+   "titulo": "Relembre o caso de Lelê Villar, atleta brasileira que ficou mais de um ano presa na Rússia",
    "resumo": "",
-   "link": "https://www.estadao.com.br/economia/camara-aprova-punicao-a-bancos-por-discriminacao-de-politicos-e-investigados/",
+   "link": "https://www.estadao.com.br/esportes/relembre-o-caso-de-lele-villar-atleta-brasileira-que-ficou-mais-de-um-ano-presa-na-russia/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "A simbiose pode ser mais relevante que a competição",
+   "titulo": "Urge um pacto, pois 2027 pode ser o ano da superinteligência",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/cooperacao.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/2027-sera-o-ano-da-superinteligencia.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -251,65 +251,65 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Casos de Síndrome Respiratória Aguda Grave aumentam em seis estados e oito capitais",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/26/medicina-e-saude/casos-de-sindrome-respiratoria-aguda-grave-aumentam-em-seis-estados-e-oito-capitais/",
-   "data": null,
+   "titulo": "Seis países registram ataques cibernéticos em sequência no Natal",
+   "resumo": "Casos no Canadá, Austrália, Coreia do Sul, Itália, EUA e China incluem dados expostos, fraudes em pagamentos e roubo de dinheiro O post Seis países registram ataques…",
+   "link": "https://olhardigital.com.br/2026/12/27/seguranca/seis-paises-registram-ataques-ciberneticos-em-sequencia-no-natal/",
+   "data": "2026-12-27T14:49:18+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "João Pedro faz hat-trick, e Chelsea bate o Coventry na Premier League",
-   "resumo": "Brasileiro, que ficou dois meses parado por lesão, brilha e garante vitória. Porém, deixa o campo com dores",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/coventry-city-Chelsea.ghtml",
-   "data": "2026-12-27T16:38:39+00:00",
+   "titulo": "Santa Cruz anuncia contratação de zagueiro ex-América-MG",
+   "resumo": "Sei tudo sobre o meu rival: torcedores do Santa Cruz respondem quis sobre Sport e Náutico O Santa Cruz anunciou neste domingo mais uma contratação para 2027. Trata-se do…",
+   "link": "https://ge.globo.com/pe/futebol/times/santa-cruz/noticia/2026/12/27/santa-cruz-anuncia-contratacao-de-zagueiro-ricardo-silva-ex-america-mg.ghtml",
+   "data": "2026-12-27T21:13:42+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Loja pega fogo desde a madrugada e dois bombeiros ficam feridos",
-   "resumo": "A loja Casa & Lazer, na Rua Dias da Cruz, no Méier, pegou fogo na manhã deste domingo (27). Dois bombeiros ficaram feridos enquanto trabalhavam para conter as chamas.O…",
-   "link": "https://www.osaogoncalo.com.br/geral/181345/loja-pega-fogo-desde-a-madrugada-e-dois-bombeiros-ficam-feridos",
-   "data": "2026-12-27T13:24:54-03:00",
+   "titulo": "O ponta-direita Adson pode deixar o Vasco",
+   "resumo": "Segundo o jornalista Venê Casagrande, mais um jogador está de saída do Cruz-Maltino. O nome da vez é do ponta canhoto Adson, de 26 anos, que tem acordo de empréstimo…",
+   "link": "https://www.osaogoncalo.com.br/vasco/181346/o-ponta-direita-adson-pode-deixar-o-vasco",
+   "data": "2026-12-27T13:37:10-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Feira de artesanato de Macaé segue até quarta na orla dos Cavaleiros",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/macae-feira-artesanato-reveillon-cavaleiros-janeiro-2027/",
-   "data": null,
+   "titulo": "São Gonçalo autoriza mais R$ 25,99 milhões para o Fundo Municipal de Saúde",
+   "resumo": "Quatro decretos publicados em edição extraordinária do Diário Oficial de São Gonçalo, em 23 de dezembro, autorizam R$ 25,99 milhões em créditos suplementares para o…",
+   "link": "https://ofluminense.com.br/sao-goncalo-saude-25-99-milhoes-creditos-decretos-extraordinarios-23-dezembro-2026/",
+   "data": "2026-12-27T18:12:38+00:00",
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Balão causa incêndio, interdita Terminal São Mateus e altera 15 linhas; veja lista",
-   "resumo": "Linhas que atendem nessas plataformas estão atendendo do lado externo do terminal, na Praça Felisberto Fernandes da Silva",
-   "link": "https://jovempan.com.br/brasil/balao-causa-incendio-interdita-terminal-sao-mateus-e-altera-15-linhas-veja-lista/",
-   "data": "2026-12-27T14:41:11+00:00",
+   "titulo": "Lelê Villar retorna ao Brasil após acordo diplomático com Rússia",
+   "resumo": "A brasileira foi condenada a cinco anos e dois meses de prisão por contrabando e porte de droga ao ser detida com 6,13 gramas de haxixe para uso pessoal",
+   "link": "https://jovempan.com.br/brasil/lele-villar-retorna-ao-brasil-apos-acordo-diplomatico-com-russia/",
+   "data": "2026-12-27T19:26:28+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Uma idosa e vizinho que ajudou no resgate seguem internados",
-   "resumo": "Cilindros de oxigênio podem ter agravado incêndio que matou 14 em lar de idosos em SC Cinco dos sete feridos internados após o incêndio na Casa de Repouso Lírio do…",
-   "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/feridos-recebem-alta-apos-incendio-que-matou-14-em-lar-de-idosos-em-porto-belo.ghtml",
-   "data": "2026-12-27T13:32:00+00:00",
+   "titulo": "Prefeitura concedeu licença menos de dois meses antes de incêndio",
+   "resumo": "Idosa morre e quatro ficam feridos em incêndio em casa de repouso em SP A Prefeitura de São Paulo concedeu uma licença de funcionamento ao Residencial Novo Amanhecer…",
+   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/prefeitura-de-sp-deu-licenca-a-casa-de-repouso-menos-de-dois-meses-antes-de-incendio-que-matou-idosa.ghtml",
+   "data": "2026-12-27T19:05:51+00:00",
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "CVM prepara regras para fiscalizar operações com ativos digitais e combater crimes financeiros",
+   "titulo": "Rússia lança mísseis contra a Ucrânia após fim da trégua de Natal",
    "resumo": "",
-   "link": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/o-que-acontece-com-o-sigilo-das-operacoes-na-blockchain-cvm-prepara-nova-fiscalizacao/",
+   "link": "https://www.estadao.com.br/internacional/russia-lanca-misseis-contra-a-ucrania-apos-fim-da-tregua-de-natal-npr/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Menos popular, Paz tenta mudar economia da Bolívia",
+   "titulo": "Ancelotti está em modo home office, bem longe do Brasil",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/com-popularidade-em-queda-paz-tenta-mudar-economia-da-bolivia.shtml",
+   "link": "https://www1.folha.uol.com.br/blogs/o-mundo-e-uma-bola/2026/12/ancelotti-em-home-office-bem-longe-do-brasil.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -323,18 +323,90 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Estrela faminta é flagrada pelo Hubble devorando a atmosfera de planeta",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/26/ciencia-e-espaco/estrela-faminta-e-flagrada-pelo-hubble-devorando-a-atmosfera-de-planeta/",
-   "data": null,
+   "titulo": "China conclui investigações comerciais contra os EUA, mas não revela resultados",
+   "resumo": "A China anunciou neste domingo (27) que concluiu duas investigações sobre barreiras comerciais impostas pelos Estados Unidos, mas decidiu não divulgar as conclusões por…",
+   "link": "https://olhardigital.com.br/2026/12/27/pro/china-conclui-investigacoes-comerciais-contra-os-eua-mas-nao-revela-resultados/",
+   "data": "2026-12-27T20:51:55+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "De artilheiro a falhas bizarras: veja quem foi destaque positivo e negativo do Botafogo em 2026",
-   "resumo": "Após rebaixamento para Série B, Botafogo se reapresenta hoje O rebaixamento do Botafogo para a Série B do Brasileirão marcou uma temporada de contrastes. O desempenho…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/de-artilheiro-a-falhas-bizarras-veja-quem-foi-destaque-positivo-e-negativo-do-botafogo-em-2026.ghtml",
-   "data": "2026-12-27T16:00:00+00:00",
+   "titulo": "Líder Arsenal só empata com o Crystal Palace e vê o City diminuir vantagem",
+   "resumo": "Líder da Premier League joga mal fora de casa e tropeça diante de rival da zona de rebaixamento",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/crystal-palace-Arsenal.ghtml",
+   "data": "2026-12-27T21:08:58+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Dois bombeiros morrem em incêndio em loja no Méier",
+   "resumo": "A loja Casa & Lazer, na Rua Dias da Cruz, no Méier, pegou fogo na manhã deste domingo (27). Dois bombeiros morreram e um ficou ferido enquanto trabalhavam para conter as…",
+   "link": "https://www.osaogoncalo.com.br/geral/181345/dois-bombeiros-morrem-em-incendio-em-loja-no-meier",
+   "data": "2026-12-27T13:24:54-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Inmet emite alerta de calor extremo até terça-feira, incluindo Rio de Janeiro",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/inmet-alerta-calor-extremo-29-dezembro-2026-rio-tempestade-umidade/",
+   "data": null,
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Balão causa incêndio, interdita Terminal São Mateus e altera 15 linhas; veja lista",
+   "resumo": "",
+   "link": "https://jovempan.com.br/brasil/balao-causa-incendio-interdita-terminal-sao-mateus-e-altera-15-linhas-veja-lista/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Queda de balão provoca incêndio em terminal de ônibus de SP",
+   "resumo": "",
+   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/27/queda-de-balao-provoca-incendio-no-terminal-sao-mateus-na-zona-leste-de-sp.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "O governo do presidente Donald Trump apresentaria uma invasão militar a Cuba como demonstração de força no hemisfério, mas poderia colher um saldo negativo. Foto: Joe Raedle/AFP",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/internacional/oliver-stuenkel/ataque-dos-eua-contra-cuba-seria-excelente-noticia-para-moscou-e-pequim/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Atleta Lelê Villar é libertada de prisão na Rússia após ter sido expulsa e voa para Vitória",
+   "resumo": "A jogadora Letícia \"Lelê\" Villar, 33, encarcerada em uma das piores prisões da Rússia , está embarcando em um voo para Vitória (ES), onde vivia com a família, após ser…",
+   "link": "https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
+   "data": "2026-12-27T14:30:00-03:00",
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Relógios de luxo em GTA 6: localização dos 34 espalhados pelo mapa",
+   "resumo": "GTA 6 esconde 34 relógios de luxo que podem ser coletados em Leonida. Além de fazerem parte dos \"Estilos Descobertos\", necessários para alcançar a Platina do jogo, os…",
+   "link": "https://www.techtudo.com.br/guia/2026/12/relogios-de-luxo-em-gta-6-localizacao-dos-34-espalhados-pelo-mapa-edjogos.ghtml",
+   "data": "2026-12-27T04:01:00+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Calor extremo pode alterar efeito de medicamentos e aumentar riscos para idosos",
+   "resumo": "Calor extremo pode alterar ação de medicamentos, intensificar efeitos colaterais e aumentar riscos para idosos e pessoas com doenças crônicas O post Calor extremo pode…",
+   "link": "https://olhardigital.com.br/2026/12/27/medicina-e-saude/calor-extremo-pode-alterar-efeito-de-medicamentos-e-aumentar-riscos-para-idosos/",
+   "data": "2026-12-27T19:18:18+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Manchester United vence Forest e deixa zona de rebaixamento",
+   "resumo": "Em Old Trafford, time de Pochettino marca com Tielemans e Rashford e passa sem sofrer gols pela primeira vez na Premier League",
+   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/27-12-2026/Manchesterunited-nottingham-forest.ghtml",
+   "data": "2026-12-27T20:40:02+00:00",
    "cor": "#06aa48"
   },
   {
@@ -347,73 +419,9 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Maracanã inicia instalação do novo gramado para 2027",
+   "titulo": "Mais de 30 mil unidades da Light estavam sem energia no estado neste domingo",
    "resumo": "",
-   "link": "https://ofluminense.com.br/maracana-inicia-instalacao-novo-gramado-27-dezembro-2026/",
-   "data": null,
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Veja vídeo do incêndio no Terminal São Matheus, em SP",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/queda-de-balao-provoca-incendio-em-edificacao-comercial-em-sao-matheus-em-sp/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Neta lamenta morte de idosa com Alzheimer: 'Começou a me reconhecer'",
-   "resumo": "",
-   "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/27/comecou-a-me-reconhecer-de-novo-diz-neta-de-idosa-morta-em-incendio-em-lar-de-idosos.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Advogado foi preso como resultado de operação deflagrada contra 15 pessoas. Foto: Ricardo Stuckert/PR",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Um ano após reestruturação, Correios enfrentam desafio com pessoal e agências",
-   "resumo": "Um ano após o pontapé inicial em seu plano de recuperação , os Correios conseguiram um fôlego de curto prazo para reequilibrar o caixa, mas a empresa enfrenta o desafio…",
-   "link": "https://www1.folha.uol.com.br/mercado/2026/12/um-ano-apos-reestruturacao-correios-enfrentam-desafio-com-pessoal-e-agencias.shtml",
-   "data": "2026-12-27T12:12:00-03:00",
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Android em 2027: seis mudanças que vão moldar os celulares no próximo ano",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/27/carros-e-tecnologia/android-em-2027-seis-mudancas-que-vao-moldar-os-celulares-no-proximo-ano/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Botafogo tenta Lavega, do Flu, para abater dívida por Savarino",
-   "resumo": "Aos 19 min do 2º tempo - gol de dentro da área de Lavega do Coritiba contra o Bahia Depois de fracassar nas tentativas de contratar Samuel Xavier, que está a caminho do…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/27/botafogo-tenta-lavega-do-fluminense-para-abater-divida-por-savarino.ghtml",
-   "data": "2026-12-27T05:00:01+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
-   "resumo": "A Polícia Federal (PF) prendeu no sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado por incitar um atentado contra o presidente Luiz Inácio Lula da Silva…",
-   "link": "https://www.osaogoncalo.com.br/politica/181343/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
-   "data": "2026-12-27T12:28:22-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Vasco encaminha dez saídas na reformulação para 2027",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/vasco-dez-saidas-reformulacao-elenco-2027/",
+   "link": "https://ofluminense.com.br/light-30519-unidades-sem-energia-rio-27-dezembro-2026-calor/",
    "data": null,
    "cor": "#1b3f8b"
   },
