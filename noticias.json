@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-31T10:37:54.688838+00:00",
+ "atualizado": "2026-12-31T18:37:44.177411+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "Marina rebate Lula após perder ministério: 'Não posso concordar que estou cansada'",
+   "titulo": "Réveillon terá calor em grande parte do Brasil e risco de chuva; veja previsão",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/31/reveillon-tera-calor-em-grande-parte-do-brasil-e-risco-de-chuva-em-algumas-capitais-veja-a-previsao-para-a-virada.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
@@ -19,10 +19,82 @@
   },
   {
    "fonte": "Folha",
-   "titulo": "Debate sobre a economia de Lula e Trabuco pode melhorar",
-   "resumo": "A vitória de Lula nas eleições presidenciais foi recebida com frustração e contrariedade por amplos setores do mercado financeiro , que haviam apostado no triunfo de…",
-   "link": "https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml",
-   "data": "2026-12-31T04:02:00-03:00",
+   "titulo": "Quanto vale para o presidente Lula a cabeça de Marina Silva?",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "App da Caixa está fora do ar no último dia de apostas da Mega",
+   "resumo": "O aplicativo da Caixa Econômica Federal está fora do ar nesta quinta-feira (31), último dia útil do ano. A instabilidade foi registrada pelo site de monitoramento de…",
+   "link": "https://www.techtudo.com.br/noticias/2026/12/app-da-caixa-esta-fora-do-ar-nesta-quinta-31-ultimo-dia-do-ano-edapps.ghtml",
+   "data": "2026-12-31T17:10:13+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Mega da virada: até que horas posso apostar?",
+   "resumo": "Para este ano, a Caixa estima que o prêmio da Mega-Sena da Virada alcançará o maior valor da história O post Mega da virada: até que horas posso apostar? apareceu…",
+   "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-ate-que-horas-posso-apostar/",
+   "data": "2026-12-31T16:00:00+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Corinthians vende André ao Napoli; saiba o valor",
+   "resumo": "Veja lances do volante André pelo Corinthians O Corinthians fechou a venda do volante André ao Napoli, da Itália, por 11 milhões de euros (cerca de R$ 66,5 milhões na…",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/corinthians-fecha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml",
+   "data": "2026-12-31T14:13:04+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Em defesa do Consumidor e da Família",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Niterói sanciona orçamento de R$ 7,48 bilhões para 2027",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/niteroi-lei-4199-orcamento-2027-748-bilhoes/",
+   "data": null,
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Com sinais de mais pragmatismo, Lula chega a 2027 de olho nas contas públicas, no custo de vida e na governabilidade",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/com-sinais-de-mais-pragmatismo-lula-chega-a-2027-de-olho-nas-contas-publicas-no-custo-de-vida-e-na-governabilidade/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Vai beber? O que comer antes (e depois) para evitar a ressaca",
+   "resumo": "",
+   "link": "https://g1.globo.com/saude/noticia/2026/12/31/vai-beber-na-festa-de-ano-novo-o-que-comer-antes-e-depois-para-evitar-a-ressaca.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Lula recebe saraivada de críticas na internet após escantear Marina Silva e chamá-la de 'cansada’",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-silva-e-chama-la-de-cansada/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "O dia da agonia do cronista: empatar o jogo com o ano novo",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/ruycastro/2026/12/escolha-o-seu-ano-novo.shtml",
+   "data": null,
    "cor": "#00618a"
   },
   {
@@ -36,89 +108,17 @@
   {
    "fonte": "Olhar Digital",
    "titulo": "O que mudou na sua internet em 2026 – e o que ainda vem por aí em 2027",
-   "resumo": "Contas de adolescentes ganharam travas e as big techs vão pagar um novo tributo; entenda o que já vale e o que ainda depende de decisão O post O que mudou na sua…",
+   "resumo": "",
    "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/o-que-mudou-na-sua-internet-em-2026-e-o-que-ainda-vem-por-ai-em-2027/",
-   "data": "2026-12-31T07:03:00+00:00",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Resumo da Central: novidades no Botafogo e o futuro de Carrascal",
-   "resumo": "Central do Mercado: Fluminense encaminha venda de Riquelme ao Bragantino O mercado da bola segue com suas movimentações, mesmo nos últimos dias de 2026. O Botafogo foi o…",
-   "link": "https://ge.globo.com/pe/futebol/noticia/2026/12/30/resumo-da-central-botafogo-anuncia-tres-gremio-fecha-com-melk-e-carrascal-fala-sobre-futuro-no-fla.ghtml",
-   "data": "2026-12-30T23:00:18+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Em defesa do Consumidor e da Família",
+   "titulo": "Nove atletas encerram contrato com o Corinthians; veja quem são",
    "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/em-defesa-do-consumidor-e-da-familia",
+   "link": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/nove-jogadores-encerram-contrato-com-o-corinthians-veja-quem-pode-seguir-em-2027.ghtml",
    "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "São João da Barra intensifica fiscalização de estacionamento com guincho",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/sao-joao-da-barra-fiscalizacao-estacionamento-guincho-31-dezembro-2026/",
-   "data": null,
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Lula amplia espaço do Centrão, entrega Fazenda ao mercado e deixa PDT e PSOL fora do governo",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/lula-amplia-espaco-do-centrao-entrega-fazenda-ao-mercado-e-deixa-pdt-e-psol-fora-do-governo/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Lula quer atuação internacional para Marina",
-   "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Ferramenta do Estadão mostra quem são os ministros escolhidos por Lula; saiba mais sobre eles",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/cotados-ministerios-estatais-governo-lula-4/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "País ainda pode evitar perda maior de emprego em 2027",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-pode-dar-certo-em-2027.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Está difícil dormir no calor? 5 produtos para deixar as noites mais frescas",
-   "resumo": "Você rola de um lado para o outro na cama, abre a janela na esperança de que entre um ventinho e, mesmo assim, não para de suar. Nas noites mais quentes do verão, até…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/esta-dificil-dormir-no-calor-5-produtos-para-deixar-as-noites-mais-frescas-edqualcomprarie.ghtml",
-   "data": "2026-12-31T09:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Resumo do OD: FBI ajuda Google; Anthropic quase invadida; Grok “usa” IA rival",
-   "resumo": "E mais: algoritmos de criptografia vulneráveis; Snapchat faz acordo; Diretor da Meta se desculpa O post Resumo do OD: FBI ajuda Google; Anthropic quase invadida; Grok…",
-   "link": "https://olhardigital.com.br/2026/12/31/seguranca/resumo-do-od-fbi-ajuda-google-anthropic-quase-invadida-grok-usa-ia-rival/",
-   "data": "2026-12-31T09:00:00+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Barca: Botafogo anuncia saídas de cinco jogadores",
-   "resumo": "Rizek: \"O Botafogo é a grande decepção do ano no futebol brasileiro\" O Botafogo anunciou na noite desta quarta-feira as saídas de cinco jogadores do elenco de 2026…",
-   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/30/botafogo-anuncia-as-saidas-de-allan-edenilson-junior-santos-marcal-e-tiquinho-soares.ghtml",
-   "data": "2026-12-31T00:32:10+00:00",
    "cor": "#06aa48"
   },
   {
@@ -131,169 +131,97 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Alagoas registra 23 casos de mpox e 37 suspeitas estão em investigação",
-   "resumo": "A rede de hospitais universitários divulgou nesta quarta-feira um novo balanço de mpox em Alagoas, que soma 23 casos confirmados até 28 de dezembro e outras 37 suspeitas…",
-   "link": "https://ofluminense.com.br/alagoas-mpox-23-casos-37-suspeitas-alerta-infectologistas-dezembro-2026/",
-   "data": "2026-12-30T23:10:57+00:00",
+   "titulo": "São Gonçalo prorroga contrato de R$ 4,16 milhões para diagnósticos do SUS",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/sao-goncalo-prorroga-contrato-diagnosticos-sus-4-milhoes-2027/",
+   "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Lula anuncia mais 21 ministros e fecha Esplanada com 41 nomes",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/lula-anuncia-mais-21-ministros-e-fecha-esplanada-com-41-nomes-veja-a-lista-completa/",
-   "data": null,
+   "titulo": "Presidente escolhe atuais chefes de Estado-Maior para comandar as Forças Armadas no 4º mandato",
+   "resumo": "Arthur Bettega Corrêa assumirá a Marinha, Francisco Montenegro Júnior ficará à frente do Exército e Walcyr Araujo comandará a Aeronáutica; militares foram recebidos pelo…",
+   "link": "https://jovempan.com.br/politica/lula-escolhe-atuais-chefes-de-estado-maior-para-comandar-as-forcas-armadas-no-quarto-mandato/",
+   "data": "2026-12-31T15:42:38+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Viana vai assumir Meio Ambiente apesar da pressão por Marina",
+   "titulo": "Fechar cortinas, trocar roupa de cama: como deixar a casa mais fresca no calorão",
    "resumo": "",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-escolhe-jorge-viana-como-futuro-ministro-do-meio-ambiente-saiba-quem-e.ghtml",
+   "link": "https://g1.globo.com/guia/guia-de-compras/casa/como-deixar-a-casa-mais-fresca-no-calor-veja-o-que-funciona-e-o-que-evitar.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Renata Cafardo: Fonteles, agora no MEC, e 'Rafaboys' são os nomes por trás do salto na educação no Piauí",
+   "titulo": "Rafael Fonteles diz que recebeu 'chamado' de Lula para justificar troca do governo do Piauí pelo MEC",
    "resumo": "",
-   "link": "https://www.estadao.com.br/educacao/renata-cafardo/fonteles-agora-no-mec-e-rafaboys-sao-os-nomes-por-tras-do-salto-na-educacao-no-piaui/",
+   "link": "https://www.estadao.com.br/politica/rafael-fonteles-diz-que-recebeu-chamado-de-lula-para-justificar-troca-do-governo-do-piaui-pelo-mec-npr/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "No dia 30 de dezembro de 2025, o caso Master chegava ao ápice",
+   "titulo": "Cibersegurança e negócios: as minhas dez previsões para 2027",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/e-ano-novo-para-o-escandalo-do-master.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/rodrigo-tavares/2026/12/as-minhas-dez-previsoes-para-2027.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Ano novo, casa inteligente: 6 produtos para automatizar sua rotina em 2027",
-   "resumo": "Começar 2027 com uma casa inteligente não significa, necessariamente, trocar os eletrodomésticos ou fazer uma grande reforma. Com os acessórios certos, é possível…",
-   "link": "https://www.techtudo.com.br/listas/2026/12/ano-novo-casa-inteligente-produtos-para-automatizar-sua-rotina-em-2027-edqualcomprarie.ghtml",
-   "data": "2026-12-31T06:00:00+00:00",
+   "titulo": "App e site Loterias Caixa fora do ar: até que horas pode apostar na Mega?",
+   "resumo": "O aplicativo e o site das Loterias Caixa enfrentam instabilidade nesta quinta-feira (31) e preocupam os apostadores que deixaram para dar seus lances na Mega da Virada…",
+   "link": "https://www.techtudo.com.br/noticias/2026/12/app-loterias-caixa-fora-do-ar-ate-que-horas-pode-apostar-na-mega-edapps.ghtml",
+   "data": "2026-12-31T18:01:18+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "EUA identificam algoritmos de criptografia vulneráveis e alertam para riscos à segurança digital",
-   "resumo": "Alerta envolve tecnologias usadas para proteger comunicações e informações na internet e reforça a necessidade de modernizar sistemas de segurança digital O post EUA…",
-   "link": "https://olhardigital.com.br/2026/12/30/seguranca/eua-identificam-algoritmos-de-criptografia-vulneraveis-e-alertam-para-riscos-a-seguranca-digital/",
-   "data": "2026-12-31T00:16:02+00:00",
+   "titulo": "Bancos da Europa e Ásia reforçam segurança digital após onda de ataques cibernéticos",
+   "resumo": "Uso de inteligência artificial por hackers, em ataques recentes, aumenta preocupação de governos e autoridades reguladoras O post Bancos da Europa e Ásia reforçam…",
+   "link": "https://olhardigital.com.br/2026/12/31/pro/bancos-buscam-seguranca-digital/",
+   "data": "2026-12-31T14:24:25+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Veja os brasileiros com mais gols nas top-5 ligas da Europa",
-   "resumo": "Raphinha marca, e Barcelona vence o City na Champions A quarta-feira encerrou 2026 para os clubes que disputam os cinco principais campeonatos nacionais da Europa com a…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/veja-os-brasileiros-com-mais-gols-nas-top-5-ligas-da-europa-com-raphinha-no-topo-veja-lista.ghtml",
-   "data": "2026-12-31T03:00:01+00:00",
+   "titulo": "Inter acerta contratação de comentarista da Globo",
+   "resumo": "De saída do Internacional, Rochet acerta com o Inter Miami e jogará ao lado de Messi O Inter acertou a contratação do ex-zagueiro Danny Morais para as categorias de…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/inter-acerta-contratacao-de-danny-morais-para-as-categorias-de-base.ghtml",
+   "data": "2026-12-31T16:13:32+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim em Copacabana",
+   "titulo": "PM reforça policiamento nas rodovias estaduais durante o Réveillon",
    "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181400/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim-em-copacabana",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181411/pm-reforca-policiamento-nas-rodovias-estaduais-durante-o-reveillon",
    "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Anvisa determina recolhimento de produtos de limpeza e proíbe cosméticos",
-   "resumo": "A Anvisa determinou nesta quarta-feira o recolhimento de todos os saneantes fabricados pela Aerz Química Industrial, após fiscalização sanitária no Rio Grande do Sul. A…",
-   "link": "https://ofluminense.com.br/anvisa-recolhimento-aerz-goyazlimp-ya-cosmeticos-dezembro-2026/",
-   "data": "2026-12-30T23:10:56+00:00",
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Quem é quem na Esplanada: conheça os 41 ministros do novo governo",
+   "titulo": "Niterói determina retomada de contrato da passarela da Ilha do Tibau",
    "resumo": "",
-   "link": "https://jovempan.com.br/politica/quem-e-quem-na-esplanada-de-lula-conheca-os-41-ministros-do-novo-governo/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Mega da Virada 2026: apostas terminam hoje às 22h; saiba como fazer",
-   "resumo": "",
-   "link": "https://g1.globo.com/loterias/noticia/2026/12/31/mega-da-virada-2026-prazo-para-apostas-termina-hoje-veja-o-horario.ghtml",
-   "data": null,
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Coluna do Estadão: Posse será 'a toque de caixa' no Planalto, mas Lula pretende prestigiar Trabuco",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/coluna-do-estadao/posse-sera-a-toque-de-caixa-no-planalto-mas-lula-pretende-prestigiar-trabuco-na-fazenda/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Encerro 2026 com os sabores que provei ainda na boca",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/zecacamargo/2026/12/o-ano-das-delicias-terrenas-e-celestiais.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Por que tirar o notebook da mochila no aeroporto? Entenda o motivo",
-   "resumo": "Tirar o notebook da mochila é um procedimento comum durante a inspeção de segurança nos aeroportos, mas nem todos sabem o motivo dessa exigência. A orientação está…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/por-que-tirar-o-notebook-da-mochila-no-aeroporto-entenda-o-motivo-edinfoeletro.ghtml",
-   "data": "2026-12-31T05:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Justiça dos EUA libera lei que restringe recursos viciantes de redes sociais para menores",
-   "resumo": "Juiz federal rejeitou pedido de Google, Meta e TikTok para suspender a legislação, que entra em vigor na sexta-feira (1) O post Justiça dos EUA libera lei que restringe…",
-   "link": "https://olhardigital.com.br/2026/12/30/pro/justica-dos-eua-libera-lei-que-restringe-recursos-viciantes-de-redes-sociais-para-menores/",
-   "data": "2026-12-31T01:27:13+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Talisca emplaca oito gols em 10 jogos e termina ano com 27 anotados",
-   "resumo": "Talisca ostenta com carrão e jatinho personalizado ao sair de férias Anderson Talisca encerrou 2026 com chave de ouro. Marcou dois na goleada por 4 a 1 sobre o Baniyas…",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/31/talisca-emplaca-oito-gols-em-10-jogos-e-termina-ano-com-27-anotados-trabalho-dando-resultado.ghtml",
-   "data": "2026-12-31T04:00:00+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) negar a redução da condenação do ex-presidente Jair Bolsonaro no…",
-   "link": "https://www.osaogoncalo.com.br/geral/181456/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
-   "data": "2026-12-30T22:07:58-03:00",
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Araruama terá nove linhas com ônibus extras após o Réveillon",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/araruama-nove-linhas-onibus-extras-madrugada-1-janeiro-2027/",
+   "link": "https://ofluminense.com.br/niteroi-retomada-contrato-ponte-passarela-ilha-tibau-30-dezembro-2026/",
    "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Lula diz que quer discutir posto de autoridade climática com Marina Silva",
-   "resumo": "Presidente afirmou ainda que Marina é uma das pessoas 'mais respeitadas no mundo' na questão ambiental e que quer buscar alguma posição internacional para ela",
-   "link": "https://jovempan.com.br/politica/apos-a-posse-lula-diz-que-quer-discutir-posto-de-autoridade-climatica-com-marina-silva/",
-   "data": "2026-12-31T02:01:54+00:00",
+   "titulo": "Centrão ganha espaço na Esplanada, mercado chega à Fazenda e PDT e PSOL ficam fora do governo",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/lula-amplia-espaco-do-centrao-entrega-fazenda-ao-mercado-e-deixa-pdt-e-psol-fora-do-governo/",
+   "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Virada de ano terá calor de até 32°C e risco de chuva em capitais; veja previsão",
+   "titulo": "Joelma, Lauana e Jão lideram ranking de cachês da virada de SP",
    "resumo": "",
-   "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/31/reveillon-tera-calor-em-grande-parte-do-brasil-e-risco-de-chuva-em-algumas-capitais-veja-a-previsao-para-a-virada.ghtml",
+   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/31/reveillon-da-paulista-tera-r-47-milhoes-em-caches-pagos-aos-artistas-pela-prefeitura-de-sp-veja-valores.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
@@ -307,129 +235,201 @@
   },
   {
    "fonte": "Folha",
-   "titulo": "Regras de transição dificultam acesso à aposentadoria",
+   "titulo": "Hugo Motta e Alcolumbre abusam do poder por reeleição",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/romulo-saraiva/2026/12/novas-regras-para-aposentadoria-em-2027.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/motta-e-alcolumbre-abusam-do-poder-para-se-reeleger.shtml",
    "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Persona 5 Royal: como fazer o final verdadeiro? Conheça todos",
-   "resumo": "O final verdadeiro de Persona 5 Royal depende de algumas escolhas e condições específicas que os jogadores precisam cumprir ao longo da campanha. A versão aprimorada do…",
-   "link": "https://www.techtudo.com.br/guia/2026/12/persona-5-royal-como-fazer-o-final-verdadeiro-conheca-todos-edjogos.ghtml",
-   "data": "2026-12-31T04:01:00+00:00",
+   "titulo": "App da Caixa está fora do ar e não permite fazer Pix nesta quinta (31)",
+   "resumo": "O aplicativo da Caixa Econômica Federal está fora do ar nesta quinta-feira (31), último dia útil do ano. A instabilidade foi registrada pelo site de monitoramento de…",
+   "link": "https://www.techtudo.com.br/noticias/2026/12/app-da-caixa-esta-fora-do-ar-nesta-quinta-31-ultimo-dia-do-ano-edapps.ghtml",
+   "data": "2026-12-31T17:10:13+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "China bate recorde de lançamentos espaciais em 2026 e já mira na Lua",
-   "resumo": "Ao longo de 2026, a China realizou 99 lançamentos espaciais, sendo dois terços deles comerciais O post China bate recorde de lançamentos espaciais em 2026 e já mira na…",
-   "link": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/china-bate-recorde-de-lancamentos-espaciais-em-2026-e-ja-mira-na-lua/",
-   "data": "2026-12-31T10:00:00+00:00",
+   "titulo": "EUA identificam algoritmos de criptografia vulneráveis e alertam para riscos à segurança digital",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/30/seguranca/eua-identificam-algoritmos-de-criptografia-vulneraveis-e-alertam-para-riscos-a-seguranca-digital/",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Como Bernard viveu melhor temporada desde o retorno ao Atlético-MG",
-   "resumo": "Aos 26 min do 1º tempo - gol de falta de Bernard do Atlético-MG contra o Athletico-PR Apesar do fim de ano melancólico para o Atlético-MG, o meia Bernard viveu os…",
-   "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/31/da-desconfianca-a-artilharia-como-bernard-viveu-melhor-temporada-desde-retorno-ao-atletico-mg.ghtml",
-   "data": "2026-12-31T06:00:00+00:00",
+   "titulo": "Atacante do Fortaleza é oferecido ao Inter; saiba detalhes",
+   "resumo": "Central do Mercado: Inter tenta reformular time para competir a Série B em 2027 O atacante Vitinho, que ajudou o Fortaleza a subir para a Série A, mas pertence ao…",
+   "link": "https://ge.globo.com/rs/futebol/times/internacional/noticia/2026/12/31/vitinho-que-disputou-a-serie-b-pelo-fortaleza-e-oferecido-ao-inter-saiba-detalhes.ghtml",
+   "data": "2026-12-31T15:31:30+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Polícia Civil e MPRJ investigam naufrágio com quatro mortes em Búzios",
-   "resumo": "A Polícia Civil e o Ministério Público do Estado do Rio de Janeiro (MPRJ) informaram nesta quarta-feira (30) a abertura de investigações sobre o naufrágio de uma lancha…",
-   "link": "https://www.osaogoncalo.com.br/geral/181455/policia-civil-e-mprj-investigam-naufragio-com-quatro-mortes-em-buzios",
-   "data": "2026-12-30T21:48:30-03:00",
+   "titulo": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim em Copacabana",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181400/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim-em-copacabana",
+   "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Rio das Ostras interdita ruas a partir das 5h para o Réveillon",
+   "titulo": "Rio entra em Estágio 2 pela operação de Réveillon",
    "resumo": "",
-   "link": "https://ofluminense.com.br/rio-das-ostras-interdicoes-reveillon-31-dezembro-2026-1-janeiro/",
+   "link": "https://ofluminense.com.br/rio-estagio-2-operacao-reveillon-2027-31-dezembro/",
    "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Presidente diz esperar 'compromisso' de partidos do Centrão no Congresso",
-   "resumo": "No rol de 41 ministros, há nomes do MDB, Republicanos, PSD, União Brasil, PP, além de PT, PSB e PCdoB",
-   "link": "https://jovempan.com.br/politica/lula-diz-esperar-compromisso-de-partidos-do-centrao-no-congresso/",
-   "data": "2026-12-31T01:55:22+00:00",
+   "titulo": "Quem é quem na Esplanada: conheça os 41 ministros do Lula 4",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/quem-e-quem-na-esplanada-de-lula-conheca-os-41-ministros-do-novo-governo/",
+   "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Fechar cortinas, trocar roupa de cama... Como aliviar a sensação de 'forno' em casa",
+   "titulo": "Veja a programação de shows na festa da Paulista",
    "resumo": "",
-   "link": "https://g1.globo.com/guia/guia-de-compras/casa/como-deixar-a-casa-mais-fresca-no-calor-veja-o-que-funciona-e-o-que-evitar.ghtml",
+   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/31/pericles-joelma-frei-gilson-alcione-jao-e-mais-veja-programacao-do-reveillon-da-av-paulista.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "São Silvestre começou mais cedo nesta quinta, devido às ondas de calor em SP. Foto: Taba Benedicto/Estadão",
+   "titulo": "Quem é Giuliana Mafra, autora do livro mais vendido do Brasil em 2026",
    "resumo": "",
-   "link": "https://www.estadao.com.br/esportes/resultado-corrida-sao-silvestre-2026-101-edicao/",
+   "link": "https://www.estadao.com.br/cultura/literatura/quem-e-giuliana-mafra-autora-do-livro-mais-vendido-do-brasil-em-2026/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Corrida de São Silvestre antecipada pelo calor é dominada por atletas quenianos",
-   "resumo": "Não foi desta vez que se encerrou o jejum do Brasil na Corrida de São Silvestre. A 101ª edição da tradicional prova de rua de São Paulo teve vitórias dos quenianos…",
-   "link": "https://www1.folha.uol.com.br/esporte/2026/12/sao-silvestre-antecipada-pelo-calor-e-dominada-por-atletas-quenianos.shtml",
-   "data": "2026-12-31T06:58:00-03:00",
+   "titulo": "El Niño tem papel central em colapsos e fomes globais",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2026/12/enfant-terrible.shtml",
+   "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "TechTudo",
-   "titulo": "Calor acima de 35 °C pode danificar a bateria do celular; entenda",
-   "resumo": "O calor acima de 35°C pode danificar a bateria do celular e fazer com que ela armazene menos energia de forma permanente. Com as temperaturas em alta neste verão sob o…",
-   "link": "https://www.techtudo.com.br/noticias/2026/12/calor-acima-de-35-c-pode-danificar-a-bateria-do-celular-entenda-edmobile.ghtml",
-   "data": "2026-12-31T04:00:00+00:00",
+   "titulo": "Starlink na Lua? SpaceX prepara lançamento da Lunarlink; entenda",
+   "resumo": "A SpaceX quer levar à Lua uma rede de internet parecida com a Starlink. Na última segunda-feira (28), a empresa de Elon Musk pediu à Comissão Federal de Comunicações dos…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/lunarlink-starlink-na-lua-spacex-edmobile.ghtml",
+   "data": "2026-12-31T15:02:57+00:00",
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
    "titulo": "Relembre os maiores espetáculos astronômicos de 2026",
-   "resumo": "O céu nos encantou em 2026 com eclipses, auroras, bolas de fogo e encontros planetários. Confira os fenômenos que marcaram o ano O post Relembre os maiores espetáculos…",
+   "resumo": "",
    "link": "https://olhardigital.com.br/2026/12/31/ciencia-e-espaco/relembre-os-maiores-espetaculos-astronomicos-de-2026/",
-   "data": "2026-12-31T08:00:00+00:00",
+   "data": null,
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Vasco bate na trave, mas se reestrutura e fecha ano com esperança para 2027",
-   "resumo": "De volta! Vasco se reapresentou hoje pra temporada de 2027 A impressão é que o Vasco viveu três anos diferentes dentro de 2026. O exemplo disso é que o primeiro…",
-   "link": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/31/retrospectiva-2026-vasco-bate-na-trave-mas-se-reestrutura-e-fecha-ano-com-esperanca-para-2027.ghtml",
-   "data": "2026-12-31T07:00:00+00:00",
+   "titulo": "Barca: Athletic se despede de 20 jogadores no último dia do ano",
+   "resumo": "Esporte: Athletic conquista Troféu Inconfidência sub-15 e sub-17 O último dia de 2026 foi de despedidas no Athletic. Em uma postagem nas redes sociais, o clube mineiro…",
+   "link": "https://ge.globo.com/mg/zona-da-mata-centro-oeste/futebol/times/athletic-club/noticia/2026/12/31/athletic-se-despede-de-20-jogadores-no-ultimo-dia-de-2026-veja-lista-de-saidas.ghtml",
+   "data": "2026-12-31T17:46:22+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Réveillon 2027: Niterói será representada com rostos sorridentes no céu de Icaraí",
-   "resumo": "Para garantir que a chegada de 2027 transcorra com segurança, tranquilidade e conforto para o público, o prefeito Rodrigo Neves, acompanhado de representantes dos órgãos…",
-   "link": "https://www.osaogoncalo.com.br/niteroi/181454/reveillon-2027-niteroi-sera-representada-com-rostos-sorridentes-no-ceu-de-icarai",
-   "data": "2026-12-30T21:03:29-03:00",
+   "titulo": "Covid-19: crianças e idosos concentram 74% das hospitalizações",
+   "resumo": "Dados do Ministério da Saúde indicam que, ao longo das últimas oito semanas epidemiológicas, entre as crianças hospitalizadas por covid-19 no país, mais de 90% dos…",
+   "link": "https://www.osaogoncalo.com.br/geral/181471/covid-19-criancas-e-idosos-concentram-74-das-hospitalizacoes",
+   "data": "2026-12-31T15:30:11-03:00",
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Saúde orienta busca ativa de idosos vulneráveis durante calor extremo",
+   "titulo": "Cecierj abre 10 mil vagas no Pré-Vestibular Social de 2027",
    "resumo": "",
-   "link": "https://ofluminense.com.br/saude-nota-tecnica-idosos-calor-extremo-visitas-domiciliares/",
+   "link": "https://ofluminense.com.br/cecierj-pre-vestibular-social-extensivo-2027-10010-vagas/",
    "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Moraes nega redução de pena de Bolsonaro pela Lei da Dosimetria",
+   "titulo": "Ano Novo: países celebram chegada de 2027; veja fotos pelo mundo",
    "resumo": "",
-   "link": "https://jovempan.com.br/politica/moraes-nega-reducao-de-pena-de-bolsonaro-pela-lei-da-dosimetria/",
+   "link": "https://jovempan.com.br/mundo/paises-chegada-2027-ano-novo/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Em BH, Réveillon volta à Pampulha após 6 anos; veja programação",
+   "resumo": "",
+   "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/31/reveillon-volta-a-pampulha-apos-seis-anos-veja-programacao-e-como-chegar.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Esses livros deram o que falar em 2026: veja lista com as obras",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/cultura/literatura/de-os-imortais-a-bons-tempos-os-livros-que-marcaram-o-ano-e-deram-o-que-falar-em-2026/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
+   "resumo": "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que vão compor a base aliada terão um orçamento total para investimentos em 2027 maior do que o…",
+   "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml",
+   "data": "2026-12-31T13:00:00-03:00",
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Está difícil dormir no calor? 5 produtos para deixar as noites mais frescas",
+   "resumo": "Você rola de um lado para o outro na cama, abre a janela na esperança de que entre um ventinho e, mesmo assim, não para de suar. Nas noites mais quentes do verão, até…",
+   "link": "https://www.techtudo.com.br/listas/2026/12/esta-dificil-dormir-no-calor-5-produtos-para-deixar-as-noites-mais-frescas-edqualcomprarie.ghtml",
+   "data": "2026-12-31T09:00:00+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Mensagem de Feliz Ano Novo para WhatsApp: cartões e frases para enviar aos amigos e família no Réveillon 2027",
+   "resumo": "",
+   "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mensagem-de-feliz-ano-novo-para-whatsapp-cartoes-e-frases-para-enviar-aos-amigos-e-familia-no-reveillon-2027/",
+   "data": null,
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Vila Nova oficializa a contratação de Mailton, do São Paulo",
+   "resumo": "Destaque da Série B, Maílton chega ao Vila por empréstimo do São Paulo O Vila Nova oficializou nesta quinta-feira a contratação do lateral-direito Mailton. O jogador de…",
+   "link": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/31/vila-nova-oficializa-a-contratacao-de-mailton-do-sao-paulo.ghtml",
+   "data": "2026-12-31T17:11:26+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Botafogo confirma saída de cinco jogadores para 2027",
+   "resumo": "O Botafogo anunciou a saída de cinco atletas na noite desta quarta-feira, que deixarão o clube após não terem os contratos renovados para 2027 e não irão disputar a…",
+   "link": "https://www.osaogoncalo.com.br/botafogo/181470/botafogo-confirma-saida-de-cinco-jogadores-para-2027",
+   "data": "2026-12-31T14:43:11-03:00",
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "IFF abre 354 vagas em cursos gratuitos com bolsa de até R$ 858",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/iff-petrobras-354-vagas-cursos-mage-itaborai-marica-janeiro-2027/",
+   "data": null,
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Governo Lula prorroga desoneração da gasolina até o fim de janeiro",
+   "resumo": "",
+   "link": "https://jovempan.com.br/economia/governo-lula-prorroga-desoneracao-da-gasolina-ate-o-fim-de-janeiro/",
    "data": null,
    "cor": "#d71920"
   }
