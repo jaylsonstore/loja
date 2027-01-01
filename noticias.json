@@ -1,27 +1,27 @@
 {
- "atualizado": "2027-01-01T16:02:46.138857+00:00",
+ "atualizado": "2027-01-01T22:12:19.527864+00:00",
  "itens": [
   {
    "fonte": "g1",
-   "titulo": "TEMPO REAL: cada aposta vencedora levará R$ 129 milhões",
+   "titulo": "Mega da Virada: cotas vão receber de R$ 1,3 milhão a R$ 12,9 milhões",
    "resumo": "",
-   "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "data": "2027-01-01T15:24:48+00:00",
+   "link": "https://g1.globo.com/loterias/noticia/2027/01/01/quanto-cota-apostas-vencedoras-mega-virada.ghtml",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero nas cortes",
+   "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero/",
+   "link": "https://www.estadao.com.br/politica/juristas-elogiam-proposta-de-fux-de-limitar-decisoes-individuais-mas-criticam-fim-de-turmas-do-stf/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "2027 tem de ser um ano de freio de arrumação na economia",
+   "titulo": "Se a virada não muda nada, por que a gente precisa tanto dela?",
    "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/seis-meses-para-arrumar-a-casa.shtml",
+   "link": "https://www1.folha.uol.com.br/colunas/marilizpereirajorge/2027/01/o-efeito-recomeco-na-virada-de-ano.shtml",
    "data": null,
    "cor": "#00618a"
   },
@@ -35,18 +35,18 @@
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "Anthropic enfrenta nova crise de privacidade após rastrear usuários do Claude",
-   "resumo": "Mesmo depois de desativar um dos mecanismos, a empresa foi associada a outros sistemas capazes de coletar informações sobre computadores e atividades dos usuários O post…",
-   "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-enfrenta-nova-crise-de-privacidade-apos-rastrear-usuarios-do-claude/",
-   "data": "2027-01-01T13:59:08+00:00",
+   "titulo": "EUA aprovam novas restrições a chips para China e arriscam tensão comercial",
+   "resumo": "Decisão pode provocar novas tensões comerciais entre Washington e Pequim, que já ameaçou adotar medidas de retaliação O post EUA aprovam novas restrições a chips para…",
+   "link": "https://olhardigital.com.br/2027/01/01/pro/eua-aprovam-novas-restricoes-a-chips-para-china-e-arriscam-tensao-comercial/",
+   "data": "2027-01-01T19:33:55+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Em busca do milésimo gol, CR7 é titular do Al-Nassr contra o Al-Hilal; siga",
-   "resumo": "Campeonato Saudita 2026/27 no globoesporte.com - acompanhe tudo sobre Al-Nassr x Al-Hilal: escalação, informações sobre o jogo, fotos e muito mais",
-   "link": "https://ge.globo.com/futebol/futebol-internacional/futebol-saudita/jogo/01-01-2027/al-nassr-sau-alhilal.ghtml",
-   "data": "2027-01-01T15:57:32+00:00",
+   "titulo": "Diógenes é sepultado com a mãe e o filho em Santos",
+   "resumo": "Velório de Diógenes: veja como foi e saiba todos os detalhes O goleiro Diógenes , a mãe dele e o filho de 11 meses foram sepultados na tarde desta sexta-feira (1º), no…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/eterno-menino-da-vila-diogenes-e-sepultado-com-a-mae-e-o-filho-em-santos.ghtml",
+   "data": "2027-01-01T17:56:47+00:00",
    "cor": "#06aa48"
   },
   {
@@ -59,249 +59,33 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Niterói atualiza em 4,58% valores de referência do IPTU neste ano",
+   "titulo": "Araruama contratou show da virada de Toni Garrido por R$ 350 mil",
    "resumo": "",
-   "link": "https://ofluminense.com.br/niteroi-iptu-2027-reajuste-458-calendario-cota-unica/",
+   "link": "https://ofluminense.com.br/araruama-toni-garrido-reveillon-contrato-350-mil-drones/",
    "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Mega da Virada: 7 apostas acertam e levam R$ 129,3 milhões cada",
-   "resumo": "Veja as dezenas sorteadas no concurso 3100 da Mega-Sena, de sexta-feira (1/1), e quanto paga cada faixa.",
-   "link": "https://jovempan.com.br/economia/resultado-da-mega-sena-3100/",
-   "data": "2027-01-01T15:02:08+00:00",
+   "titulo": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
+   "resumo": "Ao todo, Lula vetou 97 dispositivos da LDO. Os vetos foram publicados em edição extra do Diário Oficial da União (DOU) de quinta-feira, 31",
+   "link": "https://jovempan.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/",
+   "data": "2027-01-01T19:34:18+00:00",
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Aposta simples vencedora foi feita em lotérica de Maceió, AL",
-   "resumo": "Mega da Virada 2026: veja os números sorteados Uma aposta simples de Alagoas acertou os seis números da Mega da Virada 2026, na manhã desta sexta-feira (1), e faturou R$…",
-   "link": "https://g1.globo.com/al/alagoas/noticia/2027/01/01/mega-da-virada-2026-aposta-de-alagoas-acerta-seis-numeros-e-fatura-r-129-milhoes.ghtml",
-   "data": "2027-01-01T14:56:15+00:00",
+   "titulo": "Prêmio saiu para sortudos de 6 estados",
+   "resumo": "",
+   "link": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Eliane Cantanhêde: Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo?",
+   "titulo": "Luiz Fux propõe acabar com turmas do STF e limitar decisões individuais",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/eliane-cantanhede/meio-direita-meio-esquerda-lula-4-desperta-otimismo-ou-pessimismo/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Lula acertou ao desmantelar o império de autoescolas no país",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2027/01/brasileiro-e-acuado-pelos-lobbies.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Ar-condicionado no 17 °C gela mais rápido? Especialistas explicam",
-   "resumo": "Não, colocar o ar-condicionado a 17 °C não faz o ambiente gelar mais rápido. A temperatura selecionada no controle remoto apenas define até onde o aparelho vai esfriar…",
-   "link": "https://www.techtudo.com.br/noticias/2027/01/ar-condicionado-no-17-c-gela-mais-rapido-especialistas-explicam-edinfoeletro.ghtml",
-   "data": "2027-01-01T05:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Mega da Virada: quanto rende o prêmio de R$ 1 bilhão?",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/mega-da-virada-quanto-renderia-o-premio-de-r-1-bilhao/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Palmeiras anuncia retorno de Raphael Veiga",
-   "resumo": "Veja todos os gols de falta de Raphael Veiga no Brasileirão O Palmeiras anunciou nesta sexta-feira o retorno de Raphael Veiga. Emprestado ao América do México até o fim…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-anuncia-retorno-de-raphael-veiga-o-mesmo-mas-melhor.ghtml",
-   "data": "2027-01-01T15:25:55+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Corpo de goleiro do Santos é encontrado após acidente com lancha em Búzios",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/geral/181434/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-com-lancha-em-buzios",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "LNCC de Petrópolis recebe inscrições para Programa de Verão até dia 8",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/lncc-petropolis-programa-verao-2027-inscricoes-8-janeiro/",
-   "data": null,
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Contas no limite e Congresso à direita: os desafios do quarto mandato de Lula",
-   "resumo": "",
-   "link": "https://jovempan.com.br/politica/contas-no-limite-e-congresso-a-direita-os-desafios-do-quarto-mandato-de-lula/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Um dos bolões vencedores foi feito em Fortaleza e teve 100 cotas",
-   "resumo": "",
-   "link": "https://g1.globo.com/ce/ceara/noticia/2027/01/01/bolao-com-100-apostadores-leva-premio-da-mega-da-virada.ghtml",
-   "data": "2027-01-01T14:49:47+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Novo ministro do Meio Ambiente elogia Marina Silva após Lula ser criticado por escolha para a pasta",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/novo-ministro-do-meio-ambiente-elogia-marina-silva-apos-lula-ser-criticado-por-escolha-para-a-pasta-npr/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Rio, o celeiro do bolsonarismo, apressa esquecimento de Flávio",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2027/01/celeiro-do-bolsonarismo-rio-apressa-o-esquecimento-de-flavio.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "15 filmes que dominaram os cinemas em 2026 e você já pode assistir de casa",
-   "resumo": "",
-   "link": "https://www.techtudo.com.br/noticias/2026/12/15-filmes-que-dominaram-os-cinemas-em-2026-e-voce-ja-pode-assistir-de-casa-streaming.ghtml",
-   "data": null,
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Frente fria traz risco de temporais a SP e Rio neste começo de 2027",
-   "resumo": "Chuva deve seguir no fim de semana; calor perde força na capital paulista, mas continua no Rio e em parte do país O post Frente fria traz risco de temporais a SP e Rio…",
-   "link": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/frente-fria-traz-risco-de-temporais-a-sp-e-rio-neste-comeco-de-2027/",
-   "data": "2027-01-01T14:10:24+00:00",
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Palmeiras inicia ano com indefinição sobre futuro de Abel",
-   "resumo": "Gato Mestre traça o perfil estatístico de Abel Ferreira no comando do Palmeiras O futuro do Palmeiras para além de 2027 passa por duas decisões importantes: a escolha do…",
-   "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-inicia-ultimo-ano-da-gestao-leila-com-indefinicao-sobre-futuro-de-abel-ferreira.ghtml",
-   "data": "2027-01-01T07:00:01+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "Posse de Douglas Ruas vai celebrar o 'Rio real' com ocupação inédita de arte popular no Palácio Guanabara",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/politica/181401/posse-de-douglas-ruas-vai-celebrar-o-rio-real-com-ocupacao-inedita-de-arte-popular-no-palacio-guanabara",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Faperj destina R$ 1,36 milhão a pesquisadores de regiões em conflito",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/faperj-edital-pinguelli-rosa-pesquisadores-refugiados-2027/",
-   "data": null,
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Novo salário mínimo de R$ 1.743 começa a valer nesta sexta",
-   "resumo": "",
-   "link": "https://jovempan.com.br/economia/novo-salario-minimo-de-r-1-743-comeca-a-valer-nesta-sexta-feira/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "RJ tem bolão vencedor na Baixada Fluminense com 10 cotas",
-   "resumo": "Loteria Sorte Grande em São João de Meriti Reprodução/Google Apostadores que participaram de um bolão em São João de Meriti, na Baixada Fluminense, levaram o prêmio de…",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2027/01/01/bolao-rj-premio-mega-da-virada.ghtml",
-   "data": "2027-01-01T15:06:43+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "Alckmin escolhe delegado que comandou plano anticrime no ES como nº 2 do Ministério da Segurança",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/alckmin-escolhe-delegado-que-comandou-plano-anticrime-no-es-como-n-2-do-ministerio-seguranca-npr/",
-   "data": null,
-   "cor": "#1d3f6e"
-  },
-  {
-   "fonte": "Folha",
-   "titulo": "Filme mostra França com medo e sem ninguém no comando",
-   "resumo": "",
-   "link": "https://www1.folha.uol.com.br/colunas/joaopereiracoutinho/2027/01/filme-labandon-mostra-uma-franca-com-medo-e-sem-ninguem-no-comando.shtml",
-   "data": null,
-   "cor": "#00618a"
-  },
-  {
-   "fonte": "TechTudo",
-   "titulo": "Ventilador portátil faz sucesso na Shopee e vira aposta para o verão",
-   "resumo": "O ventilador portátil da Basike BA-FAN329 promete bateria de longa duração e faz sucesso na Shopee, onde aparece como o mais vendido da categoria, custando a partir de…",
-   "link": "https://www.techtudo.com.br/noticias/2027/01/ventilador-portatil-faz-sucesso-na-shopee-e-vira-aposta-para-o-verao-edqualcomprarie.ghtml",
-   "data": "2027-01-01T11:00:00+00:00",
-   "cor": "#0a4ea8"
-  },
-  {
-   "fonte": "Olhar Digital",
-   "titulo": "Calendário astronômico: janeiro terá superlua, chuva de meteoros e encontros entre astros",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2027/01/01/ciencia-e-espaco/calendario-astronomico-janeiro-tera-superlua-chuva-de-meteoros-e-encontros-entre-astros/",
-   "data": null,
-   "cor": "#0d6efd"
-  },
-  {
-   "fonte": "ge",
-   "titulo": "Flamengo abre 2027 com 10 jogadores em fim de contrato; veja lista",
-   "resumo": "Habemos Papa: Novo técnico do flamengo conhece o ninho do Urubu Feliz ano novo! No Flamengo, porém, a rotina segue agitada mesmo no primeiro dia do ano. Isso porque dez…",
-   "link": "https://ge.globo.com/futebol/times/flamengo/noticia/2027/01/01/flamengo-abre-2027-com-dez-jogadores-em-reta-final-de-contrato-veja-lista.ghtml",
-   "data": "2027-01-01T07:00:00+00:00",
-   "cor": "#06aa48"
-  },
-  {
-   "fonte": "O São Gonçalo",
-   "titulo": "PM reforça policiamento nas rodovias estaduais durante o Réveillon",
-   "resumo": "",
-   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181411/pm-reforca-policiamento-nas-rodovias-estaduais-durante-o-reveillon",
-   "data": null,
-   "cor": "#0b4f9c"
-  },
-  {
-   "fonte": "O Fluminense",
-   "titulo": "Campos proíbe vidro e caixas de som no Farol e na Lagoa de Cima",
-   "resumo": "",
-   "link": "https://ofluminense.com.br/campos-proibe-vidro-caixas-som-farol-lagoa-cima-verao-2027/",
-   "data": null,
-   "cor": "#1b3f8b"
-  },
-  {
-   "fonte": "Jovem Pan",
-   "titulo": "Mais de 44 mil clientes começam 2027 sem energia no RJ; capital concentra 38 mil casos",
-   "resumo": "",
-   "link": "https://jovempan.com.br/brasil/clientes-fornecimento-energia-rio-de-janeiro/",
-   "data": null,
-   "cor": "#d71920"
-  },
-  {
-   "fonte": "g1",
-   "titulo": "Morre jogador Arthur Sales após duas semanas internado por acidente em treino",
-   "resumo": "Arthur Sales, do Mamelodi Sundowns, em jogo contra o Palmeiras REUTERS/Ibraheem Al Omari O jogador brasileiro Arthur Sales, do Mamelodi Sundowns, teve a morte anunciada…",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
-   "data": "2027-01-01T15:48:20+00:00",
-   "cor": "#c4170c"
-  },
-  {
-   "fonte": "Estadão",
-   "titulo": "A deputada e ex-ministra do Meio Ambiente Marina Silva pode ganhar um 'prêmio de consolação' no Lula 4 após ficar de fora da Esplanada do presidente Foto: Taba Benedicto/Estadão",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/politica/coluna-do-estadao/o-premio-de-consolacao-que-marina-silva-pode-receber-de-lula/",
+   "link": "https://www.estadao.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
    "data": null,
    "cor": "#1d3f6e"
   },
@@ -315,26 +99,226 @@
   },
   {
    "fonte": "TechTudo",
-   "titulo": "6 jogos para PS5 todo jogador precisa ter para completar a coleção",
-   "resumo": "O PlayStation 5 (PS5) acumula um catálogo de jogos que marcaram a atual geração de consoles, incluindo remakes de clássicos e até aventuras que exploram os recursos do…",
-   "link": "https://www.techtudo.com.br/listas/2027/01/6-jogos-para-ps5-todo-jogador-precisa-ter-para-completar-a-colecao-edqualcomprarjg.ghtml",
-   "data": "2027-01-01T09:00:00+00:00",
+   "titulo": "15 filmes que dominaram os cinemas em 2026 e você já pode assistir de casa",
+   "resumo": "",
+   "link": "https://www.techtudo.com.br/noticias/2026/12/15-filmes-que-dominaram-os-cinemas-em-2026-e-voce-ja-pode-assistir-de-casa-streaming.ghtml",
+   "data": null,
    "cor": "#0a4ea8"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "China promete retaliar EUA após lei que barra carros chineses",
-   "resumo": "Pequim não disse o que vai fazer; proibição sancionada por Trump começa nesta sexta e vale por pelo menos 15 anos O post China promete retaliar EUA após lei que barra…",
-   "link": "https://olhardigital.com.br/2027/01/01/carros-e-tecnologia/china-promete-retaliar-eua-apos-lei-que-barra-carros-chineses/",
-   "data": "2027-01-01T14:45:53+00:00",
+   "titulo": "IA deixou engenharia de software em grande parte inútil, diz desenvolvedor da Microsoft",
+   "resumo": "Para Burke Holland, basta pedir um programa à IA; dias antes, o CEO da Microsoft se perguntou se a tecnologia vai mesmo melhorar vidas O post IA deixou engenharia de…",
+   "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/ia-deixou-engenharia-de-software-em-grande-parte-inutil-diz-desenvolvedor-da-microsoft/",
+   "data": "2027-01-01T18:15:13+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Técnico da Seleção sub-17 aponta dois nomes para ficar de olho na Copinha",
-   "resumo": "Técnico do Brasil sub-17 destaca dois nomes para ficar de olho na Copinha A Copa São Paulo de 2027 começa neste sábado, e o ge conversou com o técnico da seleção…",
-   "link": "https://ge.globo.com/gato-mestre/noticia/2027/01/01/tecnico-da-selecao-sub-17-aponta-dois-nomes-para-ficar-de-olho-na-copinha-e-analisa-favoritos.ghtml",
+   "titulo": "Neymar faz homenagens a Diógenes e vai a velório",
+   "resumo": "Neymar chega a velório de Diógenes em cemitério de Santos Neymar foi um dos companheiros de Diógenes no velório que marcou a despedida do goleiro do Santos, na manhã…",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/neymar-vai-a-velorio-de-diogenes-em-santos.ghtml",
+   "data": "2027-01-01T15:38:44+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Corpo de goleiro do Santos é encontrado após acidente com lancha em Búzios",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/geral/181434/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-com-lancha-em-buzios",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "São João da Barra cria programa de segurança hídrica até 2036",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/sao-joao-da-barra-programa-seguranca-hidrica-2027-2036/",
+   "data": null,
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Trabalhador fica ferido após acidente em montagem de palco da posse de Lula",
+   "resumo": "",
+   "link": "https://jovempan.com.br/politica/trabalhador-acidente-montagem-palco-posse-lula/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "7 apostas vão dividir prêmio de R$ 905 milhões; veja os números",
+   "resumo": "",
+   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Fachin propõe a todos os ministros do STF 'fortalecimento da colegialidade' na Corte",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-propoe-a-todos-os-ministros-do-stf-fortalecimento-da-colegialidade-na-corte/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "STF levou o galardão coletivo de mala sem alça do ano",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/mariosergioconti/2027/01/supremo-tribunal-federal-levou-o-galardao-coletivo-de-mala-sem-alca-do-ano.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "TechTudo",
+   "titulo": "Ventilador portátil faz sucesso na Shopee e vira aposta para o verão",
+   "resumo": "O ventilador portátil da Basike BA-FAN329 promete bateria de longa duração e faz sucesso na Shopee, onde aparece como o mais vendido da categoria, custando a partir de…",
+   "link": "https://www.techtudo.com.br/noticias/2027/01/ventilador-portatil-faz-sucesso-na-shopee-e-vira-aposta-para-o-verao-edqualcomprarie.ghtml",
    "data": "2027-01-01T11:00:00+00:00",
+   "cor": "#0a4ea8"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Anthropic admite que compartilhou dados de conversas e localização de usuários do Claude",
+   "resumo": "Informações incluíam títulos de conversas, projetos e arquivos criados com o chatbot O post Anthropic admite que compartilhou dados de conversas e localização de…",
+   "link": "https://olhardigital.com.br/2027/01/01/seguranca/anthropic-admite-que-compartilhou-dados-de-conversas-e-localizacao-de-usuarios-do-claude/",
+   "data": "2027-01-01T21:31:46+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Justiça mantém prisão de piloto envolvido em acidente",
+   "resumo": "",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/justica-mantem-prisao-de-piloto-de-lancha-envolvida-em-acidente-que-matou-goleiro-do-santos-e-outras-3-pessoas-em-buzios.ghtml",
+   "data": "2027-01-01T20:51:34+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "Posse de Douglas Ruas vai celebrar o 'Rio real' com ocupação inédita de arte popular no Palácio Guanabara",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/politica/181401/posse-de-douglas-ruas-vai-celebrar-o-rio-real-com-ocupacao-inedita-de-arte-popular-no-palacio-guanabara",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Paraty remarca licitação de centro de neurodesenvolvimento para 12 de janeiro",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/paraty-centro-neurodesenvolvimento-pregao-12-janeiro-2027/",
+   "data": null,
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Fux propõe extinguir turmas do STF e limitar decisões individuais",
+   "resumo": "As turmas são formadas por cinco ministros cada e funcionam como colegiados internos do tribunal, sendo responsáveis por parte dos processos que chegam à Corte",
+   "link": "https://jovempan.com.br/politica/fux-propoe-extinguir-turmas-do-stf-e-limitar-decisoes-individuais/",
+   "data": "2027-01-01T19:26:45+00:00",
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Vencedores de bolão de SP vão receber quase R$ 10 milhões cada",
+   "resumo": "",
+   "link": "https://g1.globo.com/sp/sao-paulo/noticia/2027/01/01/bolao-de-sao-bernardo-do-campo-ganha-r-1293-milhoes-na-mega-da-virada-cada-cota-recebera-quase-r-10-milhoes.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Fux e Dino concentraram 4 em cada 10 decisões liminares individuais do STF em 2026",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/fux-e-dino-concentram-4-em-cada-10-decisoes-liminares-individuais-do-stf-em-2026/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Lula acertou ao desmantelar o império de autoescolas no país",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/colunas/helioschwartsman/2027/01/brasileiro-e-acuado-pelos-lobbies.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "Papa Leão XIV pede limites para IA e proibição de armas autônomas",
+   "resumo": "Em sua mensagem para o Dia Mundial da Paz, o pontífice pediu a proibição de armas letais autônomas e a criação de regras internacionais obrigatórias e verificáveis para…",
+   "link": "https://olhardigital.com.br/2027/01/01/inteligencia-artificial/papa-leao-xiv-pede-limites-para-ia-e-proibicao-de-armas-autonomas/",
+   "data": "2027-01-01T18:58:44+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Presidente confirma que Santos vai cumprir contrato de Diógenes",
+   "resumo": "",
+   "link": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2027/01/01/marcelo-teixeira-confirma-que-santos-vai-cumprir-contrato-de-diogenes-e-cita-homenagens.ghtml",
+   "data": "2027-01-01T14:12:09+00:00",
+   "cor": "#06aa48"
+  },
+  {
+   "fonte": "O São Gonçalo",
+   "titulo": "PM reforça policiamento nas rodovias estaduais durante o Réveillon",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181411/pm-reforca-policiamento-nas-rodovias-estaduais-durante-o-reveillon",
+   "data": null,
+   "cor": "#0b4f9c"
+  },
+  {
+   "fonte": "O Fluminense",
+   "titulo": "Nova Friburgo inicia 2027 com orçamento de R$ 1,306 bilhão",
+   "resumo": "",
+   "link": "https://ofluminense.com.br/nova-friburgo-orcamento-2027-1-306-bilhao-quadro-detalhamento-despesa/",
+   "data": null,
+   "cor": "#1b3f8b"
+  },
+  {
+   "fonte": "Jovem Pan",
+   "titulo": "Morre Arthur Sales, ex-Vasco, que atuava pelo Mamelodi Sundowns",
+   "resumo": "",
+   "link": "https://jovempan.com.br/esportes/futebol/futebol-internacional/morre-arthur-sales-ex-vasco-que-atuava-pelo-mamelodi-sundowns/",
+   "data": null,
+   "cor": "#d71920"
+  },
+  {
+   "fonte": "g1",
+   "titulo": "Aposta simples vencedora foi feita em lotérica de Maceió, AL",
+   "resumo": "",
+   "link": "https://g1.globo.com/al/alagoas/noticia/2027/01/01/mega-da-virada-2026-aposta-de-alagoas-acerta-seis-numeros-e-fatura-r-129-milhoes.ghtml",
+   "data": null,
+   "cor": "#c4170c"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero/",
+   "data": null,
+   "cor": "#1d3f6e"
+  },
+  {
+   "fonte": "Folha",
+   "titulo": "Anita Harley está mesmo em coma? Ela vai acordar?",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/blogs/morte-sem-tabu/2027/01/anita-harley-esta-mesmo-em-coma.shtml",
+   "data": null,
+   "cor": "#00618a"
+  },
+  {
+   "fonte": "Olhar Digital",
+   "titulo": "BYD fecha 2026 como a quarta marca que mais vende carros no Brasil",
+   "resumo": "Montadora chinesa mais que dobrou os emplacamentos em um ano; Dolphin Mini, modelo elétrico, liderou as vendas no varejo O post BYD fecha 2026 como a quarta marca que…",
+   "link": "https://olhardigital.com.br/2027/01/01/pro/byd-fecha-2026-como-a-quarta-marca-que-mais-vende-carros-no-brasil/",
+   "data": "2027-01-01T19:54:11+00:00",
+   "cor": "#0d6efd"
+  },
+  {
+   "fonte": "ge",
+   "titulo": "Botafogo tem negociações avançadas com o Bahia por Artur",
+   "resumo": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado O Botafogo negocia uma transferência do atacante Artur ao Bahia. O jogador estava…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/botafogo-negocia-a-transferencia-do-atacante-artur-ao-bahia.ghtml",
+   "data": "2027-01-01T18:44:44+00:00",
    "cor": "#06aa48"
   },
   {
@@ -347,82 +331,82 @@
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Gás canalizado do Rio tem novas tarifas a partir deste 1º de janeiro",
+   "titulo": "Campos vistoria área de shows do Farol após Réveillon e mantém 74 câmeras",
    "resumo": "",
-   "link": "https://ofluminense.com.br/gas-canalizado-rio-naturgy-novas-tarifas-1-janeiro-2027/",
+   "link": "https://ofluminense.com.br/campos-farol-vistoria-pos-reveillon-74-cameras-verao-2027/",
    "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Desabamento em festa de Réveillon deixa uma pessoa morta e cinco feridas em Salvador",
+   "titulo": "Mega da Virada: 7 apostas acertam e levam R$ 129,3 milhões cada",
    "resumo": "",
-   "link": "https://jovempan.com.br/brasil/desabamento-festa-reveillon-morte-feridos-salvador/",
+   "link": "https://jovempan.com.br/economia/resultado-da-mega-sena-3100/",
    "data": null,
    "cor": "#d71920"
   },
   {
    "fonte": "g1",
-   "titulo": "Desabamento em festa de Réveillon mata 1 e deixa 12 feridos em Salvador",
+   "titulo": "RJ tem bolão vencedor na Baixada Fluminense com 10 cotas",
    "resumo": "",
-   "link": "https://g1.globo.com/ba/bahia/noticia/2027/01/01/desabamento-morte-feridos-durante-festa-de-reveillon-em-salvador.ghtml",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2027/01/01/bolao-rj-premio-mega-da-virada.ghtml",
    "data": null,
    "cor": "#c4170c"
   },
   {
    "fonte": "Estadão",
-   "titulo": "Lula recebe saraivada de críticas na internet após escantear Marina Silva e chamá-la de ‘cansada’",
+   "titulo": "Alessandro Montenegro, conhecido como \"Rei do Bolão, é empresário e lotérico. Foto: Divulgação",
    "resumo": "",
-   "link": "https://www.estadao.com.br/politica/lula-recebe-saraivada-de-criticas-na-internet-apos-escantear-marina-silva-e-chama-la-de-cansada/",
+   "link": "https://www.estadao.com.br/brasil/quem-e-o-rei-do-bolao-que-ganhou-mega-da-virada-e-outros-15-premios-em-2026/",
    "data": null,
    "cor": "#1d3f6e"
   },
   {
    "fonte": "Folha",
-   "titulo": "Sete apostas acertam os seis números da Mega da Virada",
-   "resumo": "A Caixa Econômica Federal sorteou na manhã desta sexta-feira (1º) a 18ª edição da Mega-Sena . Os números sorteados no Espaço da Sorte, em São Paulo, foram: 05 - 15 - 35…",
-   "link": "https://www1.folha.uol.com.br/cotidiano/2027/01/confira-numeros-sorteados-na-mega-da-virada-2026.shtml",
-   "data": "2027-01-01T11:13:00-03:00",
+   "titulo": "Lula veta proteção a Legislativo e Judiciário no corte de gastos para cumprir meta fiscal",
+   "resumo": "",
+   "link": "https://www1.folha.uol.com.br/mercado/2027/01/lula-veta-protecao-a-corte-de-gastos-no-legislativo-e-judiciario.shtml",
+   "data": null,
    "cor": "#00618a"
   },
   {
    "fonte": "Olhar Digital",
-   "titulo": "O que mudou na sua internet em 2026 – e o que ainda vem por aí em 2027",
-   "resumo": "",
-   "link": "https://olhardigital.com.br/2026/12/31/internet-e-redes-sociais/o-que-mudou-na-sua-internet-em-2026-e-o-que-ainda-vem-por-ai-em-2027/",
-   "data": null,
+   "titulo": "Robôs Optimus da Tesla jogam futebol e carregam sofá em vídeos",
+   "resumo": "Postagens da tesla mostram a nova geração do humanoide marcando gols e executando tarefas; autonomia não foi verificada de forma independente O post Robôs Optimus da…",
+   "link": "https://olhardigital.com.br/2027/01/01/robotica/robos-optimus-da-tesla-jogam-futebol-e-carregam-sofa-em-videos/",
+   "data": "2027-01-01T19:07:59+00:00",
    "cor": "#0d6efd"
   },
   {
    "fonte": "ge",
-   "titulo": "Confira a tabela completa da Copinha 2027",
-   "resumo": "",
-   "link": "https://ge.globo.com/futebol/copa-sp-de-futebol-junior/",
-   "data": null,
+   "titulo": "Rodrigo Caetano é pai de jogador do Botafogo; conheça Martin",
+   "resumo": "Rodrigo Caetano prega união no Botafogo e cita desejo de acesso com clube estruturado Ex-CBF, Rodrigo Caetano foi anunciado nesta sexta-feira como novo CEO do futebol do…",
+   "link": "https://ge.globo.com/futebol/times/botafogo/noticia/2027/01/01/novo-ceo-do-futebol-do-botafogo-rodrigo-caetano-e-pai-de-jogador-do-clube-conheca-martin.ghtml",
+   "data": "2027-01-01T17:38:23+00:00",
    "cor": "#06aa48"
   },
   {
    "fonte": "O São Gonçalo",
-   "titulo": "Bombeiros seguem buscas por três desaparecidos após barco virar em Arraial do Cabo",
-   "resumo": "O Corpo de Bombeiros continua, nesta sexta-feira (1º), as buscas por três pessoas desaparecidas após o naufrágio de um barco pesqueiro em Arraial do Cabo, na Região dos…",
-   "link": "https://www.osaogoncalo.com.br/geral/181486/bombeiros-seguem-buscas-por-tres-desaparecidos-apos-barco-virar-em-arraial-do-cabo",
-   "data": "2027-01-01T11:12:34-03:00",
+   "titulo": "PRF aumenta a fiscalização nas rodovias federais do RJ durante a Operação Ano Novo",
+   "resumo": "",
+   "link": "https://www.osaogoncalo.com.br/seguranca-publica/181452/prf-aumenta-a-fiscalizacao-nas-rodovias-federais-do-rj-durante-a-operacao-ano-novo",
+   "data": null,
    "cor": "#0b4f9c"
   },
   {
    "fonte": "O Fluminense",
-   "titulo": "Niterói amplia dotações em R$ 26,4 milhões no fechamento de 2026",
+   "titulo": "Janeiro deve ter chuva acima da média no RJ e em parte do país",
    "resumo": "",
-   "link": "https://ofluminense.com.br/niteroi-decretos-1101-1102-1103-creditos-26-milhoes/",
+   "link": "https://ofluminense.com.br/inmet-previsao-janeiro-2027-chuva-acima-media-rio-nordeste/",
    "data": null,
    "cor": "#1b3f8b"
   },
   {
    "fonte": "Jovem Pan",
-   "titulo": "Explosão deixa três mortos em SP durante réveillon; veja vídeo",
-   "resumo": "Acidente ocorreu no bairro Dos Casa, na Grande São Paulo; uma quarta pessoa sofreu ferimentos leves causados por estilhaços",
-   "link": "https://jovempan.com.br/brasil/explosao-de-artefatos-pirotecnicos-deixa-tres-mortos-em-sao-bernardo-do-campo/",
-   "data": "2027-01-01T15:31:01+00:00",
+   "titulo": "Diógenes é velado e sepultado com a mãe e o filho em Santos: 'Eterno Menino da Vila'",
+   "resumo": "Os corpos chegaram a Santos na noite de quinta-feira (31) e, após preparação na funerária, foram encaminhados ao Memorial no início da manhã.",
+   "link": "https://jovempan.com.br/brasil/diogenes-e-velado-e-sepultado-com-a-mae-e-o-filho-em-santos-eterno-menino-da-vila/",
+   "data": "2027-01-01T20:05:40+00:00",
    "cor": "#d71920"
   }
  ]
